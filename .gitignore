@@ -52,6 +52,8 @@ rigor/review_packet_*.md
 /pgit-exclude
 # superseded by module 10 of the site; kept privately as the artifact's backup
 /plan_page/
+# sources of the two presentation artifacts (card presentation-decks); kept privately
+/presentation/
 
 # --- LaTeX hyperref .out files ---------------------------------------------
 # NOTE: *.out is NOT ignored globally: 97 files under numerics/ and rigor/ are

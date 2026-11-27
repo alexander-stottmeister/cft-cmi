@@ -661,6 +661,8 @@ def _evidence(token, public, private):
 _PRIVATE_PATH = re.compile(
     r"\b(PRIVATE\.md|CHECKLIST\.md|pgit-exclude|pgit|rigor/shots(?:/[A-Za-z0-9_.+-]+)?|"
     r"plan_page(?:/[A-Za-z0-9_.+-]+)?|"
+    # the sources of the two presentation artifacts (card presentation-decks); a path, never the bare word
+    r"presentation/[A-Za-z0-9_.+/-]+|"
     r"refs/[A-Za-z0-9_.+-]+\.pdf|rigor/cited_R[1-4]\.tex|rigor/cited_results_all\.tex)\b")
 
 

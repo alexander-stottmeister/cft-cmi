@@ -1,0 +1,16 @@
+[
+ {
+  "file": "README.md",
+  "old": "`θ = 0.300 ± 0.005`, which is a **taper-suppressed lower bound**, not a competing limit —",
+  "new": "`θ = 0.300 ± 0.005`, which is **taper-suppressed** (it lies below the taper-free frames; no direction is proved, so it is not a bound), not a competing limit —",
+  "finding": "REF-KB-1127 2026-11-27 (document note on card theta-modular-wiener-hopf); same phrase as rigor/exact_fidelity_upper_half.tex l. 1079",
+  "reason": "No direction is proved for the tapered value (F3_RESULTS.md l. 7, 235; f3_circ_taper.out: other tapers at L=256 give 0.17175 to 0.72688)."
+ },
+ {
+  "file": "rigor/optimality_all_channels.tex",
+  "old": "paragraph is a \\emph{taper-suppressed lower bound}, because the smoothstep ultraviolet taper that",
+  "new": "paragraph is a \\emph{taper-suppressed value} (it lies below the taper-free frames; no direction is\nproved, so it is not a bound; this sentence said `lower bound' until 2026-11-27), because the smoothstep ultraviolet taper that",
+  "finding": "REF-KB-1127 2026-11-27 (document note on card theta-modular-wiener-hopf); same phrase as rigor/exact_fidelity_upper_half.tex l. 1079",
+  "reason": "No direction is proved for the tapered value (F3_RESULTS.md l. 7, 235; exact_fidelity_upper_half.tex Remark 7.4)."
+ }
+]

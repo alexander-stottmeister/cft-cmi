@@ -174,7 +174,7 @@ convergence order (`0.77 ± 0.02`, five mesh families). The `h → 0` Richardson
 `θ = 0.384 ± 0.003` (family spread `0.3835–0.3847`; finest point `θ = 0.37442` at `h = 0.02`).
 Beside it, superseded by the reconciliation (though no card carries that status): the spectral
 circle model with the S10 ultraviolet taper gives
-`θ = 0.300 ± 0.005`, which is a **taper-suppressed lower bound**, not a competing limit —
+`θ = 0.300 ± 0.005`, which is **taper-suppressed** (it lies below the taper-free frames; no direction is proved, so it is not a bound), not a competing limit —
 relaxing the taper window at `L = 256` from `(0.30,0.42)` to `(0.35,0.47)` already moves `θ` from
 `0.28958` to `0.36178`, and the model has no taper-free limit. All values from
 [`numerics/optimality_all/F3_RESULTS.md`](numerics/optimality_all/F3_RESULTS.md); figure by

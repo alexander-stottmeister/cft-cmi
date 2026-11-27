@@ -1,0 +1,9 @@
+[
+ {
+  "file": "rigor/exact_fidelity_upper_half.tex",
+  "old": "earlier version of this document and in the referee report, is a \\emph{taper-suppressed lower\nbound}: the smoothstep ultraviolet taper",
+  "new": "earlier version of this document and in the referee report, is a \\emph{taper-suppressed value}\n(it lies below the taper-free frames; no direction is proved, so it is not a bound, and this\nsentence said `lower bound' until 2026-11-27): the smoothstep ultraviolet taper",
+  "finding": "REF-KB-1127 2026-11-27, note on card theta-modular-wiener-hopf (document note)",
+  "reason": "The addendum of 2026-09-15 still called S10's 0.300 a lower bound, against Remark 7.4 (l. 847) and l. 953 of the same document and F3_RESULTS.md: no direction is proved."
+ }
+]
