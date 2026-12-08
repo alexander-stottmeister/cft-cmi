@@ -1,0 +1,296 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background and the Markov defect}\label{ss:intro-background}
+
+Let $\cA$ be a chiral conformal net with vacuum state $\omega$, and consider three adjacent intervals of the
+light ray,
+\[
+A=(-\lA,0),\qquad B=(0,\lB),\qquad C=(\lB,\lBC),\qquad \lBC=\lB+\lC ,
+\]
+with union $I=ABC$. The configuration has one conformal invariant, the cross ratio
+$\zcr=\lA\lC/(\lB(\lA+\lB+\lC))$ of \eqref{eq:z}; $1+\zcr$ is the four-point ratio of the endpoints
+(\cref{lem:cross-ratio}). For a state of a finite quantum system $A\otimes B\otimes C$ the conditional mutual
+information $I(A:C\,|\,B)=S(AB)+S(BC)-S(B)-S(ABC)$ measures the correlations between $A$ and $C$ that are not
+mediated by $B$. For the local algebras of a conformal net the entropies in this expression are not defined;
+following Longo and Xu \cite{LX} one uses Araki's relative entropy \cite{Araki76} to define the mutual
+information of two separated regions, and the conditional mutual information $\CMI_\omega(A:C\,|\,B)$ of the
+adjacent configuration as the limit of a difference of two such mutual informations (\cref{def:cmi}). Longo and
+Xu computed the mutual information of two disjoint unions of intervals for the $r$-component free chiral fermion
+\cite[Thm.~3.18, p.~21]{LX}. For this net one obtains (\cref{thm:LX})
+\begin{equation}\label{eq:intro-LX}
+\CMI_\omega(A:C\,|\,B)=\frac r6\log(1+\zcr),
+\end{equation}
+where $r$ is the number of fermion components, equal to the central charge $c$ of the free fermion. Longo and Xu
+transfer their computation to finite-index subnets and their finite-index extensions \cite[Thm.~4.2, p.~25]{LX}
+and conjecture the analogous formula with $c$ for every rational net \cite[p.~25, after Rem.~4.3]{LX}
+(\cref{rem:LX-conjecture}).
+
+In finite dimensions the conditional mutual information is the defect of the quantum Markov property; a state
+$\rho_{ABC}$ is a quantum Markov chain if it can be reconstructed from $\rho_{AB}$ by a channel from $B$ to $BC$
+\cite[p.~1]{FR}. Vanishing of $I(A:C\,|\,B)$ is characterised through sufficiency: equality in
+strong subadditivity is the sufficiency of $B(\cH_A)\otimes B(\cH_B)$ for the pair $\rho_{ABC}$,
+$\rho_A\otimes\rho_{BC}$, and sufficiency is equivalent to invariance under the generalized conditional
+expectation, the Petz map \cite[Thm.~1, p.~7, and Sec.~6, p.~24]{JP}. Quantitatively, Fawzi and Renner proved
+that for every state there is a channel $\mathcal T$ from $B$ to $BC$ with
+$-\log\Fid\bigl(\rho_{ABC},(\id_A\otimes\mathcal T)(\rho_{AB})\bigr)\le\frac12I(A:C\,|\,B)$
+\cite[Thm.~5.1, p.~15]{FR}, $\Fid$ the root fidelity, and Junge, Renner, Sutter, Wilde and Winter showed that
+$\mathcal T$ may be taken to be an explicit average of rotated Petz maps that does not depend on $\rho_{ABC}$
+beyond $\rho_{BC}$ \cite[Cor.~4.1, p.~16]{JRSWW}. Faulkner, Hollands, Swingle and Wang proved the strengthened
+monotonicity of relative entropy behind such bounds for arbitrary von Neumann algebras
+\cite[Thm.~1, p.~6]{FHSW}. Bounds of this type are linear in the conditional mutual information; by
+\eqref{eq:intro-LX}, for adjacent intervals they are of first order in $\zcr$.
+
+We compute the recovery error itself, in particular its leading behaviour as $\zcr\to0$. A recovery map is a channel $\alpha$ from the algebra of $BC$
+to that of $B$; it leaves the observables of $A$ untouched and yields the recovered state $\omega^\alpha$ on the
+algebra of $I$, fixed by $\omega^\alpha(xy)=\omega(x\,\alpha(y))$ for $x$ localised in $A$ and $y$ in $BC$
+(\cref{def:channel}). Its error is $-\log\Fid(\omega,\omega^\alpha)$, with the fidelity of
+\cref{def:fidelity} \cite{Uhl76,AU}. Candidates are the Petz map of the inclusion
+$\cA(B)\subset\cA(BC)$ with respect to the vacuum and its rotated versions \cite[eq.~(25), p.~6]{FHSW}. For the
+free fermion the inclusion $\cF_r(B)\subset\cF_r(BC)$ is half-sided modular in the sense of
+\cite[p.~83]{Wies93a}, with the modular group of $\cF_r(BC)$ mapping $\cF_r(B)$ into itself for negative
+parameter (\cref{prop:petz-borchers}(2)), and Borchers' commutation relations \cite[Thm.~II.9, p.~322]{Borchers} identify these maps
+geometrically: the Petz map and the rotated Petz maps are $\Ad\Bor{2\sstar}$ and $\Ad\Bor{s_t}$,
+$s_t=\sstar(1+e^{2\pi t})$, $\sstar=\lC/\lB$, where $\Bor\sigma$ implements the M\"obius maps
+$x\mapsto\lBC x/(\lBC+\sigma x)$ of $BC$ that fix the point $0$ (\cref{prop:petz-borchers}). These maps compress
+$BC$ towards $0$, and $\Bor\sstar$ maps $\cF_r(BC)$ onto $\cF_r(B)$. Gluing such a compression with the identity
+on $A$ gives the objects studied here.
+
+\subsection{Main results}\label{ss:intro-results}
+
+\emph{The free fermion.} Let $\cF_r$ be the net of the $r$-component free chiral fermion (\cref{def:fermion}),
+with central charge $c=r$. For $s\ge0$ the compression map $k_s$ is the identity on $A$ and the M\"obius map
+$\mu_s(x)=\lBC x/(\lBC+sx)$ on $BC$; it is a $C^1$ bijection of $I$ onto $I_s=(-\lA,\lBC/(1+s))$, and
+$I_{\sstar}=AB$ up to the point $0$. Its half-density push-forward defines, on the CAR algebra over $L^2(I;\CC^r)$, an
+isomorphism that extends to a normal parity-preserving $*$-isomorphism
+\[
+\alpha_s\colon\cF_r(I)\longrightarrow\cF_r(I_s),\qquad \alpha_s|_{\cF_r(A)}=\id,\qquad
+\alpha_s|_{\cF_r(BC)}=\Ad\Bor s|_{\cF_r(BC)}
+\]
+(\cref{thm:normal}). For $s=\sstar$ it maps $\cF_r(I)$ onto $\cF_r(AB)$; we call $\alpha_{\sstar}$ the
+\emph{zero-collar compression}. For $s=2\sstar$ and $s=s_t$ its restriction to $\cF_r(BC)$ is the Petz map and the
+rotated Petz map. The error $-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ depends on the configuration and on $s$
+only through the recovery variable $\zeta=\lA s/(\lA+\lBC)$ of \eqref{eq:zeta} (\cref{lem:moebius-ff}); we denote
+it by $\Phi(\zeta)$ (\cref{def:Phi}). The compression, the Petz map and the rotated Petz map have $\zeta=\zcr$,
+$2\zcr$ and $\zcr(1+e^{2\pi t})$, and $\Phi$ is nondecreasing (\cref{prop:monotone}).
+
+\begin{introA}[\Cref{thm:A}]
+For the $r$-component free chiral fermion, $c=r$,
+\[
+\lim_{\zeta\downarrow0}\frac{\Phi(\zeta)}{\zeta^2}=\frac{c}{12\pi^2}=:\ftwo .
+\]
+\end{introA}
+
+Both halves of the limit are variational, and both equal $\gB/8$. The lower bound
+(\cref{thm:lower-A}) comes from a Legendre-type estimate of the quasi-free fidelity
+(\cref{thm:qf-fidelity,prop:one-particle}), evaluated in the modular frame of $I$, where the first-order change of
+the interval symbol has an explicit kernel and the Bures form equals $\gB=2r/(3\pi^2)$ (\cref{prop:gB-fermion}). The
+upper bound (\cref{prop:uhlmann-ff,prop:ff-infimum}) comes from Uhlmann's theorem: the compression is extended to a
+one-parameter group of diffeomorphisms of the line, generated by a $C^1$ vector field $\fc$ that agrees with
+$-x^2/\lBC$ on $BC$ and vanishes on $A$, and the overlap of the vacuum with its second quantisation is bounded
+through the Hilbert--Schmidt norm of the off-diagonal block, after optimising over perturbations localised in the
+complement of $I$. The same construction gives upper bounds for all $\zeta$ in a range; the lower bound comes
+without a rate.
+
+\begin{introthm}[Global bounds; \Cref{thm:linear-bound,thm:global-bound,cor:cubic}]
+For every $r\ge1$ and every $\zeta>0$ with $\varrho(\zeta):=\frac r{2\pi}\log(1+\zeta)<1$,
+$\Phi(\zeta)\le\varrho(\zeta)/(1-\varrho(\zeta))$. For every $r\ge1$ and $0\le\zeta<\pi\sqrt6$,
+\[
+\Phi(\zeta)\le-\frac r2\log\Bigl(1-\frac{\zeta^2}{6\pi^2}\Bigr),\qquad
+\Phi(\zeta)-\ftwo\zeta^2\le\frac{\ftwo^2\zeta^4}{r\bigl(1-\zeta^2/(6\pi^2)\bigr)}.
+\]
+\end{introthm}
+
+The number $\frac r{2\pi}\log(1+\zeta)$ is the trace norm of the difference of the interval symbol and its
+pull-back under $k_s$ (\cref{thm:trace-norm}). The second bound reduces to $r=1$, since $\Phi$ is $r$ times its value
+for one component (\cref{lem:Phi-additive}), and rests on \cref{thm:index-zero}: for a
+one-parameter unitary group $(U_s)$ for which $s^{-1}(\Pp-U_s^*\Pp U_s)$ converges in Hilbert--Schmidt norm as
+$s\to0$, the operators $\Pp U_s\Pp$ on $\Pp\hh$ are Fredholm of index zero for every $s\in\RR$.
+
+\emph{Universality.} Let $(\cA,U,\Omega)$ be a conformal net in the sense of \cref{def:net}: M\"obius covariant,
+of positive energy, with a unique vacuum, and covariant under $\Diff^+(S^1)$; its central charge is $c$ and its
+stress tensor $T$. The compression $k_s$ is not the restriction of a smooth diffeomorphism, since the identity on
+$A$ and the M\"obius map on $BC$ meet at $0$ with a jump of the second derivative. We work in the half-line chart
+$A=(-\infty,0)$, $I=(-\infty,\lBC)$, $\zeta=s$, and extend $k_s$ to the flow of the vector field $\fc$ above, which is
+$C^1$, has finite $\norm\cdot_{3/2}$-norm and a second derivative with one jump (\cref{thm:regularity}). The
+unitaries $U_s=e^{isT(\fc)}$ implement the compression: $\Ad U_s$ maps $\cA(I)$ onto $\cA(I_s)$ and acts as the
+identity on $\cA(A)$ for every $s\in\RR$, and as $\Ad U(\mu_s)$ on $\cA(BC)$ for $s\ge0$ (\cref{thm:implementation}).
+
+\begin{introB}[\Cref{thm:B,cor:B-finite}]
+For every conformal net with central charge $c$,
+\[
+-\log\Fid\bigl(\omega,\omega\circ\Ad U_s|_{\cA(I)}\bigr)=\frac{c}{12\pi^2}\,s^2+o(s^2)\qquad(s\to0),
+\]
+and the coefficient is $\frac18\gB$ with $\gB=4\dist\bigl(T(\fc)\Omega,\overline{\cA(I)'_\sa\Omega}\bigr)^2=2c/(3\pi^2)$.
+For $s\ge0$ the left side does not change if $\fc$ is replaced by any field of the extension class of
+\cref{def:field}. For a finite configuration and $\zeta=\lA s/(\lA+\lBC)$, the compression implemented by
+$e^{isT(f)}$, with $f$ in the corresponding extension class $\mathcal E(\lA)$ of \cref{ss:uni-moebius}, has error
+$\frac{c}{12\pi^2}\zeta^2+o(\zeta^2)$ as $s\to0^+$.
+\end{introB}
+
+The two halves of the second-order expansion (\cref{prop:lower-B,prop:upper-B}) follow
+from the general second variation of the fidelity along a differentiable curve of vector states
+(\cref{thm:second-variation}), which expresses the coefficient through the Bures form of the tangent vector, a
+squared distance to the real subspace $\overline{\cA(I)'_\sa\Omega}$ (\cref{thm:three-faces}). For two conformal or graded conformal nets with central charges $c_1,c_2$
+the Bures forms satisfy $c_2\gB^{(1)}=c_1\gB^{(2)}$, so $\gB/c$ is the same for all of them with $c>0$
+(\cref{thm:c-linear}): on the closed span $\HT$ of
+the vectors $T(F)\Omega$ the Virasoro relations fix all inner products up to the factor $c$, and the modular
+group and the modular conjugation of $\cA(I)$ act on these vectors geometrically (\cref{lem:HT-reduces}), so
+that the Bures forms of two nets are intertwined by a unitary between their spaces $\HT$. The value of the ratio is
+read off from the one-component free fermion with reversed orientation, $\cF_1^\rho$ of \cref{prop:fermion-net},
+a graded conformal net with $c=1$, for which the infimum of
+\cref{prop:ff-infimum} gives $\gB=2/(3\pi^2)$. The free fermion thus serves as a calibration: Theorem~A for $r=1$
+fixes the universal constant of Theorem~B. Finite configurations are reduced to the half-line chart by a M\"obius
+transformation (\cref{thm:moebius-general}); the reduction transports states along a $*$-isomorphism and therefore
+applies to the fidelity.
+
+\emph{Networks.} The vacuum on a chain of adjacent intervals can be recovered by a sequence of compressions,
+each of which conditions on part of the block recovered so far (one-sided protocols, \cref{def:protocol}). For
+the free fermion the composite of the step maps is piecewise M\"obius, and its Schwarzian derivative is a sum
+of point masses (\cref{thm:general-rule}); under an ordering condition on the steps it is
+$-2\sum_jm_j\delta_{x_j}$, with one mass at each corner $x_j$ at which steps compress, $m_j$ the sum of their
+parameters (\cref{thm:corner-calculus}). The recovered state depends on the protocol only through this
+Schwarzian derivative (\cref{thm:state-schwarzian}); it equals the vacuum only if the measure vanishes, so every protocol whose last
+step keeps a non-empty part of the block has strictly positive error (\cref{thm:rigidity}). The second-order error is a quadratic form in the corner strengths. In the half-line chart, corner data are points
+$x_1<\dots<x_M$ of $I$ with masses $m_j>0$, strengths $\zeta_j=m_j\betaI(x_j)$, $\betaI(x)=\lBC-x$, and modular
+positions $y_j=-\log(1-x_j/\lBC)$; $\Phinet(s)$ is the error of the composite of the parabolic compressions with
+corners $x_j$ and parameters $sm_j$ (\cref{ss:net-law}). For a general net the corresponding unitary is the product,
+in the order of the corners, of the implementers $e^{is\zeta_jT(\fc)}$ transported to the corners by the modular
+group of $\cA(I)$.
+
+\begin{introthm}[Network law; \Cref{thm:kernel,thm:network-ff,thm:network-c}]
+Let
+\[
+\Ker(y)=\frac1{12\pi^2}\Bigl[\cosh\frac y2-\sinh^2\frac y2\,\log\coth\frac{\abs y}4\Bigr]\quad(y\ne0),\qquad
+\Ker(0)=\frac1{12\pi^2}.
+\]
+$\Ker$ is even, strictly decreasing in $\abs y$ and strictly positive definite. For the $r$-component free fermion
+and fixed corner data,
+\[
+\Phinet(s)=s^2\,c\sum_{j,k=1}^M\zeta_j\zeta_k\,\Ker(y_j-y_k)+o(s^2)\qquad(s\downarrow0),\qquad c=r,
+\]
+and the same expansion holds for the canonical-order product of implementers in every conformal net with central
+charge $c$.
+\end{introthm}
+
+For one corner the law reduces to Theorem~A, since $c\Ker(0)=\ftwo$. The kernel is
+$\Ker(y)=\int_\RR\widehat\Ker(p)\cos(py)\,dp$ with $\widehat\Ker(p)=\tanh(\pi p)/(48\pi^2p(1+p^2))>0$, and $\varpi(4-\varpi^2)/(36\pi^2)\le\Ker(y)\le\varpi/(9\pi^2)$ with
+$\varpi=e^{-\abs y/2}$ (\cref{thm:kernel}); corners interact with a strength that decays exponentially in their
+modular distance. For two corners the upper half of the law holds uniformly in the corner positions and in strengths from a
+compact set (\cref{thm:two-corner-uniform}). Two of the sequential protocols of Vardhan, Wei and Zou \cite[Sec.~5]{VWZ} adjoin two intervals of length $b$ and
+$a$ to a block in one step and in two steps; for their errors $\Phi^{(1)}$, $\Phi^{(2)}$ this gives
+$1\le\liminf\Phi^{(2)}/\Phi^{(1)}\le\limsup\Phi^{(2)}/\Phi^{(1)}\le2$ as $a/b\to0$ (\cref{cor:vwz}); that the ratio
+tends to $2$ is \cref{conj:vwz}.
+
+\emph{Optimality.} For the free fermion a recovery channel is a normal, unital, completely positive and even map
+$\alpha\colon\cF_r(BC)\to\cF_r(B)$ for which the recovered state exists, and $\Phiopt$ denotes the infimum of
+$-\log\Fid(\omega,\omega^\alpha)$ over all recovery channels (\cref{def:channel}). For $s\ge\sstar$ the
+restriction of $\alpha_s$ to $\cF_r(BC)$ is a recovery channel with error $\Phi(\zeta)$.
+
+\begin{introthm}[\Cref{prop:petz-not-optimal,thm:two-chirality}]
+For the $r$-component free fermion and every $t\in\RR$,
+\[
+\Phiopt\le\Phi(\zcr)\le\Phi\bigl(\zcr(1+e^{2\pi t})\bigr),
+\]
+the last term being the error of the rotated Petz map; the Petz map has error $\Phi(2\zcr)$, and
+$\Phi(2\zcr)/\Phi(\zcr)\to4$ as $\zcr\to0$. For the massless Dirac fermion, with $\Phi$ taken for $r=1$, the rotated
+Petz map of the double-cone algebras of $B$ in $BC$ has error
+$\Phi(\zcr(1+e^{2\pi t}))+\Phi(\zcr(1+e^{-2\pi t}))$, an even function of $t$ equal to $2\Phi(2\zcr)$ at $t=0$.
+\end{introthm}
+
+Thus the Petz map is not optimal: at second order its error is four times that of the compression. Whether the
+compression is optimal is a question about all recovery channels. For $r=1$, the two-point function of the
+recovered state of an arbitrary recovery channel, which need not be quasi-free, has a symbol of the form
+$Q_{\rm rec}(X,Z)$, where $(X,Z)$ ranges over a convex set $\Cqf$ defined by operator inequalities
+(\cref{prop:qf-channels,thm:symbol-feasible}). Test operators therefore give lower bounds on $\Phiopt$, valid for
+all recovery channels (\cref{thm:all-channel}(1),(2)). The supremum over test operators of the second-order
+quantity that governs these bounds equals the minimum over $\Cqf$ of a convex functional of the symbol defect, and
+the minimum is attained (\cref{thm:all-channel}(3)); this is a duality between two second-order functionals.
+In the other direction, perturbing the compression by
+one-particle unitaries localised in $BC$ and in the complement of $I$ gives the following upper bound in exact
+fidelity.
+
+\begin{introthm}[\Cref{thm:exact-upper}]
+Let $r=1$. There are a Hilbert--Schmidt operator $u$ and a number $\thfr\in[0,1]$, the squared cosine of the
+smallest angle between $u$ and a set of directions defined in \cref{ss:opt-exact}, such that
+\[
+\limsup_{\zcr\to0}\zcr^{-2}\,\Phiopt(\zcr)\le(1-\thfr)\,\ftwo ,
+\]
+and $\thfr\ge\norm{EuE}_2^2/\norm u_2^2$, $E$ the projection onto $\hh_{BC}$; in particular $\thfr>0$ if and only if
+$EuE\ne0$.
+\end{introthm}
+
+So the compression is not optimal at second order in exact fidelity if $EuE\ne0$. That $EuE\ne0$, and hence
+this strict inequality, is supported only numerically: a single computation in a spectral discretisation with an
+ultraviolet taper gives $\norm{EuE}_2^2/\norm u_2^2=0.0143$, a single value with no uncertainty estimate and no
+proved direction, and discretisations of the supremum defining $\thfr$ extrapolate to $\thfr\approx0.384\pm0.003$
+(single method, no proved direction); these values enter no statement (\cref{rem:theta-numerics}).
+
+\emph{Relative entropy.} For a unitary orbit $\omega\circ\Ad e^{isO}$ of the vacuum, with $O$ self-adjoint,
+affiliated with the algebra itself and with the vacuum vector in its domain, the relative entropy has an exact spectral representation in terms of the
+modular operator, in every von Neumann algebra; it yields
+$\liminf_{s\to0}s^{-2}\relent{\omega}{\omega\circ\Ad e^{isO}}\ge\frac12\gKM$ with the Kubo--Mori form $\gKM$ of
+$O\Omega$, and equality of the limit under an analyticity condition on $O$ (\cref{thm:km}). For the generator
+$T(\fc)$ of the recovery curve of Theorem~B, whose test function is not supported in $I$, we have not shown that it
+is affiliated with $\cA(I)$, and the identity is not known to apply to this curve (\cref{rem:km-recovery}). We formulate the relative-entropy analogue of Theorem~B as a conjecture.
+
+\begin{introconj}[\Cref{conj:s2}]
+For every conformal net with central charge $c$, in the half-line chart,
+$\relent{\omega}{\omega\circ\Ad U_s|_{\cA(I)}}=\frac c{12}s^2+o(s^2)$ as $s\to0$.
+\end{introconj}
+
+By Theorem~B the conjectured coefficient is $\pi^2\ftwo$. Numerical evaluations for $c=1$, each by a single
+method, give $0.083(2)$ for the $U(1)$ current with a tail law of exponent $1$ in the extrapolation (other tail
+laws give values from $0.0782$ to $0.0824$), and $0.0837(5)$ for
+a second-order functional of the free-fermion symbol, where the uncertainty is the spread of two extrapolations,
+against $1/12\approx0.0833$; neither extrapolated value has a proved direction (\cref{rem:numerics}).
+
+\subsection{Relation to the literature}\label{ss:intro-literature}
+
+The operator-algebraic computation of entropic quantities of chiral conformal nets by Longo and Xu \cite{LX}
+gives the Markov defect \eqref{eq:intro-LX}. Its comparison with the recovery errors found here is a comparison
+of orders: for the free fermion the defect is $\frac c6\zcr+O(\zcr^2)$, $c=r$, while the error of the compression is
+$\ftwo\zcr^2(1+o(1))$ and that of the Petz map $4\ftwo\zcr^2(1+o(1))$.
+
+Exact recovery and sufficiency in von Neumann algebras are characterised through the Petz map in \cite{JP}. The
+recovery bounds of Fawzi--Renner \cite{FR} and of Junge, Renner, Sutter, Wilde and Winter \cite{JRSWW} are
+proved for states of tripartite systems of type I, and \cite{FHSW} establishes the strengthened monotonicity of
+relative entropy, with rotated Petz maps, for inclusions of general von Neumann algebras. Section~4.2 of
+\cite{FHSW} discusses the rotated Petz maps of half-sided modular inclusions, for which they are implemented by the
+translations of the inclusion; \cref{prop:petz-borchers} derives this identification for the free fermion from
+\cite[Thm.~II.9]{Borchers}. These results bound the error of a recovery map in terms of an entropy difference. The
+present paper evaluates the fidelity of specific recovery maps directly and compares it with the best recovery.
+
+Vardhan, Wei and Zou \cite{VWZ} studied the twirled Petz map for three adjacent intervals in the vacuum of a
+$(1+1)$-dimensional conformal field theory. They argue, using the replica method, that fidelity, relative entropy
+and trace distance of the recovered state depend only on the central charge and the cross ratio
+$\mathsf x=\zcr/(1+\zcr)$ \cite[Abstract and p.~6]{VWZ}, and from lattice simulations they find
+that $-\log\Fid$ of the Petz map is quadratic in $\mathsf x$ for small $\mathsf x$, with the coefficient $0.070\,c$
+determined numerically, and power laws with exponents decreasing in the rotation parameter for the rotated maps
+\cite[eq.~(2.13) and Fig.~5, p.~12]{VWZ}. For the massless Dirac fermion ($c=1$), \cref{thm:two-chirality} and
+\cref{thm:A} give for the Petz map $-\log\Fid=2\Phi(2\zcr)=\frac2{3\pi^2}\zcr^2(1+o(1))$, with
+$2/(3\pi^2)\approx0.0675$, and $\zcr^2=\mathsf x^2+O(\mathsf x^3)$. For the tensor product of two chiral
+conformal nets, one for each light ray, the corresponding law, with a sign fixed by the orientation conventions,
+is \cref{conj:2d}. For chiral nets, Theorem~B establishes the universality of the
+second-order coefficient of the compression. The lattice exponents of \cite{VWZ} are discussed in
+\cref{rem:numerics}, and their sequential protocols \cite[Sec.~5, pp.~43--45]{VWZ} in \cref{cor:vwz}.
+
+The compression field $\fc$ is $C^1$ but not smooth at the corner. Its implementation rests on the stress tensor
+smeared with continuous fields of finite $\norm\cdot_{3/2}$-norm, which Carpi and Weiner showed to be essentially
+self-adjoint on the finite-energy vectors and continuous in the strong resolvent sense
+\cite[Thm.~4.4, p.~13, and Prop.~4.5, p.~14]{CW}; the definition of a conformal net follows \cite[Sec.~4]{CDIT}.
+For fermionic Gaussian states of finite systems a formula for the fidelity is derived in
+\cite[Sec.~IV, p.~6]{SW}. \Cref{thm:qf-fidelity} states the form used here for gauge-invariant quasi-free states and
+passes to the local von Neumann algebras of the free fermion by finite-dimensional approximation.
+
+\subsection{Organisation}\label{ss:intro-organisation}
+
+\Cref{sec:prelim} collects conformal nets and their stress tensor, the geometry with the cross ratio
+$\zcr$ and the recovery variable $\zeta$, the fidelity together with the Bures form and its second variation, the conditional mutual
+information, and the free fermion with its conformal structure. \Cref{sec:fermion} treats the free fermion: the
+Petz maps of $\cF_r(B)\subset\cF_r(BC)$, the compression $\alpha_s$, the fidelity of quasi-free states, the two
+halves of Theorem~A and the global bounds. \Cref{sec:universality} implements the compression in an arbitrary
+conformal net and proves Theorem~B. \Cref{sec:networks} develops the corner calculus, proves rigidity, computes the
+corner kernel and proves the network law. \Cref{sec:optimality} compares the compression with the Petz maps and
+with arbitrary recovery channels. \Cref{sec:outlook} contains the identity for the relative entropy on unitary
+orbits, the conjectures and the numerical evidence. Page numbers in citations of works listed with an arXiv
+number refer to the arXiv version.

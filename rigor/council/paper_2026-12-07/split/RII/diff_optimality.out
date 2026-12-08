@@ -1,0 +1,463 @@
+4c4
+< $r$-component free fermion $\cF_r$ (so $c=r$), with the geometry of \cref{def:geometry} and the
+---
+> $r$-component free fermion $\cF_r$ (so $c=r$), with the geometry of \cite[Definition~\ref{I-def:geometry}]{PartI} and the
+9c9
+< Write $\theta$ for the grading automorphism of $\cF_r(K)$, $\theta(a(f))=-a(f)$.
+---
+> The grading automorphism of $\cF_r(K)$ is $\Ad\Gamma(-\one)$, with $\Gamma(-\one)a(f)\Gamma(-\one)=-a(f)$.
+13c13
+< ($\alpha\circ\theta=\theta\circ\alpha$) map $\alpha\colon\cF_r(BC)\to\cF_r(B)$ for which there is a
+---
+> ($\alpha\circ\Ad\Gamma(-\one)=\Ad\Gamma(-\one)\circ\alpha$) map $\alpha\colon\cF_r(BC)\to\cF_r(B)$ for which there is a
+33c33
+< Let $\alpha_s$ $(s\ge\sstar)$ be the normal $*$-isomorphism of \cref{thm:normal}, $\alpha^{\rm P}$
+---
+> Let $\alpha_s$ $(s\ge\sstar)$ be the normal $*$-isomorphism of \cite[Theorem~\ref{I-thm:normal}]{PartI}, $\alpha^{\rm P}$
+35c35
+< (\cref{prop:petz-borchers}).
+---
+> (\cite[Proposition~\ref{I-prop:petz-borchers}]{PartI}).
+39c39
+<  $\zeta$ as in \eqref{eq:zeta}. The compression ($s=\sstar$) has error $\Phi(\zcr)$, the Petz map
+---
+>  $\zeta$ as in \cite[(\ref{I-eq:zeta})]{PartI}. The compression ($s=\sstar$) has error $\Phi(\zcr)$, the Petz map
+49c49
+< (1) By \cref{thm:normal}, $\alpha_s$ is a normal $*$-isomorphism of $\cF_r(I)$ onto
+---
+> (1) By \cite[Theorem~\ref{I-thm:normal}]{PartI}, $\alpha_s$ is a normal $*$-isomorphism of $\cF_r(I)$ onto
+56,57c56,57
+< \eqref{eq:opt-recovered}, and its error is $\Phi(\zeta)$ by \cref{def:Phi,lem:moebius-ff}. By
+< \cref{prop:petz-borchers}, $\alpha^{\rm P}$ and $\alpha^{\rm P}_t$ coincide on $\cF_r(BC)$ with
+---
+> \eqref{eq:opt-recovered}, and its error is $\Phi(\zeta)$ by \cite[Definition~\ref{I-def:Phi} and~Lemma~\ref{I-lem:moebius-ff}]{PartI}. By
+> \cite[Proposition~\ref{I-prop:petz-borchers}]{PartI}, $\alpha^{\rm P}$ and $\alpha^{\rm P}_t$ coincide on $\cF_r(BC)$ with
+59c59
+< generators $a(f)$, $f\in\hh_{BC}$. By \cref{lem:cross-ratio}, $\zeta=\zcr$ at $s=\sstar$, and $\zeta$
+---
+> generators $a(f)$, $f\in\hh_{BC}$. By \cite[Lemma~\ref{I-lem:cross-ratio}]{PartI}, $\zeta=\zcr$ at $s=\sstar$, and $\zeta$
+61c61
+< inequalities follow from the definition of $\Phiopt$ and from \cref{prop:monotone}, since
+---
+> inequalities follow from the definition of $\Phiopt$ and from \cite[Proposition~\ref{I-prop:monotone}]{PartI}, since
+64c64
+< (2) \Cref{thm:A} gives $\Phi(\zeta)/\zeta^2\to\ftwo$ as $\zeta\to0$; evaluate at $\zeta=\zcr$ and
+---
+> (2) \cite[Theorem~\ref{I-thm:A}]{PartI} gives $\Phi(\zeta)/\zeta^2\to\ftwo$ as $\zeta\to0$; evaluate at $\zeta=\zcr$ and
+68c68
+< (3) This is \cref{thm:global-bound} at $\zeta=\zcr$.
+---
+> (3) This is \cite[Theorem~\ref{I-thm:global-bound}]{PartI} at $\zeta=\zcr$.
+71c71
+< A rate is available only for the upper bound (item (3) and \cref{cor:cubic}). Whether the compression is optimal is the subject of
+---
+> A rate is available only for the upper bound (item (3) and \cite[Corollary~\ref{I-cor:cubic}]{PartI}). Whether the compression is optimal is the subject of
+75c75
+< $\hh=L^2(\RR;\CC^r)$; with the Fourier convention of \cref{def:fermion},
+---
+> $\hh=L^2(\RR;\CC^r)$; with the Fourier convention of \cite[Definition~\ref{I-def:fermion}]{PartI},
+107,109c107,109
+< $\Gamma_{\rm sd}(f\oplus g):=\mathsf Kg\oplus\mathsf Kf$, $\mathsf B(f\oplus g):=a(f)+a^*(\mathsf Kg)$ and
+< $P_{\rm sd}:=(\one-P)\oplus\mathsf KP\mathsf K$. Then $\mathsf B$ is antilinear,
+< $\mathsf B(F)^*=\mathsf B(\Gamma_{\rm sd} F)$, $\{\mathsf B(F),\mathsf B(G)^*\}=\ip FG$,
+---
+> $\Gamma_{\rm sd}(f\oplus g):=\mathsf Kg\oplus\mathsf Kf$, $\phi_{\rm sd}(f\oplus g):=a(f)+a^*(\mathsf Kg)$ and
+> $P_{\rm sd}:=(\one-P)\oplus\mathsf KP\mathsf K$. Then $\phi_{\rm sd}$ is antilinear,
+> $\phi_{\rm sd}(F)^*=\phi_{\rm sd}(\Gamma_{\rm sd} F)$, $\{\phi_{\rm sd}(F),\phi_{\rm sd}(G)^*\}=\ip FG$,
+111c111
+< $\norm{\mathsf B(F)\Omega}^2=\norm{Pf}^2+\norm{(\one-P)\mathsf Kg}^2=\norm{(\one-P_{\rm sd})F}^2$. Hence the
+---
+> $\norm{\phi_{\rm sd}(F)\Omega}^2=\norm{Pf}^2+\norm{(\one-P)\mathsf Kg}^2=\norm{(\one-P_{\rm sd})F}^2$. Hence the
+114,115c114,115
+< $\mathsf B(F)\Omega=P_{\rm sd}\Gamma_{\rm sd} F$. The subspace $\mathfrak q:=\mathfrak k\oplus\mathfrak k$ is
+< $\Gamma_{\rm sd}$-invariant, $\mathsf M(\mathfrak q):=\{\mathsf B(F):F\in\mathfrak q\}''=\mathrm{CAR}(\mathfrak k)''$, and the
+---
+> $\phi_{\rm sd}(F)\Omega=P_{\rm sd}\Gamma_{\rm sd} F$. The subspace $\mathfrak q:=\mathfrak k\oplus\mathfrak k$ is
+> $\Gamma_{\rm sd}$-invariant, $\cM_{\rm sd}(\mathfrak q):=\{\phi_{\rm sd}(F):F\in\mathfrak q\}''=\mathrm{CAR}(\mathfrak k)''$, and the
+123c123
+< for $\mathsf M(\mathfrak q)$ \cite[Lemma~3.3 and Prop.~3.4, p.~10]{BJL} (Lemma~3.3 turns the vanishing intersections into the density conditions of Prop.~3.4), and the following hold
+---
+> for $\cM_{\rm sd}(\mathfrak q)$ \cite[Lemma~3.3 and Prop.~3.4, p.~10]{BJL} (Lemma~3.3 turns the vanishing intersections into the density conditions of Prop.~3.4), and the following hold
+125c125
+< $(\mathsf M(\mathfrak q),\Omega)$, its modular operator and its modular conjugation leave every
+---
+> $(\cM_{\rm sd}(\mathfrak q),\Omega)$, its modular operator and its modular conjugation leave every
+150c150
+< Let $\Phi$ be the recovery error of \cref{def:Phi} for $r=1$, and let $\zcr$ be the cross ratio of
+---
+> Let $\Phi$ be the recovery error of \cite[Definition~\ref{I-def:Phi}]{PartI} for $r=1$, and let $\zcr$ be the cross ratio of
+169c169
+< $\zcr(1+e^{2\pi t})$ increases in $t$ and $\Phi$ is nondecreasing (\cref{prop:monotone}).
+---
+> $\zcr(1+e^{2\pi t})$ increases in $t$ and $\Phi$ is nondecreasing (\cite[Proposition~\ref{I-prop:monotone}]{PartI}).
+182,183c182,183
+< $\mathsf B(F)=c(P_{\rm sd}\Gamma_{\rm sd} F)^*+c(P_{\rm sd}F)$ in terms of the creation and annihilation
+< operators of \cite[p.~5]{BJL}, we obtain $U^{\rm P}_t\mathsf B(F)(U^{\rm P}_t)^*=\mathsf B(\tilde v_tF)$. For the
+---
+> $\phi_{\rm sd}(F)=c(P_{\rm sd}\Gamma_{\rm sd} F)^*+c(P_{\rm sd}F)$ in terms of the creation and annihilation
+> operators of \cite[p.~5]{BJL}, we obtain $U^{\rm P}_t\phi_{\rm sd}(F)(U^{\rm P}_t)^*=\phi_{\rm sd}(\tilde v_tF)$. For the
+191c191
+< \emph{Step 2: the two blocks.} By \cref{prop:petz-borchers,thm:normal}, $\beta^{\Pp}_t=\alpha^{\rm P}_t$
+---
+> \emph{Step 2: the two blocks.} By \cite[Proposition~\ref{I-prop:petz-borchers} and~Theorem~\ref{I-thm:normal}]{PartI}, $\beta^{\Pp}_t=\alpha^{\rm P}_t$
+194,196c194,196
+< \cref{def:fermion} with $\ip{\mathsf Kg}{\Pp\mathsf Kf}=\overline{\ip g{\Pm f}}$ gives
+< $\omega_{\Pp}\circ\tau=\overline{\omega_{\Pm}}$. Hence $\widehat{\mathsf K}(x\Omega_{\Pm}):=\tau(x)\Omega_{\Pp}$
+< defines an antiunitary $\widehat{\mathsf K}$ between the two Fock spaces (isometric because
+---
+> \cite[Definition~\ref{I-def:fermion}]{PartI} with $\ip{\mathsf Kg}{\Pp\mathsf Kf}=\overline{\ip g{\Pm f}}$ gives
+> $\omega_{\Pp}\circ\tau=\overline{\omega_{\Pm}}$. Hence $\Theta_{\mathsf K}(x\Omega_{\Pm}):=\tau(x)\Omega_{\Pp}$
+> defines an antiunitary $\Theta_{\mathsf K}$ between the two Fock spaces (isometric because
+198c198
+< $\widehat{\mathsf K}x\widehat{\mathsf K}^*=\tau(x)$; it maps $\mathrm{CAR}(\hh_{\mathcal X})''$ onto $\mathrm{CAR}(\hh_{\mathcal X})''$. Conjugation
+---
+> $\Theta_{\mathsf K}x\Theta_{\mathsf K}^*=\tau(x)$; it maps $\mathrm{CAR}(\hh_{\mathcal X})''$ onto $\mathrm{CAR}(\hh_{\mathcal X})''$. Conjugation
+205,207c205,207
+< $a(f\oplus g)=a(f)\otimes\one+\Upsilon_+\otimes a(g)$, $\Upsilon_+$ the grading unitary of
+< $\cH_+$, and $\Omega_{\rm D}=\Omega_+\otimes\Omega_-$. Let $\varphi_+:=\omega_+\circ\alpha_{s_t}$ on
+< $\cF_1(I)$ (\cref{thm:normal}) and $\varphi_-:=\overline{\omega_+\circ\alpha_{s_{-t}}\circ\tau}$ on
+---
+> $a(f\oplus g)=a(f)\otimes\one+\Gamma_+(-\one)\otimes a(g)$, $\Gamma_\pm(-\one)$ the parities of
+> $\cH_\pm$, and $\Omega_{\rm D}=\Omega_+\otimes\Omega_-$. Let $\varphi_+:=\omega_+\circ\alpha_{s_t}$ on
+> $\cF_1(I)$ (\cite[Theorem~\ref{I-thm:normal}]{PartI}) and $\varphi_-:=\overline{\omega_+\circ\alpha_{s_{-t}}\circ\tau}$ on
+209c209
+< $\omega_+\circ\alpha_{s_{-t}}$, then $\widehat{\mathsf K}^*\eta$ represents $\varphi_-$. Both states are even.
+---
+> $\omega_+\circ\alpha_{s_{-t}}$, then $\Theta_{\mathsf K}^*\eta$ represents $\varphi_-$. Both states are even.
+212c212
+< component algebras (the factor $\Upsilon_+$ only appears with odd $x_-$, where both sides vanish).
+---
+> component algebras (the factor $\Gamma_+(-\one)$ only appears with odd $x_-$, where both sides vanish).
+229c229
+< all positive invertible $x_\pm$: the even part $y_{\rm e}=\frac12(y+\theta(y))$ of a positive
+---
+> all positive invertible $x_\pm$: the even part $y_{\rm e}=\frac12(y+\Gamma_\pm(-\one)y\Gamma_\pm(-\one))$ of a positive
+233c233
+< $e^{-\Phi(\zcr(1+e^{2\pi t}))}$ by (1). Since $\widehat{\mathsf K}^*$ maps the vector representatives of
+---
+> $e^{-\Phi(\zcr(1+e^{2\pi t}))}$ by (1). Since $\Theta_{\mathsf K}^*$ maps the vector representatives of
+235c235
+< $\abs{\ip{\widehat{\mathsf K}^*\xi}{\widehat{\mathsf K}^*\eta}}=\abs{\ip\xi\eta}$, the second factor is
+---
+> $\abs{\ip{\Theta_{\mathsf K}^*\xi}{\Theta_{\mathsf K}^*\eta}}=\abs{\ip\xi\eta}$, the second factor is
+251c251
+< gauge-invariant quasi-free state on $\mathrm{CAR}(\mathfrak k)$ with symbol $Q$ (\cref{def:fermion}).
+---
+> gauge-invariant quasi-free state on $\mathrm{CAR}(\mathfrak k)$ with symbol $Q$ (\cite[Definition~\ref{I-def:fermion}]{PartI}).
+295,298c295,298
+< $\iota:\mathrm{CAR}(\mathfrak k_2)\to\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)$. In finite
+< dimensions $\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)=B(\Fock(\mathfrak k_1)\otimes
+< \Fock(\mathfrak k_E))$ through $a(f\oplus e)\mapsto a(f)\otimes\one+\Upsilon_1\otimes a(e)$,
+< $\Upsilon_1$ the grading unitary of $\Fock(\mathfrak k_1)$. Let $\rho_E$ be the density matrix of
+---
+> $\jmath:\mathrm{CAR}(\mathfrak k_2)\to\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)$. In finite
+> dimensions $\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)=B(\Fock(\mathfrak k_1)\otimes
+> \Fock(\mathfrak k_E))$ through $a(f\oplus e)\mapsto a(f)\otimes\one+\Gamma_1(-\one)\otimes a(e)$,
+> $\Gamma_1(-\one)$ the parity of $\Fock(\mathfrak k_1)$. Let $\rho_E$ be the density matrix of
+300c300
+< $\mathcal E(w):=\Tr_{E}[(\one\otimes\rho_E)w]$, a unital completely positive map onto
+---
+> $\mathcal Q(w):=\Tr_{E}[(\one\otimes\rho_E)w]$, a unital completely positive map onto
+302,305c302,305
+< $\alpha:=\mathcal E\circ\iota$; it is linear, unital, completely positive and even. For a monomial
+< $w=x(\Upsilon_1^k\otimes y)$ with $x\in\mathrm{CAR}(\mathfrak k_1)\otimes\one$ and $y$ homogeneous,
+< $(\omega_Q\otimes\omega_{Q_E})(w)$ vanishes for odd $y$ and equals $\omega_Q(x\Upsilon_1^k)
+< \omega_{Q_E}(y)$ otherwise; by the Wick formula of \cref{def:fermion} for the block-diagonal
+---
+> $\alpha:=\mathcal Q\circ\jmath$; it is linear, unital, completely positive and even. For a monomial
+> $w=x(\Gamma_1(-\one)^k\otimes y)$ with $x\in\mathrm{CAR}(\mathfrak k_1)\otimes\one$ and $y$ homogeneous,
+> $(\omega_Q\otimes\omega_{Q_E})(w)$ vanishes for odd $y$ and equals $\omega_Q(x\Gamma_1(-\one)^k)
+> \omega_{Q_E}(y)$ otherwise; by the Wick formula of \cite[Definition~\ref{I-def:fermion}]{PartI} for the block-diagonal
+307,308c307,308
+< Q_E}$ on monomials in the $a(f\oplus e)$, hence everywhere. Since $\iota$ maps a monomial in the
+< $a^\#(g)$ to the same monomial in the $a^\#(\mathsf W^*g)$, $\omega_{Q\oplus Q_E}\circ\iota$ is the
+---
+> Q_E}$ on monomials in the $a(f\oplus e)$, hence everywhere. Since $\jmath$ maps a monomial in the
+> $a^\#(g)$ to the same monomial in the $a^\#(\mathsf W^*g)$, $\omega_{Q\oplus Q_E}\circ\jmath$ is the
+310c310
+< $\omega_Q\circ\mathcal E=\omega_Q\otimes\omega_{Q_E}$, this is $\omega_Q\circ\alpha=\omega_{XQX^*+Y}$.
+---
+> $\omega_Q\circ\mathcal Q=\omega_Q\otimes\omega_{Q_E}$, this is $\omega_Q\circ\alpha=\omega_{XQX^*+Y}$.
+373c373
+< $U_\varphi$ commutes with $\Delta_B$. Since $\gamma_\varphi(\mathsf B(F))=\mathsf B(\mathsf u_\varphi F)$ with
+---
+> $U_\varphi$ commutes with $\Delta_B$. Since $\gamma_\varphi(\phi_{\rm sd}(F))=\phi_{\rm sd}(\mathsf u_\varphi F)$ with
+401c401
+< $P_{\rm sd}\Gamma_{\rm sd}(f\oplus g)=\mathsf B(f\oplus g)\Omega=a(f)\Omega+a^*(Cg)\Omega$ and
+---
+> $P_{\rm sd}\Gamma_{\rm sd}(f\oplus g)=\phi_{\rm sd}(f\oplus g)\Omega=a(f)\Omega+a^*(\mathsf Kg)\Omega$ and
+495,496c495,498
+< and, for a bounded self-adjoint $\delta$ on $\hh_I$, $\gQ(\delta):=\sup_{0\ne\tau\in\mathcal T}
+< (\Tr\tau\delta)^2/(8V(\tau))\in[0,\infty]$. Since $Q_{\rm rec}$ is bounded on $\Cqf$ (see the proof
+---
+> and, for a bounded self-adjoint $\delta$ on $\hh_I$,
+> \[
+> \gQ^{\sup}(\delta):=\sup_{0\ne\tau\in\mathcal T}\frac{(\Tr\tau\delta)^2}{8V(\tau)}\in[0,\infty].
+> \] Since $Q_{\rm rec}$ is bounded on $\Cqf$ (see the proof
+501c503
+< $\iint\abs\delta^2/\nu<\infty$, this $\gQ(\delta)$ is \eqref{eq:net-gQ} with $r=1$: for $\tau\ne0$ the
+---
+> $\iint\abs\delta^2/\nu<\infty$, then $\gQ^{\sup}(\delta)=\gQ(\delta)$ of \eqref{eq:net-gQ} with $r=1$: for $\tau\ne0$ the
+524c526
+< \sup_{0\ne\tau\in\mathcal T}\frac{\mathsf d(\tau)_+^2}{8V(\tau)}=\min_{(X,Z)\in\Cqf}\gQ\bigl(Q-Q_{\rm rec}(X,Z)\bigr).
+---
+> \sup_{0\ne\tau\in\mathcal T}\frac{\mathsf d(\tau)_+^2}{8V(\tau)}=\min_{(X,Z)\in\Cqf}\gQ^{\sup}\bigl(Q-Q_{\rm rec}(X,Z)\bigr).
+537c539
+< formula of \cref{def:fermion} for the gauge-invariant quasi-free state $\omega$,
+---
+> formula of \cite[Definition~\ref{I-def:fermion}]{PartI} for the gauge-invariant quasi-free state $\omega$,
+595c597
+< $\sup_\tau L(\tau;X,Z)=\gQ(\delta(X,Z))$. On the left, $\inf_{\Cqf}L(\tau;\cdot)=
+---
+> $\sup_\tau L(\tau;X,Z)=\gQ^{\sup}(\delta(X,Z))$. On the left, $\inf_{\Cqf}L(\tau;\cdot)=
+599c601
+< $\gQ\circ\delta$ is a supremum of continuous functions on the compact set $\Cqf$, hence lower
+---
+> $\gQ^{\sup}\circ\delta$ is a supremum of continuous functions on the compact set $\Cqf$, hence lower
+604,605c606,607
+< right side of (3) is at most $\gQ$ of the compression defect. Whether it is smaller is not decided
+< here. The next subsection proves, for the exact fidelity rather than for $\gQ$, an upper bound
+---
+> right side of (3) is at most $\gQ^{\sup}$ of the compression defect. Whether it is smaller is not decided
+> here. The next subsection proves, for the exact fidelity rather than for $\gQ^{\sup}$, an upper bound
+613,615c615,617
+< $B=(0,1/(1+\zcr))$. We write $P:=\Pp$, $P^\perp:=\Pm$, $E:=E_{BC}$, $E^c:=E_{I^c}$ with
+< $I^c=(1,\infty)$, and $\widetilde W_s$ for the unitary group of \cref{lem:implementer}. By
+< \cref{lem:fer-Gamma}, which is stated in this chart, $s^{-1}(P-\widetilde W_s^*P\widetilde W_s)\to\mathfrak G$
+---
+> $B=(0,1/(1+\zcr))$. We write $E:=E_{BC}$, $E^c:=E_{I^c}$ with
+> $I^c=(1,\infty)$, and $\widetilde W_s$ for the unitary group of \cite[Lemma~\ref{I-lem:implementer}]{PartI}. By
+> \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI}, which is stated in this chart, $s^{-1}(\Pp-\widetilde W_s^*\Pp\widetilde W_s)\to\mathfrak G$
+617,618c619,620
+< Let $\mathfrak H:=\Stwo(P\hh,P^\perp\hh)$, the Hilbert--Schmidt operators $\mathfrak b$ on $\hh$ with
+< $\mathfrak b=P^\perp\mathfrak bP$, as a real Hilbert space with inner product $\operatorname{Re}\Tr(\mathfrak b_1^*\mathfrak b_2)$; angles
+---
+> Let $\mathfrak H:=\Stwo(\Pp\hh,\Pm\hh)$, the Hilbert--Schmidt operators $\mathfrak b$ on $\hh$ with
+> $\mathfrak b=\Pm\mathfrak b\Pp$, as a real Hilbert space with inner product $\operatorname{Re}\Tr(\mathfrak b_1^*\mathfrak b_2)$; angles
+621,622c623,624
+< \Nvis:=\{P^\perp\ell P:\ \ell=\ell^*=E_I\ell E_I\ \text{of finite rank}\},\\
+< \Ext:=\{P^\perp ZP:\ Z^*=-Z=-E^cZE^c\ \text{of finite rank}\},
+---
+> \Nvis:=\{\Pm\ell \Pp:\ \ell=\ell^*=E_I\ell E_I\ \text{of finite rank}\},\\
+> \Ext:=\{\Pm Z\Pp:\ Z^*=-Z=-E^cZE^c\ \text{of finite rank}\},
+628c630
+< \item $\ip x{(\widetilde W_t^*P\widetilde W_t-P)y}=\int_0^t\ip x{\widetilde W_\sigma^*C_0\widetilde
+---
+> \item $\ip x{(\widetilde W_t^*\Pp\widetilde W_t-\Pp)y}=\int_0^t\ip x{\widetilde W_\sigma^*C_0\widetilde
+630,633c632,635
+< \item $\norm{t^{-1}(\widetilde W_t^*P\widetilde W_t-P)-C_0}_2\to0$ as $t\to0$.
+< \item $C_0=C_0^*$, $PC_0P=P^\perp C_0P^\perp=0$, and $EC_0E=0$.
+< \item With $M:=-P^\perp C_0P\in\mathfrak H$: $t^{-1}P^\perp\widetilde W_tP\to M$ and
+< $t^{-1}P\widetilde W_tP^\perp\to-M^*$ in $\Stwo$ as $t\to0$.
+---
+> \item $\norm{t^{-1}(\widetilde W_t^*\Pp\widetilde W_t-\Pp)-C_0}_2\to0$ as $t\to0$.
+> \item $C_0=C_0^*$, $\Pp C_0\Pp=\Pm C_0\Pm=0$, and $EC_0E=0$.
+> \item With $b:=-\Pm C_0\Pp=\Pm\mathfrak G\Pp\in\mathfrak H$, which is $-\Pm\Lie{\fc}\Pp$ in the notation of \cref{lem:fer-Gamma}: $t^{-1}\Pm\widetilde W_t\Pp\to b$ and
+> $t^{-1}\Pp\widetilde W_t\Pm\to-b^*$ in $\Stwo$ as $t\to0$.
+638,639c640,641
+< (1) By \cref{lem:fer-Gamma}, the group $(\widetilde W_s)$ satisfies the hypothesis of
+< \cref{thm:index-zero} with $C=\mathfrak G=-C_0$, so $P-\widetilde W_t^*P\widetilde W_t=\int_0^t\widetilde
+---
+> (1) By \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI}, the group $(\widetilde W_s)$ satisfies the hypothesis of
+> \cite[Theorem~\ref{I-thm:index-zero}]{PartI} with $C=\mathfrak G=-C_0$, so $\Pp-\widetilde W_t^*\Pp\widetilde W_t=\int_0^t\widetilde
+643,652c645,646
+< (2) For $C\in\Stwo$ and an orthonormal basis $(e_k)$,
+< $\norm{(\widetilde W_\sigma-\one)C}_2^2=\sum_k\norm{(\widetilde W_\sigma-\one)Ce_k}^2\to0$ as
+< $\sigma\to0$ by dominated convergence (each term is $\le4\norm{Ce_k}^2$); applied to $C_0$ and
+< $C_0^*$ this gives $\norm{F(\sigma)-C_0}_2\to0$ for
+< $F(\sigma):=\widetilde W_\sigma^*C_0\widetilde W_\sigma$, since
+< $F(\sigma)-C_0=\widetilde W_\sigma^*C_0(\widetilde W_\sigma-\one)+(\widetilde W_\sigma^*-\one)C_0$.
+< For a finite-rank $T$, (1) gives $\Tr(T^*\mathsf Y_t)=\int_0^t\Tr(T^*(F(\sigma)-C_0))\,d\sigma$ with
+< $\mathsf Y_t:=\widetilde W_t^*P\widetilde W_t-P-tC_0$, so $\abs{\Tr(T^*\mathsf Y_t)}\le\norm T_2\abs t\,
+< \sup_{\abs\sigma\le\abs t}\norm{F(\sigma)-C_0}_2$. Hence $\mathsf Y_t\in\Stwo$ with
+< $\norm{\mathsf Y_t}_2\le\abs t\sup_{\abs\sigma\le\abs t}\norm{F(\sigma)-C_0}_2=o(t)$.
+---
+> (2) This is the convergence $s^{-1}\mathfrak G_s\to\mathfrak G$ of \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI}, since
+> $\widetilde W_t^*\Pp\widetilde W_t-\Pp=-\mathfrak G_t$ and $C_0=-\mathfrak G$.
+654,659c648,652
+< (3) $p_t:=\widetilde W_t^*P\widetilde W_t$ is a self-adjoint projection and, by (2),
+< $p_t=P+tC_0+o(t)$ in norm. Comparing $p_t^2=p_t$ and $p_t^*=p_t$ at first order gives
+< $PC_0+C_0P=C_0=C_0^*$; multiplying by $P$, resp.\ $P^\perp$, on both sides gives $PC_0P=0$ and
+< $P^\perp C_0P^\perp=0$. For $s\ge0$ and $f\in\hh_{BC}$ we have $\widetilde W_sf=\widehat W_sf$
+< (\cref{lem:implementer} and \eqref{eq:fer-What}), and $\widehat W_s$ commutes with $P$
+< (\cref{lem:fer-J}); so $E(p_s-P)E=E(\widehat W_s^*P\widehat W_s-P)E=0$ for $s>0$, and (2) gives
+---
+> (3) By \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI}, $\mathfrak G$ is self-adjoint and $\Pp\mathfrak G\Pp=\Pm\mathfrak G\Pm=0$; as
+> $C_0=-\mathfrak G$, this gives the first two claims. Put $p_t:=\widetilde W_t^*\Pp\widetilde W_t$, a self-adjoint projection;
+> by (2), $t^{-1}(p_t-\Pp)\to C_0$ in $\Stwo$. For $s\ge0$ and $f\in\hh_{BC}$ we have $\widetilde W_sf=\breve W_sf$
+> (\cite[Lemma~\ref{I-lem:implementer}]{PartI} and \cite[(\ref{I-eq:fer-What})]{PartI}), and $\breve W_s$ commutes with $\Pp$
+> (\cite[Lemma~\ref{I-lem:fer-J}]{PartI}); so $E(p_s-\Pp)E=E(\breve W_s^*\Pp\breve W_s-\Pp)E=0$ for $s>0$, and (2) gives
+662,665c655,658
+< (4) $[P,\widetilde W_t]=\widetilde W_t(p_t-P)$. Multiplying by $P^\perp$ on the left and $P$ on the
+< right gives $-P^\perp\widetilde W_tP=P^\perp\widetilde W_t(p_t-P)P$; multiplying by $P$ on the
+< left and $P^\perp$ on the right gives $P\widetilde W_tP^\perp=P\widetilde W_t(p_t-P)P^\perp$. By (2),
+< $t^{-1}(p_t-P)\to C_0$ in $\Stwo$, and $\widetilde W_t\to\one$ strongly; for uniformly bounded
+---
+> (4) $[\Pp,\widetilde W_t]=\widetilde W_t(p_t-\Pp)$. Multiplying by $\Pm$ on the left and $\Pp$ on the
+> right gives $-\Pm\widetilde W_t\Pp=\Pm\widetilde W_t(p_t-\Pp)\Pp$; multiplying by $\Pp$ on the
+> left and $\Pm$ on the right gives $\Pp\widetilde W_t\Pm=\Pp\widetilde W_t(p_t-\Pp)\Pm$. By (2),
+> $t^{-1}(p_t-\Pp)\to C_0$ in $\Stwo$, and $\widetilde W_t\to\one$ strongly; for uniformly bounded
+667c660
+< finite-rank operators). Hence the limits are $-P^\perp C_0P=M$ and $PC_0P^\perp=-M^*$ (by (3)).
+---
+> finite-rank operators). Hence the limits are $-\Pm C_0\Pp=b$ and $\Pp C_0\Pm=-b^*$ (by (3)).
+681,682c674,675
+< $\operatorname{Re}\Tr((P^\perp\ell P)^*\mathfrak b)=\operatorname{Re}\Tr(\ell \mathfrak b)=\frac12\Tr(\ell(\mathfrak b+\mathfrak b^*))=
+< \frac12\Tr(\ell E_I(\mathfrak b+\mathfrak b^*)E_I)$, using $\mathfrak b=P^\perp\mathfrak bP$. This vanishes for all such $\ell$ if and only
+---
+> $\operatorname{Re}\Tr((\Pm\ell \Pp)^*\mathfrak b)=\operatorname{Re}\Tr(\ell \mathfrak b)=\frac12\Tr(\ell(\mathfrak b+\mathfrak b^*))=
+> \frac12\Tr(\ell E_I(\mathfrak b+\mathfrak b^*)E_I)$, using $\mathfrak b=\Pm\mathfrak b\Pp$. This vanishes for all such $\ell$ if and only
+685c678
+< $\operatorname{Re}\Tr((P^\perp ZP)^*\mathfrak b)=\operatorname{Re}\Tr(Z^*\mathfrak b)=-\frac12\Tr(Z(\mathfrak b-\mathfrak b^*))
+---
+> $\operatorname{Re}\Tr((\Pm Z\Pp)^*\mathfrak b)=\operatorname{Re}\Tr(Z^*\mathfrak b)=-\frac12\Tr(Z(\mathfrak b-\mathfrak b^*))
+689c682
+< (2) For $\mathfrak b=P^\perp ZP\in\Ext$, $\mathfrak b+\mathfrak b^*=P^\perp ZP-PZP^\perp=ZP-PZ$, and $E_IZ=ZE_I=0$, so
+---
+> (2) For $\mathfrak b=\Pm Z\Pp\in\Ext$, $\mathfrak b+\mathfrak b^*=\Pm Z\Pp-\Pp Z\Pm=Z\Pp-\Pp Z$, and $E_IZ=ZE_I=0$, so
+692c685
+< $\Xi:=\mathfrak b+\mathfrak b^*\in\Stwo$, $\Sigma:=2P-\one$, $\Sigma':=E^c\Sigma E^c$ and $\pi:=E^c\Xi E^c$. Since
+---
+> $\Xi:=\mathfrak b+\mathfrak b^*\in\Stwo$, $\Sigma:=2\Pp-\one$, $\Sigma':=E^c\Sigma E^c$ and $\pi:=E^c\Xi E^c$. Since
+702,703c695,696
+< On $\hh_{I^c}$, $\Sigma'=2A'-\one$ with $A':=E^cPE^c$, $0\le A'\le\one$. If $A'\xi=0$ then
+< $P\xi=0$, and if $A'\xi=\xi$ then $\norm{P\xi}=\norm\xi$, i.e.\ $P\xi=\xi$; so $\Ker A'$ and
+---
+> On $\hh_{I^c}$, $\Sigma'=2A'-\one$ with $A':=E^c\Pp E^c$, $0\le A'\le\one$. If $A'\xi=0$ then
+> $\Pp\xi=0$, and if $A'\xi=\xi$ then $\norm{\Pp\xi}=\norm\xi$, i.e.\ $\Pp\xi=\xi$; so $\Ker A'$ and
+710,711c703,704
+< Then $E^c\Sigma E_I\Xi E^c=0$, and $E^c\Sigma E_I=2E^cPE_I$. If $\xi\in\hh_I$ and $E^cP\xi=0$, then
+< $P\xi\in\hh_I\cap\Pp\hh=\{0\}$, so $\xi\in\hh_I\cap\Pm\hh=\{0\}$; thus $E^cPE_I$ is injective on
+---
+> Then $E^c\Sigma E_I\Xi E^c=0$, and $E^c\Sigma E_I=2E^c\Pp E_I$. If $\xi\in\hh_I$ and $E^c\Pp\xi=0$, then
+> $\Pp\xi\in\hh_I\cap\Pp\hh=\{0\}$, so $\xi\in\hh_I\cap\Pm\hh=\{0\}$; thus $E^c\Pp E_I$ is injective on
+713c706
+< and $\mathfrak b=P^\perp\Xi P=0$.
+---
+> and $\mathfrak b=\Pm\Xi \Pp=0$.
+724,725c717,718
+< \item For all sufficiently small $\zcr>0$, $\mathsf V_\zcr:=P^\perp U_\zcr P$ and $PU_\zcr P^\perp$ are
+< Hilbert--Schmidt of norm $<1$, $PU_\zcr P$ has index zero on $P\hh$, and
+---
+> \item For all sufficiently small $\zcr>0$, $\mathsf V_\zcr:=\Pm U_\zcr \Pp$ and $\Pp U_\zcr \Pm$ are
+> Hilbert--Schmidt of norm $<1$, $\Pp U_\zcr \Pp$ has index zero on $\Pp\hh$, and
+731c724
+< \frac12\norm{M-\lambda P^\perp GP+P^\perp Z_{\rm e}P}_2^2$.
+---
+> \frac12\norm{b-\lambda \Pm G\Pp+\Pm Z_{\rm e}\Pp}_2^2$.
+733c726
+< $\frac12\norm{\Pi(M-\lambda P^\perp GP)}_2^2$; hence, with $Z_{\rm e}=0$,
+---
+> $\frac12\norm{\Pi(b-\lambda \Pm G\Pp)}_2^2$; hence, with $Z_{\rm e}=0$,
+735,736c728,729
+< \limsup_{\zcr\to0}\zcr^{-2}(-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr}))\le\tfrac12\norm{\Pi(M-\lambda
+< P^\perp GP)}_2^2.
+---
+> \limsup_{\zcr\to0}\zcr^{-2}(-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr}))\le\tfrac12\norm{\Pi(b-\lambda
+> \Pm G\Pp)}_2^2.
+745,748c738,741
+< $\hh_{(0,1/(1+\zcr))}=\hh_B$ (\cref{lem:fer-flow,lem:implementer}). Since $P^\perp \mathsf R_\zcr P$ and
+< $P\mathsf R_\zcr P^\perp$ have finite rank, the off-diagonal blocks of $U_\zcr$ are Hilbert--Schmidt
+< (\cref{lem:implementer}), so $\Gamma(U_\zcr)$ exists by the implementability criterion of
+< \cref{ss:pre-fermion}, item (i), with $\Gamma(U_\zcr)a(h)\Gamma(U_\zcr)^*=a(U_\zcr h)$. Hence
+---
+> $\hh_{(0,1/(1+\zcr))}=\hh_B$ (\cite[Lemmas~\ref{I-lem:fer-flow} and~\ref{I-lem:implementer}]{PartI}). Since $\Pm \mathsf R_\zcr \Pp$ and
+> $\Pp\mathsf R_\zcr \Pm$ have finite rank, the off-diagonal blocks of $U_\zcr$ are Hilbert--Schmidt
+> (\cite[Lemma~\ref{I-lem:implementer}]{PartI}), so $\Gamma(U_\zcr)$ exists by
+> \cite[Proposition~\ref{I-prop:pre-implementability}(i)]{PartI}, with $\Gamma(U_\zcr)a(h)\Gamma(U_\zcr)^*=a(U_\zcr h)$. Hence
+759,760c752,753
+< P^\perp U_\zcr P=P^\perp\widetilde W_\zcr P\cdot P\mathsf R_\zcr P+P^\perp\widetilde W_\zcr P^\perp\cdot
+< P^\perp \mathsf R_\zcr P .
+---
+> \Pm U_\zcr \Pp=\Pm\widetilde W_\zcr \Pp\cdot \Pp\mathsf R_\zcr \Pp+\Pm\widetilde W_\zcr \Pm\cdot
+> \Pm \mathsf R_\zcr \Pp .
+762,769c755,762
+< By \cref{lem:opt-duhamel}(4), $\zcr^{-1}P^\perp\widetilde W_\zcr P\to M$ in $\Stwo$, while
+< $P\mathsf R_\zcr P\to P$ in norm, $P^\perp\widetilde W_\zcr P^\perp\to P^\perp$ strongly and
+< $\zcr^{-1}P^\perp \mathsf R_\zcr P\to P^\perp YP$ in $\Stwo$. As in the proof of \cref{lem:opt-duhamel}(4),
+< $\zcr^{-1}\mathsf V_\zcr\to M+P^\perp YP$ in $\Stwo$; in the same way $\zcr^{-1}PU_\zcr P^\perp\to
+< -M^*+PYP^\perp$. So both blocks are $O(\zcr)$ in $\Stwo$, hence of norm $<1$ for small $\zcr$. Then
+< $(PU_\zcr P)^*(PU_\zcr P)=P-PU_\zcr^*P^\perp U_\zcr P\ge(1-\norm{\mathsf V_\zcr}^2)P$ and
+< $(PU_\zcr P)(PU_\zcr P)^*\ge(1-\norm{PU_\zcr P^\perp}^2)P$, so $PU_\zcr P$ is invertible on $P\hh$
+< and has index zero. By \cref{thm:overlap}, $\abs{\ip\Omega{\Gamma(U_\zcr)\Omega}}
+---
+> By \cref{lem:opt-duhamel}(4), $\zcr^{-1}\Pm\widetilde W_\zcr \Pp\to b$ in $\Stwo$, while
+> $\Pp\mathsf R_\zcr \Pp\to \Pp$ in norm, $\Pm\widetilde W_\zcr \Pm\to \Pm$ strongly and
+> $\zcr^{-1}\Pm \mathsf R_\zcr \Pp\to \Pm Y\Pp$ in $\Stwo$. As in the proof of \cref{lem:opt-duhamel}(4),
+> $\zcr^{-1}\mathsf V_\zcr\to b+\Pm Y\Pp$ in $\Stwo$; in the same way $\zcr^{-1}\Pp U_\zcr \Pm\to
+> -b^*+\Pp Y\Pm$. So both blocks are $O(\zcr)$ in $\Stwo$, hence of norm $<1$ for small $\zcr$. Then
+> $(\Pp U_\zcr \Pp)^*(\Pp U_\zcr \Pp)=\Pp-\Pp U_\zcr^*\Pm U_\zcr \Pp\ge(1-\norm{\mathsf V_\zcr}^2)\Pp$ and
+> $(\Pp U_\zcr \Pp)(\Pp U_\zcr \Pp)^*\ge(1-\norm{\Pp U_\zcr \Pm}^2)\Pp$, so $\Pp U_\zcr \Pp$ is invertible on $\Pp\hh$
+> and has index zero. By \cite[Theorem~\ref{I-thm:overlap}]{PartI}, $\abs{\ip\Omega{\Gamma(U_\zcr)\Omega}}
+776c769
+< (3) By (2), $\norm{\mathsf V_\zcr}_2^2=\zcr^2\norm{M+P^\perp YP}_2^2+o(\zcr^2)$, and $-\log(1-x)=x+O(x^2)$.
+---
+> (3) By (2), $\norm{\mathsf V_\zcr}_2^2=\zcr^2\norm{b+\Pm Y\Pp}_2^2+o(\zcr^2)$, and $-\log(1-x)=x+O(x^2)$.
+778,780c771,773
+< (4) $\{P^\perp Z_{\rm e}P\}=\Ext$ is a real linear subspace, so the infimum of
+< $\norm{M_\lambda+P^\perp Z_{\rm e}P}_2$ over it is the distance of $M_\lambda:=M-\lambda P^\perp GP$ from
+< $\overline\Ext$, i.e.\ the norm of the projection of $M_\lambda$ onto $\overline\Ext^\perp$, which is
+---
+> (4) $\{\Pm Z_{\rm e}\Pp\}=\Ext$ is a real linear subspace, so the infimum of
+> $\norm{b_\lambda+\Pm Z_{\rm e}\Pp}_2$ over it is the distance of $b_\lambda:=b-\lambda \Pm G\Pp$ from
+> $\overline\Ext$, i.e.\ the norm of the projection of $b_\lambda$ onto $\overline\Ext^\perp$, which is
+785c778
+< Put $u:=\Pi M$ and, for $G$ as in \cref{thm:UH}, $v_G:=\Pi(P^\perp GP)$; let
+---
+> Put $u:=\Pi b$ and, for $G$ as in \cref{thm:UH}, $v_G:=\Pi(\Pm G\Pp)$; let
+804,805c797,798
+< $\Phi(\zcr)$ (\cref{prop:petz-not-optimal}(1)). By \cref{thm:UH}(4) and \cref{thm:A},
+< $\ftwo=\lim\zcr^{-2}\Phi(\zcr)\le\frac12\norm{\Pi M}_2^2$.
+---
+> $\Phi(\zcr)$ (\cref{prop:petz-not-optimal}(1)). By \cref{thm:UH}(4) and \cite[Theorem~\ref{I-thm:A}]{PartI},
+> $\ftwo=\lim\zcr^{-2}\Phi(\zcr)\le\frac12\norm{\Pi b}_2^2$.
+807,809c800,802
+< \emph{Lower half.} Let $\ell=\ell^*=E_I\ell E_I$ have finite rank and $N:=P^\perp\ell P$. The symbol
+< of $\omega\circ\alpha_\zeta$ on $\hh_I$ is $\widetilde Q_\zeta=E_I\widetilde W_\zeta^*P\widetilde
+< W_\zeta E_I$ (\cref{lem:implementer}), so by \cref{lem:opt-duhamel}(2)
+---
+> \emph{Lower half.} Let $\ell=\ell^*=E_I\ell E_I$ have finite rank and $N:=\Pm\ell \Pp$. The symbol
+> of $\omega\circ\alpha_\zeta$ on $\hh_I$ is $\widetilde Q_\zeta=E_I\widetilde W_\zeta^*\Pp\widetilde
+> W_\zeta E_I$ (\cite[Lemma~\ref{I-lem:implementer}]{PartI}), so by \cref{lem:opt-duhamel}(2)
+811,813c804,806
+< $C_0=P^\perp C_0P+PC_0P^\perp=-M-M^*$, so $\Tr(\Dd\ell)=\Tr((M+M^*)\ell)=2\operatorname{Re}\Tr(N^*M)$,
+< using $\ell=E_I\ell E_I$ and $M=P^\perp MP$. Also $\Tr(\QK I\ell(\one-\QK I)\ell)=\Tr(P\ell P^\perp\ell)
+< =\norm N_2^2$. \Cref{prop:one-particle}, applied with $\varphi=\omega$, $\psi_\zeta=\omega\circ\alpha_\zeta$
+---
+> $C_0=\Pm C_0\Pp+\Pp C_0\Pm=-b-b^*$, so $\Tr(\Dd\ell)=\Tr((b+b^*)\ell)=2\operatorname{Re}\Tr(N^*b)$,
+> using $\ell=E_I\ell E_I$ and $b=\Pm b\Pp$. Also $\Tr(\QK I\ell(\one-\QK I)\ell)=\Tr(\Pp\ell \Pm\ell)
+> =\norm N_2^2$. \cite[Proposition~\ref{I-prop:one-particle}]{PartI}, applied with $\varphi=\omega$, $\psi_\zeta=\omega\circ\alpha_\zeta$
+815,818c808,811
+< $\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*M)-4\norm N_2^2)
+< =\operatorname{Re}\Tr(N^*M)-\frac12\norm N_2^2$. The supremum of the right side over $N\in\Nvis$ is
+< $\frac12\norm{\Pi M}_2^2$ (complete the square and use density of $\Nvis$ in $\overline\Nvis$), and the
+< left side is $\ftwo$ by \cref{thm:A}.
+---
+> $\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*b)-4\norm N_2^2)
+> =\operatorname{Re}\Tr(N^*b)-\frac12\norm N_2^2$. The supremum of the right side over $N\in\Nvis$ is
+> $\frac12\norm{\Pi b}_2^2$ (complete the square and use density of $\Nvis$ in $\overline\Nvis$), and the
+> left side is $\ftwo$ by \cite[Theorem~\ref{I-thm:A}]{PartI}.
+820,821c813,814
+< \emph{The block.} $M-u=(\one-\Pi)M\perp\Nvis$, so $E_I((M-u)+(M-u)^*)E_I=0$ by
+< \cref{lem:opt-Q}(1), i.e.\ $E_I(u+u^*)E_I=E_I(M+M^*)E_I=-E_IC_0E_I$. Compressing with $E=EE_I$ and
+---
+> \emph{The block.} $b-u=(\one-\Pi)b\perp\Nvis$, so $E_I((b-u)+(b-u)^*)E_I=0$ by
+> \cref{lem:opt-Q}(1), i.e.\ $E_I(u+u^*)E_I=E_I(b+b^*)E_I=-E_IC_0E_I$. Compressing with $E=EE_I$ and
+831c824
+< over $G$. If no $G$ has $v_G\ne0$, then $\thfr=0$ and (2) follows from $\Phiopt\le\Phi$ and \cref{thm:A}.
+---
+> over $G$. If no $G$ has $v_G\ne0$, then $\thfr=0$ and (2) follows from $\Phiopt\le\Phi$ and \cite[Theorem~\ref{I-thm:A}]{PartI}.
+835c828
+< \operatorname{Re}\Tr(u^*v_G)=\operatorname{Re}\Tr(u^*P^\perp GP)=\operatorname{Re}\Tr(\mathsf L_uG)
+---
+> \operatorname{Re}\Tr(u^*v_G)=\operatorname{Re}\Tr(u^*\Pm G\Pp)=\operatorname{Re}\Tr(\mathsf N_uG)
+837,838c830,831
+< with $\mathsf L_u:=Eu^*E$, and $\operatorname{Re}\Tr(\mathsf L_uG)=\frac12\Tr((\mathsf L_u-\mathsf L_u^*)G)$ because $G^*=-G$. By (1),
+< $\mathsf L_u-\mathsf L_u^*=-2EuE$. Choose finite-rank $G_n=EG_nE$ with $G_n^*=-G_n$ and $G_n\to EuE$ in $\Stwo$ (possible
+---
+> with $\mathsf N_u:=Eu^*E$, and $\operatorname{Re}\Tr(\mathsf N_uG)=\frac12\Tr((\mathsf N_u-\mathsf N_u^*)G)$ because $G^*=-G$. By (1),
+> $\mathsf N_u-\mathsf N_u^*=-2EuE$. Choose finite-rank $G_n=EG_nE$ with $G_n^*=-G_n$ and $G_n\to EuE$ in $\Stwo$ (possible
+851c844
+< under the map $\mu_{\rm ch}$ of \cref{lem:moebius-ff}, and the unitary $\Gamma(\widehat W_{\mu_{\rm ch}})$ constructed
+---
+> under the map $\mu_{\rm ch}$ of \cite[Lemma~\ref{I-lem:moebius-ff}]{PartI}, and the unitary $\Gamma(\breve W_{\mu_{\rm ch}})$ constructed

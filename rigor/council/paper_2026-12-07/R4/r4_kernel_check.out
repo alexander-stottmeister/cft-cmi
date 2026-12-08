@@ -1,0 +1,64 @@
+== Lambda(0), Lhat(0), total weight ==
+Lambda_closed(0) vs 1/(12pi^2): lhs=0.00844343197019481428699 rhs=0.00844343197019481428699 |diff|=0.0 tol=1.0e-25 OK
+Lambda_series(0) vs 1/(12pi^2): lhs=0.00844343197019481428699 rhs=0.00844343197019481428699 |diff|=0.0 tol=1.0e-25 OK
+int Lhat dp (total weight) vs 1/(12pi^2): lhs=0.00844343197019481428699 rhs=0.00844343197019481428699 |diff|=0.0 tol=1.0e-20 OK
+lim_{p->0} Lhat(p) vs 1/(48pi): lhs=0.006631455962162305657037 rhs=0.006631455962162305657037 |diff|=2.84e-26 tol=1.0e-20 OK
+== closed form vs series vs spectral integral ==
+y=1e-6: closed vs spectral: lhs=0.008443431970163780864572 rhs=0.008443431970163780864645 |diff|=7.36e-23 tol=1.0e-20 OK
+y=1e-3: closed vs spectral: lhs=0.008443415518061356204708 rhs=0.008443415518061275058859 |diff|=8.11e-17 tol=1.0e-20 FAIL
+y=0.1: closed vs series: lhs=0.008376052140907661815936 rhs=0.008376052140907661815936 |diff|=0.0 tol=1.0e-25 OK
+y=0.1: closed vs spectral: lhs=0.008376052140907661815936 rhs=0.008376052140907661815936 |diff|=3.08e-32 tol=1.0e-20 OK
+y=0.5: closed vs series: lhs=0.007585465972010096013778 rhs=0.007585465972010096013778 |diff|=0.0 tol=1.0e-25 OK
+y=0.5: closed vs spectral: lhs=0.007585465972010096013778 rhs=0.007585465972010096013778 |diff|=0.0 tol=1.0e-20 OK
+y=1: closed vs series: lhs=0.006295550720003693731039 rhs=0.006295550720003693731039 |diff|=7.7e-34 tol=1.0e-25 OK
+y=1: closed vs spectral: lhs=0.006295550720003693731039 rhs=0.006295550720003693731039 |diff|=0.0 tol=1.0e-20 OK
+y=2: closed vs series: lhs=0.004027182166344903245892 rhs=0.004027182166344903245892 |diff|=0.0 tol=1.0e-25 OK
+y=2: closed vs spectral: lhs=0.004027182166344903245892 rhs=0.004027182166344903245892 |diff|=0.0 tol=1.0e-20 OK
+y=5: closed vs series: lhs=0.000922858952742923229109 rhs=0.000922858952742923229109 |diff|=9.63e-35 tol=1.0e-25 OK
+y=5: closed vs spectral: lhs=0.000922858952742923229109 rhs=0.000922858952742923229109 |diff|=9.63e-35 tol=1.0e-20 OK
+y=10: closed vs series: lhs=0.00007585450737215935285432 rhs=0.00007585450737215935285432 |diff|=1.2e-35 tol=1.0e-25 OK
+y=10: closed vs spectral: lhs=0.00007585450737215935285432 rhs=0.00007585450737215935285432 |diff|=1.2e-35 tol=1.0e-20 OK
+y=20: closed vs series: lhs=5.111082909908570014875e-7 rhs=5.111082909908570014875e-7 |diff|=0.0 tol=1.0e-25 OK
+y=20: closed vs spectral: lhs=5.111082909908570014875e-7 rhs=5.111082909908570014875e-7 |diff|=1.88e-37 tol=1.0e-20 OK
+y=40: closed vs series: lhs=2.320428052157409424518e-11 rhs=2.320428052157409424518e-11 |diff|=0.0 tol=1.0e-25 OK
+y=-3: closed vs series: lhs=0.002486785365367970906831 rhs=0.002486785365367970906831 |diff|=0.0 tol=1.0e-25 OK
+y=-3: closed vs spectral: lhs=0.002486785365367970906831 rhs=0.002486785365367970906831 |diff|=0.0 tol=1.0e-20 OK
+== small-y continuity and decay rate ==
+closed(1e-12) vs Lambda(0): lhs=0.00844343197019481428699 rhs=0.00844343197019481428699 |diff|=6.02e-26 tol=1.0e-10 OK
+y=10: Lambda*e^(y/2)*9pi^2 = 0.99999091995515650831  (thm:kernel(c): -> 1)
+y=20: Lambda*e^(y/2)*9pi^2 = 0.99999999958776927539  (thm:kernel(c): -> 1)
+y=40: Lambda*e^(y/2)*9pi^2 = 0.99999999999999999915  (thm:kernel(c): -> 1)
+y=80: Lambda*e^(y/2)*9pi^2 = 1.0  (thm:kernel(c): -> 1)
+== bounds of thm:kernel(c), monotonicity (d) on a grid ==
+bounds (c) and strict decrease on y in [0,40] step 0.1: OK
+== eq:net-Vint: int w^2/(cosh w + cosh a) dw = 2a(a^2+pi^2)/(3 sinh a) ==
+a=0.01: lhs=6.579693271956730722218 rhs=6.579693271956730722218 |diff|=1.58e-30 tol=1.0e-20 OK
+a=0.5: lhs=6.473290838484173127912 rhs=6.473290838484173127912 |diff|=7.89e-31 tol=1.0e-20 OK
+a=1.0: lhs=6.166095621117899144614 rhs=6.166095621117899144614 |diff|=0.0 tol=1.0e-20 OK
+a=3.0: lhs=3.767187060692930939773 rhs=3.767187060692930939773 |diff|=0.0 tol=1.0e-20 OK
+a=10.0: lhs=0.06650763110830182349854 rhs=0.06650763110830182349854 |diff|=0.0 tol=1.0e-20 OK
+== Lambda from the definition: (1/4) Re iint |D|^2/nu e^{-i k_- y/2pi} dk dk' (eq:net-D1, eq:net-gQ) ==
+y=0: definition vs closed: lhs=0.008443431949086234455937 rhs=0.008443431970194814617514 |diff|=2.11e-11 tol=1.0e-10 OK
+iint |D|^2/nu = 1/(3pi^2): lhs=0.03377372779634493782375 rhs=0.03377372788077925847006 |diff|=8.44e-11 tol=1.0e-10 OK
+== strict positive definiteness (thm:kernel(e)) ==
+min eigenvalue over 200 random configurations: 1.94959e-9 OK
+== corner-calculus example, cor:vwz arithmetic ==
+k^-_{2,1}(0) = 4/3: lhs=1.333333333333333333333 rhs=1.333333333333333333333 |diff|=1.97e-31 tol=1.0e-25 OK
+(a,b)=(0.3,1.0) P1 strength: lhs=0.3 rhs=0.3 |diff|=4.93e-32 tol=1.0e-25 OK
+P2 zeta1: lhs=0.2653846153846153846154 rhs=0.2653846153846153846154 |diff|=0.0 tol=1.0e-25 OK
+P2 zeta2: lhs=0.3 rhs=0.3 |diff|=0.0 tol=1.0e-25 OK
+P2 y_K(a): lhs=-2.036881927261039999412 rhs=-2.036881927261039999412 |diff|=0.0 tol=1.0e-25 OK
+beta_K0(a+b): lhs=0.565217391304347826087 rhs=0.565217391304347826087 |diff|=9.86e-32 tol=1.0e-25 OK
+lower-bound strength: lhs=0.2608695652173913043478 rhs=0.2608695652173913043478 |diff|=4.93e-32 tol=1.0e-25 OK
+VWZ x = a/(a+2b): lhs=0.1304347826086956521739 rhs=0.1304347826086956521739 |diff|=0.0 tol=1.0e-25 OK
+(a,b)=(0.01,2.5) P1 strength: lhs=0.004 rhs=0.004 |diff|=7.7e-34 tol=1.0e-25 OK
+P2 zeta1: lhs=0.003992031872509960159363 rhs=0.003992031872509960159363 |diff|=7.7e-34 tol=1.0e-25 OK
+P2 zeta2: lhs=0.004 rhs=0.004 |diff|=0.0 tol=1.0e-25 OK
+P2 y_K(a): lhs=-6.216606101084864798655 rhs=-6.216606101084864798655 |diff|=0.0 tol=1.0e-25 OK
+beta_K0(a+b): lhs=1.25249500998003992016 rhs=1.25249500998003992016 |diff|=0.0 tol=1.0e-25 OK
+lower-bound strength: lhs=0.003992015968063872255489 rhs=0.003992015968063872255489 |diff|=0.0 tol=1.0e-25 OK
+VWZ x = a/(a+2b): lhs=0.001996007984031936127745 rhs=0.001996007984031936127745 |diff|=3.85e-34 tol=1.0e-25 OK
+== constants ==
+(2 f2)^(-1/2) with f2=1/(12pi^2) = pi sqrt6: lhs=7.695298980971184573264 rhs=7.695298980971184573264 |diff|=0.0 tol=1.0e-25 OK
+2 g_Q(D1)|r=1 = 1/(6pi^2): lhs=0.01688686394038962857398 rhs=0.01688686394038962857398 |diff|=0.0 tol=1.0e-25 OK
+FAILURES: ['y=1e-3: closed vs spectral']

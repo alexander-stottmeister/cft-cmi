@@ -1,0 +1,93 @@
+[replace] ...\subsection{Recovery channels and the Petz map}\label{ss:opt-petz} || MAIN: Write $\theta$ for the || II: The
+[replace] ...$\theta$ for the grading automorphism of || MAIN: $\cF_r(K)$, $\theta(a(f))=-a(f)$. || II: $\cF_r(K)$ is $\Ad\Gamma(-\one)$, with $\Gamma(-\one)a(f)\Gamma(-\one)=-a(f)$.
+[replace] ...completely positive, unital, normal and even || MAIN: ($\alpha\circ\theta=\theta\circ\alpha$) || II: ($\alpha\circ\Ad\Gamma(-\one)=\Ad\Gamma(-\one)\circ\alpha$)
+[replace] ...q:=\mathfrak k\oplus\mathfrak k$ is $\Gamma_{\rm sd}$-invariant, || MAIN: $\mathsf M(\mathfrak || II: $\cM_{\rm sd}(\mathfrak
+[replace] ...$\Omega$ is cyclic and separating for || MAIN: $\mathsf M(\mathfrak || II: $\cM_{\rm sd}(\mathfrak
+[replace] ...pp.~22--23]{BJL}: the Tomita operator $S$ of || MAIN: $(\mathsf M(\mathfrak || II: $(\cM_{\rm sd}(\mathfrak
+[replace] ...symbols $\Pp$ and $\Pm$, with $a(f\oplus || MAIN: g)=a(f)\otimes\one+\Upsilon_+\otimes || II: g)=a(f)\otimes\one+\Gamma_+(-\one)\otimes
+[replace] ...and $\Pm$, with $a(f\oplus g)=a(f)\otimes\one+\Upsilon_+\otimes a(g)$, || MAIN: $\Upsilon_+$ || II: $\Gamma_\pm(-\one)$
+[replace] ...with $a(f\oplus g)=a(f)\otimes\one+\Upsilon_+\otimes a(g)$, $\Upsilon_+$ the || MAIN: grading unitary || II: parities
+[replace] ...a(g)$, $\Upsilon_+$ the grading unitary of || MAIN: $\cH_+$, || II: $\cH_\pm$,
+[replace] ...the two component algebras (the factor || MAIN: $\Upsilon_+$ || II: $\Gamma_+(-\one)$
+[replace] ...invertible $x_\pm$: the even part $y_{\rm || MAIN: e}=\frac12(y+\theta(y))$ || II: e}=\frac12(y+\Gamma_\pm(-\one)y\Gamma_\pm(-\one))$
+[replace] ...extends to a unital even $*$-homomorphism || MAIN: $\iota:\mathrm{CAR}(\mathfrak || II: $\jmath:\mathrm{CAR}(\mathfrak
+[replace] ...k_1)\otimes \Fock(\mathfrak k_E))$ through $a(f\oplus e)\mapsto || MAIN: a(f)\otimes\one+\Upsilon_1\otimes || II: a(f)\otimes\one+\Gamma_1(-\one)\otimes
+[replace] ...k_E))$ through $a(f\oplus e)\mapsto a(f)\otimes\one+\Upsilon_1\otimes a(e)$, || MAIN: $\Upsilon_1$ || II: $\Gamma_1(-\one)$
+[replace] ...$a(f\oplus e)\mapsto a(f)\otimes\one+\Upsilon_1\otimes a(e)$, $\Upsilon_1$ the || MAIN: grading unitary || II: parity
+[replace] ...of $\Fock(\mathfrak k_E)$, and let $\mathcal || MAIN: E(w):=\Tr_{E}[(\one\otimes\rho_E)w]$, || II: Q(w):=\Tr_{E}[(\one\otimes\rho_E)w]$,
+[replace] ...commutes with the gradings. Put $\alpha:=\mathcal || MAIN: E\circ\iota$; || II: Q\circ\jmath$;
+[replace] ...positive and even. For a monomial || MAIN: $w=x(\Upsilon_1^k\otimes || II: $w=x(\Gamma_1(-\one)^k\otimes
+[replace] ...vanishes for odd $y$ and equals || MAIN: $\omega_Q(x\Upsilon_1^k) || II: $\omega_Q(x\Gamma_1(-\one)^k)
+[replace] ...the $a(f\oplus e)$, hence everywhere. Since || MAIN: $\iota$ || II: $\jmath$
+[replace] ...monomial in the $a^\#(\mathsf W^*g)$, $\omega_{Q\oplus || MAIN: Q_E}\circ\iota$ || II: Q_E}\circ\jmath$
+[replace] ...us Q_E)\mathsf W^*=XQX^*+\Pp^{1/2}Q_EP^{1/2}=XQX^*+Y$. As $\omega_Q\circ\mathcal || MAIN: E=\omega_Q\otimes\omega_{Q_E}$, || II: Q=\omega_Q\otimes\omega_{Q_E}$,
+[replace] ...since $P_{\rm sd}\Gamma_{\rm sd}(f\oplus g)=\phi_{\rm sd}(f\oplus || MAIN: g)\Omega=a(f)\Omega+a^*(Cg)\Omega$ || II: g)\Omega=a(f)\Omega+a^*(\mathsf Kg)\Omega$
+[replace] ...a bounded self-adjoint $\delta$ on $\hh_I$, || MAIN: $\gQ(\delta):=\sup_{0\ne\tau\in\mathcal T} (\Tr\tau\delta)^2/(8V(\tau))\in[0,\infty]$. || II: \[ \gQ^{\sup}(\delta):=\sup_{0\ne\tau\in\mathcal T}\frac{(\Tr\tau\delta)^2}{8V(\tau)}\in[0,\infty]. \]
+[replace] ...and its modular kernel satisfies $\iint\abs\delta^2/\nu<\infty$, || MAIN: this $\gQ(\delta)$ is || II: then $\gQ^{\sup}(\delta)=\gQ(\delta)$ of
+[replace] ...is attained, and \[ \sup_{0\ne\tau\in\mathcal T}\frac{\mathsf || MAIN: d(\tau)_+^2}{8V(\tau)}=\min_{(X,Z)\in\Cqf}\gQ\bigl(Q-Q_{\rm || II: d(\tau)_+^2}{8V(\tau)}=\min_{(X,Z)\in\Cqf}\gQ^{\sup}\bigl(Q-Q_{\rm
+[replace] ...over $\lambda$, and $L(0;X,Z)=0$; so $\sup_\tau || MAIN: L(\tau;X,Z)=\gQ(\delta(X,Z))$. || II: L(\tau;X,Z)=\gQ^{\sup}(\delta(X,Z))$.
+[replace] ...lies on such a ray. Finally, || MAIN: $\gQ\circ\delta$ || II: $\gQ^{\sup}\circ\delta$
+[replace] ...side of (3) is at most || MAIN: $\gQ$ || II: $\gQ^{\sup}$
+[replace] ...the exact fidelity rather than for || MAIN: $\gQ$, || II: $\gQ^{\sup}$,
+[delete] ...ratio $\zcr$ has $B=(0,1/(1+\zcr))$. We write || MAIN: $\Pp:=\Pp$, $\Pm:=\Pm$, || II: 
+[replace] ...b$ on $\hh$ with $\mathfrak b=\Pm\mathfrak || MAIN: bP$, || II: b\Pp$,
+[replace] ...\ell=\ell^*=E_I\ell E_I\ \text{of finite rank}\},\\ \Ext:=\{\Pm || MAIN: ZP:\ || II: Z\Pp:\
+[replace] ...W_t^*\Pp\widetilde W_t-\Pp)-C_0}_2\to0$ as $t\to0$. \item $C_0=C_0^*$, || MAIN: $PC_0\Pp=\Pm || II: $\Pp C_0\Pp=\Pm
+[replace] ...$PC_0\Pp=\Pm C_0\Pm=0$, and $EC_0E=0$. \item With || MAIN: $M:=-\Pm C_0\Pp\in\mathfrak H$: || II: $b:=-\Pm C_0\Pp=\Pm\mathfrak G\Pp\in\mathfrak H$, which is $-\Pm\Lie{\fc}\Pp$ in the notation of REF :
+[replace] ...\item With $M:=-\Pm C_0\Pp\in\mathfrak H$: $t^{-1}\Pm\widetilde || MAIN: W_tP\to M$ || II: W_t\Pp\to b$
+[replace] ...H$: $t^{-1}\Pm\widetilde W_tP\to M$ and $t^{-1}\Pp\widetilde || MAIN: W_t\Pm\to-M^*$ || II: W_t\Pm\to-b^*$
+[replace] ...Bochner integral; this gives (1). (2) || MAIN: For $C\in\Stwo$ || II: This is the convergence $s^{-1}\mathfrak G_s\to\mathfrak G$ of REF , since $\widetilde W_t^*\Pp\widetilde W_t-\Pp=-\mathfrak G_t$
+[replace] ...gives (1). (2) For $C\in\Stwo$ and || MAIN: an orthonormal basis $(e_k)$, $\norm{(\widetilde W_\sigma-\one)C}_2^2=\sum_k\norm{(\widetilde W_\sigma-\one)Ce_k}^2\to0$ || II: $C_0=-\mathfrak G$. (3) By REF , $\mathfrak G$ is self-adjoint and $\Pp\mathfrak G\Pp=\Pm\mathfrak G\Pm=0$;
+[replace] ...tilde W_\sigma-\one)C}_2^2=\sum_k\norm{(\widetilde W_\sigma-\one)Ce_k}^2\to0$ as || MAIN: $\sigma\to0$ by dominated convergence (each term is $\le4\norm{Ce_k}^2$); applied to $C_0$ and $C_0^*$ || II: $C_0=-\mathfrak G$,
+[replace] ...to $C_0$ and $C_0^*$ this gives || MAIN: $\norm{F(\sigma)-C_0}_2\to0$ for $F(\sigma):=\widetilde W_\sigma^*C_0\widetilde W_\sigma$, since $F(\sigma)-C_0=\widetilde W_\sigma^*C_0(\widetilde W_\sigma-\one)+(\widetilde W_\sigma^*-\one)C_0$. For a finite-rank $T$, (1) gives $\Tr(T^*\mathsf Y_t)=\int_0^t\Tr(T^*(F(\sigma)-C_0))\,d\sigma$ with $\ || II: the first two claims. Put
+[replace] ...a\le\abs t}\norm{F(\sigma)-C_0}_2=o(t)$. (3) $p_t:=\widetilde W_t^*\Pp\widetilde || MAIN: W_t$ is || II: W_t$,
+[replace] ...$p_t:=\widetilde W_t^*\Pp\widetilde W_t$ is a self-adjoint || MAIN: projection and, || II: projection;
+[replace] ...a self-adjoint projection and, by (2), || MAIN: $p_t=\Pp+tC_0+o(t)$ || II: $t^{-1}(p_t-\Pp)\to C_0$
+[replace] ...projection and, by (2), $p_t=\Pp+tC_0+o(t)$ in || MAIN: norm. Comparing $p_t^2=p_t$ and $p_t^*=p_t$ at first order gives $PC_0+C_0\Pp=C_0=C_0^*$; multiplying by $\Pp$, resp.\ $\Pm$, on both sides gives $PC_0\Pp=0$ and $\Pm C_0\Pm=0$. || II: $\Stwo$.
+[replace] ...$\Pp$ on the right gives $-\Pm\widetilde || MAIN: W_tP=\Pm\widetilde || II: W_t\Pp=\Pm\widetilde
+[replace] ...operators). Hence the limits are $-\Pm || MAIN: C_0\Pp=M$ || II: C_0\Pp=b$
+[replace] ...the limits are $-\Pm C_0\Pp=M$ and || MAIN: $PC_0\Pm=-M^*$ || II: $\Pp C_0\Pm=-b^*$
+[replace] ...E_I(\mathfrak b+\mathfrak b^*)E_I)$, using $\mathfrak b=\Pm\mathfrak || MAIN: bP$. || II: b\Pp$.
+[replace] ...rline{\Tr(Z^*\mathfrak b)}=\Tr(\mathfrak b^*Z)$ gives $\operatorname{Re}\Tr((\Pm || MAIN: ZP)^*\mathfrak || II: Z\Pp)^*\mathfrak
+[replace] ...b^*)E^c$ vanishes. (2) For $\mathfrak b=\Pm || MAIN: ZP\in\Ext$, || II: Z\Pp\in\Ext$,
+[replace] ...$\mathfrak b=\Pm ZP\in\Ext$, $\mathfrak b+\mathfrak b^*=\Pm || MAIN: ZP-PZ\Pm=ZP-PZ$, || II: Z\Pp-\Pp Z\Pm=Z\Pp-\Pp Z$,
+[replace] ...all $n$. On $\hh_{I^c}$, $\Sigma'=2A'-\one$ with || MAIN: $A':=E^cPE^c$, || II: $A':=E^c\Pp E^c$,
+[replace] ...Then $E^c\Sigma E_I\Xi E^c=0$, and $E^c\Sigma || MAIN: E_I=2E^cPE_I$. || II: E_I=2E^c\Pp E_I$.
+[replace] ...and $E^c\Sigma E_I=2E^cPE_I$. If $\xi\in\hh_I$ and || MAIN: $E^cP\xi=0$, || II: $E^c\Pp\xi=0$,
+[replace] ...$, then $\Pp\xi\in\hh_I\cap\Pp\hh=\{0\}$, so $\xi\in\hh_I\cap\Pm\hh=\{0\}$; thus || MAIN: $E^cPE_I$ || II: $E^c\Pp E_I$
+[replace] ...$\zcr>0$, $\mathsf V_\zcr:=\Pm U_\zcr \Pp$ and || MAIN: $PU_\zcr || II: $\Pp U_\zcr
+[replace] ...\Pm$ are Hilbert--Schmidt of norm $<1$, || MAIN: $PU_\zcr || II: $\Pp U_\zcr
+[replace] ...{\zcr\to0}\zcr^{-2}\bigl(-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})\bigr)\le || MAIN: \frac12\norm{M-\lambda || II: \frac12\norm{b-\lambda
+[replace] ...log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})\bigr)\le \frac12\norm{M-\lambda \Pm || MAIN: GP+\Pm || II: G\Pp+\Pm
+[replace] ...over all admissible $Z_{\rm e}$ equals || MAIN: $\frac12\norm{\Pi(M-\lambda || II: $\frac12\norm{\Pi(b-\lambda
+[replace] ...admissible $Z_{\rm e}$ equals $\frac12\norm{\Pi(M-\lambda \Pm || MAIN: GP)}_2^2$; || II: G\Pp)}_2^2$;
+[replace] ..._{\rm e}=0$, \[ \limsup_{\zcr\to0}\zcr^{-2}(-\log\Fid(\omega,\omega^{\alpha^{\rm || MAIN: U}_\zcr}))\le\tfrac12\norm{\Pi(M-\lambda || II: U}_\zcr}))\le\tfrac12\norm{\Pi(b-\lambda
+[replace] ...\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr}))\le\tfrac12\norm{\Pi(M-\lambda \Pm || MAIN: GP)}_2^2. || II: G\Pp)}_2^2.
+[delete] ...REF , so $\Gamma(U_\zcr)$ exists by || MAIN: the implementability criterion of || II: 
+[delete] ...the implementability criterion of REF , || MAIN: item (i), || II: 
+[replace] ...By REF (4), $\zcr^{-1}\Pm\widetilde W_\zcr \Pp\to || MAIN: M$ || II: b$
+[replace] ...and $\zcr^{-1}\Pm \mathsf R_\zcr \Pp\to \Pm || MAIN: YP$ || II: Y\Pp$
+[replace] ...proof of REF (4), $\zcr^{-1}\mathsf V_\zcr\to || MAIN: M+\Pm YP$ || II: b+\Pm Y\Pp$
+[replace] ...in $\Stwo$; in the same way || MAIN: $\zcr^{-1}PU_\zcr || II: $\zcr^{-1}\Pp U_\zcr
+[replace] ...in the same way $\zcr^{-1}PU_\zcr \Pm\to || MAIN: -M^*+PY\Pm$. || II: -b^*+\Pp Y\Pm$.
+[replace] ...norm $<1$ for small $\zcr$. Then || MAIN: $(PU_\zcr \Pp)^*(PU_\zcr \Pp)=\Pp-PU_\zcr^*\Pm || II: $(\Pp U_\zcr \Pp)^*(\Pp U_\zcr \Pp)=\Pp-\Pp U_\zcr^*\Pm
+[replace] ...*(PU_\zcr \Pp)=\Pp-PU_\zcr^*\Pm U_\zcr \Pp\ge(1-\norm{\mathsf V_\zcr}^2)\Pp$ and || MAIN: $(PU_\zcr \Pp)(PU_\zcr \Pp)^*\ge(1-\norm{PU_\zcr || II: $(\Pp U_\zcr \Pp)(\Pp U_\zcr \Pp)^*\ge(1-\norm{\Pp U_\zcr
+[replace] ...and $(PU_\zcr \Pp)(PU_\zcr \Pp)^*\ge(1-\norm{PU_\zcr \Pm}^2)\Pp$, so || MAIN: $PU_\zcr || II: $\Pp U_\zcr
+[replace] ...$\mathsf V_\zcr$. (3) By (2), $\norm{\mathsf || MAIN: V_\zcr}_2^2=\zcr^2\norm{M+\Pm YP}_2^2+o(\zcr^2)$, || II: V_\zcr}_2^2=\zcr^2\norm{b+\Pm Y\Pp}_2^2+o(\zcr^2)$,
+[replace] ...linear subspace, so the infimum of || MAIN: $\norm{M_\lambda+\Pm || II: $\norm{b_\lambda+\Pm
+[replace] ...over it is the distance of || MAIN: $M_\lambda:=M-\lambda || II: $b_\lambda:=b-\lambda
+[replace] ...is the distance of $M_\lambda:=M-\lambda \Pm || MAIN: GP$ || II: G\Pp$
+[replace] ...the norm of the projection of || MAIN: $M_\lambda$ || II: $b_\lambda$
+[replace] ...on $Z_{\rm e}$. \end{proof} Put $u:=\Pi || MAIN: M$ || II: b$
+[replace] ...$G$ as in REF , $v_G:=\Pi(\Pm || MAIN: GP)$; || II: G\Pp)$;
+[replace] ...REF (4) and REF , $\ftwo=\lim\zcr^{-2}\Phi(\zcr)\le\frac12\norm{\Pi || MAIN: M}_2^2$. || II: b}_2^2$.
+[replace] ...in $\Stwo$. By REF (3), $C_0=\Pm || MAIN: C_0\Pp+PC_0\Pm=-M-M^*$, || II: C_0\Pp+\Pp C_0\Pm=-b-b^*$,
+[replace] ...By REF (3), $C_0=\Pm C_0\Pp+PC_0\Pm=-M-M^*$, so || MAIN: $\Tr(\Dd\ell)=\Tr((M+M^*)\ell)=2\operatorname{Re}\Tr(N^*M)$, || II: $\Tr(\Dd\ell)=\Tr((b+b^*)\ell)=2\operatorname{Re}\Tr(N^*b)$,
+[replace] ...ell)=\Tr((M+M^*)\ell)=2\operatorname{Re}\Tr(N^*M)$, using $\ell=E_I\ell E_I$ and || MAIN: $M=\Pm MP$. || II: $b=\Pm b\Pp$.
+[replace] ...and the test operator $2\ell$, gives || MAIN: $\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*M)-4\norm || II: $\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*b)-4\norm
+[replace] ...\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*M)-4\norm N_2^2) || MAIN: =\operatorname{Re}\Tr(N^*M)-\frac12\norm || II: =\operatorname{Re}\Tr(N^*b)-\frac12\norm
+[replace] ...right side over $N\in\Nvis$ is $\frac12\norm{\Pi || MAIN: M}_2^2$ || II: b}_2^2$
+[replace] ...$\ftwo$ by REF . \emph{The block.} || MAIN: $M-u=(\one-\Pi)M\perp\Nvis$, || II: $b-u=(\one-\Pi)b\perp\Nvis$,
+[replace] ...REF . \emph{The block.} $M-u=(\one-\Pi)M\perp\Nvis$, so || MAIN: $E_I((M-u)+(M-u)^*)E_I=0$ || II: $E_I((b-u)+(b-u)^*)E_I=0$
+[replace] ...so $E_I((M-u)+(M-u)^*)E_I=0$ by REF (1), i.e.\ || MAIN: $E_I(u+u^*)E_I=E_I(M+M^*)E_I=-E_IC_0E_I$. || II: $E_I(u+u^*)E_I=E_I(b+b^*)E_I=-E_IC_0E_I$.
+[replace] ...thogonal projection, \[ \operatorname{Re}\Tr(u^*v_G)=\operatorname{Re}\Tr(u^*\Pm || MAIN: GP)=\operatorname{Re}\Tr(\mathsf || II: G\Pp)=\operatorname{Re}\Tr(\mathsf

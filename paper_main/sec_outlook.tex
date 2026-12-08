@@ -1,0 +1,235 @@
+\section{Relative entropy, conjectures and numerical evidence}\label{sec:outlook}
+
+\subsection{Relative entropy}\label{ss:out-km}
+
+The fidelity is a supremum over vector representatives, and its expansion along a curve of states
+required the one-particle analysis of \cref{sec:fermion}. For the relative entropy of
+\cref{def:relent} along a unitary orbit an exact identity is available instead, in every von
+Neumann algebra. Let $\cM$ act on $\cH$ with a cyclic and separating unit vector $\Omega$,
+$\omega:=\ip\Omega{\cdot\,\Omega}$, and modular objects $\Delta,J$. Let $O=O^*$ be either an element
+of $\cM$ or a self-adjoint operator affiliated with $\cM$ with $\Omega\in D(O)$; put
+$u_s:=e^{isO}\in\cM$, $\omega_s:=\omega\circ\Ad u_s$, $w_s:=(u_s-\one)\Omega$, let $\mu$ be the
+spectral measure of $O\Omega$ with respect to $\Delta$, and $h(\lambda):=\lambda-1-\log\lambda\ge0$
+on $(0,\infty)$. For a vector $v$ write $q(v):=\int h\,d\ip v{E_\Delta(\cdot)v}\in[0,\infty]$, which is
+$\norm{h(\Delta)^{1/2}v}^2$ if $v\in D(h(\Delta)^{1/2})$ and $+\infty$ otherwise, and put
+\[
+\gKM:=\int_{(0,\infty)}(\lambda-1)\log\lambda\;d\mu(\lambda)\in[0,\infty].
+\]
+For $\epsilon\in(0,1]$ consider the conditions
+\begin{itemize}
+\item[$(\mathrm U_\epsilon)$] there are $C,s_0>0$ with $w_s\in D(\Delta^{-\epsilon/2})$ and
+$\norm{\Delta^{-\epsilon/2}w_s}\le C\abs s$ for $0<\abs s<s_0$;
+\item[$(\mathrm A_\epsilon)$] $O\in\cM$, and there is a bounded $\cM$-valued function $z\mapsto\sigma_z(O)$
+on $\{\abs{\operatorname{Im}z}\le\epsilon/2\}$, norm-continuous there and norm-analytic in the interior, with
+$\sigma_t(O)=\Delta^{it}O\Delta^{-it}$ for real $t$.
+\end{itemize}
+
+\begin{theorem}\label{thm:km}
+\begin{enumerate}
+\item For every real $s$, $\relent{\omega}{\omega_s}=q(w_s)$, and
+$\int(\lambda-1)\,d\ip{w_s}{E_\Delta(\lambda)w_s}=0$.
+\item $\int\lambda\,d\mu=\int d\mu=\norm{O\Omega}^2$, and
+$\frac12\gKM=-\int\log\lambda\,d\mu=q(O\Omega)$ in $[0,\infty]$.
+\item $\liminf_{s\to0}s^{-2}\relent{\omega}{\omega_s}\ge\frac12\gKM$ in $[0,\infty]$.
+\item If $(\mathrm U_\epsilon)$ holds for some $\epsilon\in(0,1]$, then $\gKM<\infty$ and
+$\relent{\omega}{\omega_s}=\frac{s^2}2\gKM+o(s^2)$ as $s\to0$.
+\item $(\mathrm A_\epsilon)$ implies $(\mathrm U_\epsilon)$.
+\end{enumerate}
+\end{theorem}
+
+The order of the arguments is that of \cref{def:relent}: in finite dimensions, with $\rho$ the
+density matrix of $\omega$, $\relent{\omega}{\omega_s}=\Tr\rho(\log\rho-\log(u_s^*\rho u_s))$.
+
+\begin{proof}
+(1) The vector $\xi_s:=u_s^*\Omega$ represents $\omega_s$ and is cyclic and separating. For a
+unitary $u\in\cM$ and $x\in\cM$, $S_{\Omega,\Omega}u(x\Omega)=x^*u^*\Omega=S_{u^*\Omega,\Omega}(x\Omega)$;
+since $u\cM\Omega=\cM\Omega$ and $u$ is a bounded bijection, the closures agree:
+$S_{u^*\Omega,\Omega}=S_{\Omega,\Omega}u$. Hence $\Delta_{u^*\Omega,\Omega}=(S u)^*(Su)=u^*\Delta u$, and
+by \cref{def:relent},
+\[
+\relent\omega{\omega_s}=-\ip\Omega{\log(u_s^*\Delta u_s)\Omega}=-\int\log\lambda\,d\mathsf m_s(\lambda)
+\]
+with $\mathsf m_s$ the spectral measure of $u_s\Omega$. Here
+$\int d\mathsf m_s=1$ and $\int\lambda\,d\mathsf m_s=\norm{\Delta^{1/2}u_s\Omega}^2=\norm{Su_s\Omega}^2
+=\norm{u_s^*\Omega}^2=1$, so $\int(\log\lambda)_+d\mathsf m_s\le\int(\lambda-1)_+d\mathsf m_s<\infty$ and
+$-\int\log\lambda\,d\mathsf m_s=\int h\,d\mathsf m_s=q(u_s\Omega)$. As $\Delta\Omega=\Omega$ and $h(1)=0$,
+$h(\Delta)^{1/2}\Omega=0$, so $q(u_s\Omega)=q(w_s)$. Finally $\norm{w_s}^2=2-2\operatorname{Re}
+\ip\Omega{u_s\Omega}$ and $\norm{\Delta^{1/2}w_s}^2=\norm{(u_s^*-\one)\Omega}^2$ (as $u_s-\one\in\cM$)
+are equal, which is the second identity.
+
+(2) Put $a:=O\Omega$. If $O\in\cM$, $Sa=O^*\Omega=a$. If $O$ is affiliated, the bounded functions
+$O_n:=O\one_{[-n,n]}(O)\in\cM$ satisfy $O_n\Omega\to a$ and $SO_n\Omega=O_n\Omega\to a$, so $a\in
+D(S)$ and $Sa=a$ because $S$ is closed. With $\alpha:=\Delta^{1/2}a$ we get $a=J\alpha$. For a real
+bounded Borel function $f$, $Jf(\Delta)J=f(\Delta^{-1})$ gives
+$\int f\,d\mu=\ip{J\alpha}{f(\Delta)J\alpha}=\ip\alpha{f(\Delta^{-1})\alpha}
+=\int f(\lambda^{-1})\lambda\,d\mu(\lambda)$, and by monotone convergence this holds for all Borel
+$f\ge0$. With $f=1$: $\int d\mu=\int\lambda\,d\mu=\norm a^2$. With $f=(\mp\log)_+$:
+$\int(-\log\lambda)_+d\mu=\int\lambda(\log\lambda)_+d\mu$ and $\int(\log\lambda)_+d\mu=
+\int\lambda(-\log\lambda)_+d\mu$; the second integral is finite because $(\log\lambda)_+\le\lambda$.
+Subtracting, $-\int\log\lambda\,d\mu=\int\lambda\log\lambda\,d\mu$ in $(-\infty,\infty]$, hence
+$\gKM=-2\int\log\lambda\,d\mu$, and $\int h\,d\mu=-\int\log\lambda\,d\mu$ because
+$\int(\lambda-1)d\mu=0$.
+
+(3) Each $v\mapsto\ip v{\min(h,n)(\Delta)v}$ is norm-continuous, and $q$ is their supremum over
+$n\in\NN$ (monotone convergence); so $q$ is lower semicontinuous, and $q(cv)=\abs c^2q(v)$. By the
+spectral theorem and dominated convergence ($\abs{e^{isx}-1}\le\abs{sx}$), $s^{-1}w_s\to iO\Omega$ in
+norm. Hence, by (1) and (2), $\liminf s^{-2}\relent\omega{\omega_s}=\liminf q(s^{-1}w_s)\ge
+q(iO\Omega)=\frac12\gKM$.
+
+(4) Let $\nu_s$ be the spectral measure of $s^{-1}w_s$ and $m:=\norm{O\Omega}^2$. For bounded Borel
+$f$, $\abs{\ip v{f(\Delta)v}-\ip{v'}{f(\Delta)v'}}\le\norm f_\infty\norm{v-v'}(\norm v+\norm{v'})$, so
+$\int f\,d\nu_s\to\int f\,d\mu$; by the second identity of (1) and by (2),
+$\int\lambda\,d\nu_s=\int d\nu_s\to m=\int\lambda\,d\mu$. Fix $N\ge e^{1/\epsilon}$ and split
+$s^{-2}\relent\omega{\omega_s}=\int h\,d\nu_s$ over $(0,1/N)$, $[1/N,N]$ and $(N,\infty)$.
+\emph{Middle:} $h\one_{[1/N,N]}$ is bounded, so this part converges to $\int_{[1/N,N]}h\,d\mu$.
+\emph{Upper tail:} $0\le h(\lambda)\le\lambda$ for $\lambda\ge1$, and
+$\int_{(N,\infty)}\lambda\,d\nu_s=\int\lambda\,d\nu_s-\int\lambda\one_{(0,N]}d\nu_s\to
+\int_{(N,\infty)}\lambda\,d\mu$. \emph{Lower tail:} on $(0,1]$, $0\le h(\lambda)\le-\log\lambda$, and
+$\lambda\mapsto(-\log\lambda)\lambda^\epsilon$ increases on $(0,e^{-1/\epsilon})$, so
+$-\log\lambda\le(\log N)N^{-\epsilon}\lambda^{-\epsilon}$ for $\lambda<1/N$; with $(\mathrm U_\epsilon)$,
+\begin{multline*}
+\int_{(0,1/N)}h\,d\nu_s\le(\log N)N^{-\epsilon}s^{-2}\norm{\Delta^{-\epsilon/2}w_s}^2\\
+\le C^2(\log N)N^{-\epsilon}\qquad(0<\abs s<s_0).
+\end{multline*}
+Hence
+\[
+\limsup_{s\to0}s^{-2}\relent\omega{\omega_s}\le C^2\frac{\log N}{N^\epsilon}+\int h\,d\mu
++\int_{(N,\infty)}\lambda\,d\mu .
+\]
+The form $v\mapsto\norm{\Delta^{-\epsilon/2}v}^2$ is lower semicontinuous as in (3), so
+$\int\lambda^{-\epsilon}d\mu\le C^2$; with $-\log\lambda\le(e\epsilon)^{-1}\lambda^{-\epsilon}$ on
+$(0,e^{-1/\epsilon})$, $h\le1/\epsilon$ on $[e^{-1/\epsilon},1)$ and $h\le\lambda$ on $[1,\infty)$ this gives
+$\frac12\gKM=\int h\,d\mu\le C^2/(e\epsilon)+m/\epsilon+m<\infty$. Letting $N\to\infty$ and using (3)
+proves (4).
+
+(5) Let $x\in\cM$ have an extension $\sigma_z(x)$ as in $(\mathrm A_\epsilon)$, let $n\in\NN$ and
+$\chi\in E_\Delta([1/n,n])\cH$. Then $g_1(w):=\ip{\Delta^{-i\bar w}\chi}{x\Omega}=\int\lambda^{iw}\,
+d\ip\chi{E_\Delta(\lambda)x\Omega}$ is entire, $g_2(w):=\ip\chi{\sigma_w(x)\Omega}$ is continuous
+and bounded on the strip and analytic inside, and $g_1(t)=\ip\chi{\Delta^{it}x\Delta^{-it}\Omega}=
+g_2(t)$ for real $t$, because $\Delta^{-it}\Omega=\Omega$. By the identity theorem $g_1=g_2$ on the
+open strip and, by continuity, at $w=i\epsilon/2$: $\ip{\Delta^{-\epsilon/2}\chi}{x\Omega}=
+\ip\chi{\sigma_{i\epsilon/2}(x)\Omega}$. The union over $n$ of these $\chi$ is a core for the
+self-adjoint operator $\Delta^{-\epsilon/2}$, so $x\Omega\in D(\Delta^{-\epsilon/2})$ and
+$\Delta^{-\epsilon/2}x\Omega=\sigma_{i\epsilon/2}(x)\Omega$. Under $(\mathrm A_\epsilon)$ put
+$M_\epsilon:=\sup\norm{\sigma_z(O)}$; the series $\sum_n(is)^n\sigma_z(O)^n/n!$ converges in norm
+uniformly on the strip, is an extension of $\sigma_t(u_s)=e^{is\sigma_t(O)}$ as above, and differs
+from $\one$ by at most $e^{\abs sM_\epsilon}-1$ in norm. Applied to $x=u_s$ and $x=\one$, this gives
+$\norm{\Delta^{-\epsilon/2}w_s}\le e^{\abs sM_\epsilon}-1\le2M_\epsilon\abs s$ for $\abs sM_\epsilon\le
+\log2$, which is $(\mathrm U_\epsilon)$.
+\end{proof}
+
+\begin{remark}\label{rem:km-recovery}
+\Cref{thm:km} is not known to apply to the recovery curve $\omega\circ\Ad U_s|_{\cA(I)}$ of
+\cref{thm:implementation}. Its proof uses $u_s\in\cM$ at one point: the covariance
+$\Delta_{u_s^*\Omega,\Omega}=u_s^*\Delta u_s$ in (1). The generator $T(\fc)$ of $U_s$ is smeared with
+$\fc$, whose support $[0,2\lBC]$ is not contained in $I=(-\infty,\lBC)$; we have not shown that
+$T(\fc)$ is affiliated with $\cA(I)$, so the identity (1) is not available for this curve. Two further
+steps would be needed to obtain $\dtwo$ from (4). First, the tangent of the curve determines the vector
+$T(\fc)\Omega$ only modulo $\overline{\cA(I)'_\sa\Omega}$ (compare \eqref{eq:gB-value}), and we do not
+know whether this class has a representative affiliated with $\cA(I)$ that satisfies
+$(\mathrm U_\epsilon)$. Second, even with such a representative one would need that the coefficient of
+$s^2$ in the relative entropy along a curve of states depends only on its tangent modulo
+$\overline{\cA(I)'_\sa\Omega}$; for the fidelity this is \cref{thm:second-variation}, and for the
+relative entropy it is not proved here.
+\end{remark}
+
+\subsection{Conjectures}\label{ss:out-conjectures}
+
+\begin{conjecture}\label{conj:s2}
+Let $(\cA,U,\Omega)$ be a conformal net with central charge $c$ (\cref{def:net}), in the half-line
+chart, and $U_s$ as in \cref{thm:B}. Then, with the relative entropy of \cref{def:relent} on
+$\cA(I)$,
+\[
+\relent{\omega}{\omega\circ\Ad U_s|_{\cA(I)}}=\frac c{12}\,s^2+o(s^2)\qquad(s\to0).
+\]
+\end{conjecture}
+
+By \cref{thm:B} the conjecture is equivalent to the statement that $\dtwo:=\lim_{s\to0}s^{-2}
+\relent{\omega}{\omega\circ\Ad U_s|_{\cA(I)}}$ exists and equals $\pi^2\ftwo$. \Cref{rem:km-recovery} describes
+what is missing for \cref{thm:km}(4) to give $\dtwo=\frac12\gKM$. The numerical evidence is in
+\cref{rem:numerics}.
+
+For a chiral conformal net $\cA$ in the half-line chart and $U_\zeta$ as in \cref{thm:B} let
+\[
+\Phi_\cA(\zeta):=-\log\Fid(\omega,\omega\circ\Ad U_\zeta|_{\cA(I)});
+\]
+by \cref{thm:B}, $\Phi_\cA(\zeta)=\frac c{12\pi^2}\zeta^2(1+o(1))$ as $\zeta\to0$. For the
+$r$-component free fermion we put $\Phi_{\cF_r}:=\Phi$ of \cref{def:Phi}; by \cref{thm:A} it has the
+same asymptotics with $c=r$.
+
+\begin{conjecture}\label{conj:2d}
+Let $(\cA,U,\Omega)$ and $(\bar\cA,\bar U,\bar\Omega)$ be conformal nets (\cref{def:net}) on $\cH$ and
+$\bar\cH$, with central charges $c$ and $\bar c$. On $\cH\otimes\bar\cH$ let $\omega_2$ be the vector
+state of $\Omega\otimes\bar\Omega$, and for an open interval $X\subset\RR$ of the time-zero line put
+$\mathcal B(X):=\cA(X)\mathbin{\bar\otimes}\bar\cA(-X)$, the algebra of the double cone of $X$ in the
+tensor product theory whose second chirality moves to the left. Then there is a sign
+$\sigma\in\{1,-1\}$ such that the following holds for all such pairs of nets, every $\zcr>0$, every
+configuration of adjacent bounded intervals $A,B,C$ with cross ratio $\zcr$, and every $t\in\RR$. Let
+$\alpha^{\rm P}_t$ be the rotated Petz map \eqref{eq:opt-rotated} of $\mathcal B(B)\subset\mathcal B(BC)$ with
+respect to $\Omega\otimes\bar\Omega$. There is a normal state $\omega_2^{\alpha^{\rm P}_t}$ of
+$\mathcal B(A)\vee\mathcal B(BC)$ with $\omega_2^{\alpha^{\rm P}_t}(xy)=\omega_2(x\,\alpha^{\rm P}_t(y))$ for
+$x\in\mathcal B(A)$, $y\in\mathcal B(BC)$, and
+\[
+-\log\Fid(\omega_2,\omega_2^{\alpha^{\rm P}_t})=\Phi_\cA\bigl(\zcr(1+e^{2\pi\sigma t})\bigr)+\Phi_{\bar\cA}
+\bigl(\zcr(1+e^{-2\pi\sigma t})\bigr).
+\]
+\end{conjecture}
+
+The vector $\Omega\otimes\bar\Omega$ is cyclic and separating for $\mathcal B(X)$, since by (RS) of
+\cref{def:net} each factor is cyclic and separating for its tensor factor; so \eqref{eq:opt-rotated}
+defines $\alpha^{\rm P}_t$. The sign $\sigma$ depends only on the orientation conventions; for $\cA=\bar\cA$ the
+right side is even in $t$ and $\sigma$ drops out. The graded analogue for the massless Dirac
+fermion, with $\Phi$ in place of $\Phi_\cA$ and $\Phi_{\bar\cA}$ and the graded tensor product of two
+copies of $\cF_1$, is \cref{thm:two-chirality}(2). Its proof uses two facts that are not established
+here for a general pair of nets: the factorisation of the modular objects of $\mathcal B(X)$ into the
+two chiral halves, with the modular group acting with opposite parameters on the two light rays;
+and, on each half, the identification of the recovered state of the rotated Petz map with
+$\omega\circ\Ad U_{\zeta}|_{\cA(I)}$ at the recovery variable $\zeta=\zcr(1+e^{\pm2\pi t})$, together with
+the independence of its fidelity from the configuration at fixed $\zeta$ (for the free fermion:
+\cref{prop:petz-not-optimal}(1) and \cref{lem:moebius-ff}).
+
+\begin{conjecture}\label{conj:vwz}
+In the setting and notation of \cref{cor:vwz}, $\Phi^{(2)}/\Phi^{(1)}\to2$ as $a/b\to0$.
+\end{conjecture}
+
+\Cref{cor:vwz} gives $1\le\liminf\le\limsup\le2$; its upper half rests on the uniform upper bound of
+\cref{thm:two-corner-uniform}. What is missing for the limit is the matching lower bound: for every
+$\epsilon>0$ an $s_\epsilon>0$ with $\Phinet(s)\ge s^2c[\Ker(0)(\zeta_1^2+\zeta_2^2)+2\zeta_1\zeta_2
+\Ker(y_2-y_1)-\epsilon]$ for $s\in(0,s_\epsilon]$, uniformly in $(\zeta_1,\zeta_2)$ in compact sets and in
+the positions $y_1<y_2$.
+
+\subsection{Numerical evidence}\label{ss:out-numerics}
+
+\begin{remark}[numerical]\label{rem:numerics}
+The following values are numerical, each obtained by a single method; none of them is used in a
+proof.
+\begin{enumerate}
+\item \emph{The U(1) current net} ($c=1$). Gaussian mode compression of the recovery curve in the
+modular frame of $I$ gives the value $0.00844(2)$ for the second-order coefficient of the recovery error,
+against $\ftwo=1/(12\pi^2)=0.0084434$ from \cref{thm:B}, and the value $0.083(2)$ for the relative-entropy
+coefficient, against $1/12=0.08333$ from \cref{conj:s2}. Both values are extrapolations in a spectral
+cutoff with a power tail law of exponent $p$, and neither uncertainty includes the dependence on this law.
+The first value uses a freely fitted exponent; with $p=1$ or $p=2$ the extrapolations give
+$0.00855$--$0.00856$ or $0.00845$--$0.00846$. The second value uses $p=1$; with $p$ fitted freely they
+give $0.0810$--$0.0824$, and with $p=2$ they give $0.0782$--$0.0785$. The extrapolated values have no
+proved direction.
+\item \emph{The free fermion} ($c=1$). The Kubo--Mori form of the first-order change of the symbol,
+which is the coefficient $\dtwo$ provided the relative entropy has the second-order expansion that
+the form describes, was evaluated in the spectral windows $\epsilon<w<1-\epsilon$ of the symbol (each
+window value is a lower bound for the full form, the integrand being nonnegative) and extrapolated
+linearly in $1/\log(1/\epsilon)$ from two pairs of windows, giving $0.0841$ and $0.0833$; we quote
+$0.0837(5)$, against $1/12$. The quoted uncertainty is the spread of these two values, not a
+convergence estimate from three or more windows, and the extrapolated value has no proved direction.
+\item \emph{Rotated Petz maps on the lattice.} For the half-filled hopping chain (a lattice
+discretisation of the massless Dirac fermion), Gaussian rotated Petz maps were computed in ball
+arithmetic on up to $72$ sites. Least-squares fits of $-\log\Fid$ against $\mathsf x^p$ in log--log scale
+over $\mathsf x\le0.1$, where $\mathsf x=\zcr/(1+\zcr)$ is the variable used in \cite{VWZ}, give the apparent
+exponents $p=1.986$, $1.912$, $1.635$, $1.151$ at the rotation parameters $\lambda=0$, $0.5$, $1$, $1.5$
+of \cite[eq.~(1.3), p.~3]{VWZ}; the values reported for the Ising model ($c=1/2$) in
+\cite[Fig.~5, p.~12]{VWZ} are $2.0$, $1.9$, $1.7$, $1.2$. For the continuum Dirac fermion,
+\cref{thm:two-chirality}(2) and \cref{thm:A} give, for every fixed $t$,
+$-\log\Fid/\zcr^2\to\ftwo\bigl((1+e^{2\pi t})^2+(1+e^{-2\pi t})^2\bigr)$ as $\zcr\to0$; so the exponent
+in the limit is $2$ for every $t$. The fitted values are apparent exponents of the window
+$\mathsf x\le0.1$ on chains of at most $72$ sites and are not estimates of this limit.
+\end{enumerate}
+\end{remark}

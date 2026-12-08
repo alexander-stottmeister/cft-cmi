@@ -1,0 +1,49 @@
+[delete] ...an implementer $\Gamma(V)$ with $\Gamma(V)a(f)\Gamma(V)^*=a(Vf)$, by || MAIN: item~(i) of the implementability paragraph in || II: 
+[delete] ...$\cF_r(K^{(N)})$. Since $\Fid(\varphi,\psi)=1$ only for $\varphi=\psi$ || MAIN: ( || II: 
+[replace] ...$\Fid(\varphi,\psi)=1$ only for $\varphi=\psi$ ( REF || MAIN: (c)), || II: ,
+[replace] ...\qquad(\kappa\ne\kappa'), \end{equation} by REF of REF || MAIN: (2). || II: .
+[replace] ...translates enter. By REF , \[ || MAIN: \gB=2r\iint\abs{D^{(1)}}^2/\nu=2r/(3\pi^2),\qquad\text{so}\qquad\iint\abs{D^{(1)}}^2/\nu=1/(3\pi^2). || II: 2r\iint\abs{D^{(1)}}^2/\nu=2r/(3\pi^2),\qquad\text{so}\qquad\iint\abs{D^{(1)}}^2/\nu=1/(3\pi^2).
+[delete] ...is the central charge of $\cF_r^\rho$ || MAIN: ( || II: 
+[replace] ...central charge of $\cF_r^\rho$ ( REF || MAIN: (d)). || II: .
+[replace] ...$\Ker''(0)=\lim_{y\downarrow0}\Ker'(y)/y$; by the mean value theorem || MAIN: $\Ker'(y)/y=\Ker''(\theta_y)$ || II: $\Ker'(y)/y=\Ker''(y')$
+[replace] ...mean value theorem $\Ker'(y)/y=\Ker''(\theta_y)$ for some || MAIN: $\theta_y\in(0,y)$, || II: $y'\in(0,y)$,
+[insert] ...above, since $C\Pp=b$ by (b). \end{proof} || MAIN:  || II: Under the hypothesis of REF the formula in (a) is part of that theorem.
+[delete] ...REF (c). (c) By (b) and || MAIN: the implementability criterion of || II: 
+[delete] ...and the implementability criterion of REF || MAIN: , item (i), || II: 
+[replace] ...otimes\one_{\CC^r}$ and $h'_1\mapsto-h'_1$, $\inf_{h'}\norm{b+i\Pm h'\Pp}_2^2\le || MAIN: r\cdot2\cdot\frac{\gB}8\big|_{r=1}=\frac || II: r\cdot2\cdot\frac1{12\pi^2}=\frac
+[replace] ...h'\Pp}_2^2\le r\cdot2\cdot\frac{\gB}8\big|_{r=1}=\frac r{6\pi^2}$. This uses REF || MAIN: (1), || II: ,
+[replace] ...for a fixed $h'\in\mathcal A'_I$. Let || MAIN: $b_X:=b_X=b+i\Pm || II: $b_X=b+i\Pm
+[insert] ...fixed $h'\in\mathcal A'_I$. Let $b_X:=b_X=b+i\Pm h'\Pp$ || MAIN:  || II: be as in the proof of REF ,
+[replace] ...$h'\in\mathcal A'_I$. Let $b_X:=b_X=b+i\Pm h'\Pp$ and || MAIN: $b_X_j:=\Wpush{\delta_j}b_X\Wpush{\delta_j}^*$. || II: $b_{X,j}:=\Wpush{\delta_j}b_X\Wpush{\delta_j}^*$.
+[replace] ...with $\Pi_{\mathcal L}$ and preserves $\norm\cdot_2$, || MAIN: $\zeta_1b_X_1+\zeta_2b_X_2=\Pi_{\mathcal || II: $\zeta_1b_{X,1}+\zeta_2b_{X,2}=\Pi_{\mathcal
+[replace] ...and $\bar\zeta:=\max_{\mathcal Z}(\zeta_1+\zeta_2)$, REF (c) gives || MAIN: $\norm{\zeta_1b_X_1+\zeta_2b_X_2}_2\le(2g)^{1/2}+\bar\zeta\epsilon_{\rm || II: $\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2\le(2g)^{1/2}+\bar\zeta\epsilon_{\rm
+[replace] ...By REF (c) for $X$, $\norm{\Pm || MAIN: U_\sigma\Pp-\sigmab_X}_2\le\sigma\epsilon_1(\sigma)$ || II: U_\sigma\Pp-\sigma b_X}_2\le\sigma\epsilon_1(\sigma)$
+[replace] ...bounds hold verbatim for $\Wpush{\delta_j}U_\sigma\Wpush{\delta_j}^*$ and || MAIN: $b_X_j$, || II: $b_{X,j}$,
+[replace] ...name{Re}\Tr(A_2^*R_1^*B_1R_2)$ and $\norm{R_j}_2\le s\zeta_j\norm{b_X}_2$. Write || MAIN: $R_j=s\zeta_jb_X_j+R'_j$ || II: $R_j=s\zeta_jb_{X,j}+R'_j$
+[replace] ...using $\abs{\Tr(YZ)}\le\norm Y_2\norm Z_2$ and $\norm{A_2},\norm{B_1}\le1$, || MAIN: $\abs{\Tr(A_2^*R_1^*B_1R_2)-s^2\zeta_1\zeta_2\Tr(A_2^*b_X_1^*B_1b_X_2)}\le || II: $\abs{\Tr(A_2^*R_1^*B_1R_2)-s^2\zeta_1\zeta_2\Tr(A_2^*b_{X,1}^*B_1b_{X,2})}\le
+[replace] ..._1)+\epsilon_1(s\zeta_2)]+\epsilon_1(s\zeta_1)\epsilon_1(s\zeta_2)\bigr)$. Since || MAIN: $b_X_1^*=\Ppb_X_1^*\Pm$ || II: $b_{X,1}^*=\Pp b_{X,1}^*\Pm$
+[replace] ...psilon_1(s\zeta_1)\epsilon_1(s\zeta_2)\bigr)$. Since $b_X_1^*=\Ppb_X_1^*\Pm$ and || MAIN: $b_X_2=\Pmb_X_2\Pp$, \[ \Tr(A_2^*b_X_1^*B_1b_X_2)-\Tr(b_X_1^*b_X_2) =\Tr\bigl(b_X_2(U^{(2)*}-\one)\Pp\,b_X_1^*B_1\bigr)+\Tr\bigl(b_X_1^*(U^{(1)}-\one)\Pmb_X_2\bigr), \] || II: $b_{X,2}=\Pm b_{X,2}\Pp$, \begin{multline*} \Tr(A_2^*b_{X,1}^*B_1b_{X,2})-\Tr(b_{X,1}^*b_{X,2})\\ =\Tr\bigl(b_{X,2}(U^{(2)*}-\one)\Pp\,b_{X,1}^*B_1\bigr)+\Tr\bigl(b_{X,1}^*(U^{(1)}-\one)\Pm b_{X,2}\bigr), \end{multline*}
+[replace] ...-\one)\Pp\,b_X_1^*B_1\bigr)+\Tr\bigl(b_X_1^*(U^{(1)}-\one)\Pmb_X_2\bigr), \] and || MAIN: $\norm{b_X_2(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)b_X_2^*}_2$ || II: $\norm{b_{X,2}(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)b_{X,2}^*}_2$
+[replace] ...bigr), \] and $\norm{b_X_2(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)b_X_2^*}_2$ and || MAIN: $\norm{b_X_1^*(U^{(1)}-\one)}_2=\norm{(U^{(1)*}-\one)b_X_1}_2$ || II: $\norm{b_{X,1}^*(U^{(1)}-\one)}_2=\norm{(U^{(1)*}-\one)b_{X,1}}_2$
+[replace] ...and $\epsilon_2(s\zeta_1)$. Collecting terms and using || MAIN: $\norm{\zeta_1b_X_1+\zeta_2b_X_2}_2^2=(\zeta_1^2+\zeta_2^2)\norm{b_X}_2^2+2\zeta_1\zeta_2\operatorname{Re} \Tr(b_X_1^*b_X_2)$, || II: $\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2^2=(\zeta_1^2+\zeta_2^2)\norm{b_X}_2^2+2\zeta_1\zeta_2\operatorname{Re} \Tr(b_{X,1}^*b_{X,2})$,
+[replace] ...eta_1\zeta_2\operatorname{Re} \Tr(b_X_1^*b_X_2)$, \begin{gather*} \norm R_2^2\le || MAIN: s^2\norm{\zeta_1b_X_1+\zeta_2b_X_2}_2^2+s^2E(s),\\ || II: s^2\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2^2+s^2E(s),\\
+[replace] ...inclusion REF , and we write || MAIN: $\Phi^{(i)}:=-\log\Fid(\omega|_{\cF_r(ABCD)},\omega\circ\alpha_{\mathsf || II: $\Phinet^{[i]}:=-\log\Fid(\omega|_{\cF_r(ABCD)},\omega\circ\alpha_{\mathsf
+[replace] ...\emph{Lower bound.} Let $K_0:=(a,2a+2b)=BCD$. By REF || MAIN: (a), || II: ,
+[replace] ...tot})$. If $c_k=0$, then $\eta^{(k)}_{\mathrm c}=0$ || MAIN: (proof of || II: by
+[replace] ...then $\eta^{(k)}_{\mathrm c}=0$ (proof of REF || MAIN: ), || II: ,
+[delete] ...$\mathcal U\colon\HT^{(1)}\to\HT^{(2)}$ be the unitary of || MAIN: Steps~1--4 of the proof of || II: 
+[replace] .... It satisfies $\mathcal U\eta_{\mathrm c}^{(1)}=(c_1/c_2)^{1/2}\eta_{\mathrm || MAIN: c}^{(2)}$, || II: c}^{(2)}$ and
+[insert] ...and $(\one+\Delta_I)^{-1/2}$ on $\HT$, and $\HT$ || MAIN:  || II: contains $\eta_{\mathrm c}$ and
+[replace] ...\in\HT^{(1)}$ and $\mathcal U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm || MAIN: tot}$, || II: tot}$. By REF , $\gB^{(k)}(\eta^{(k)}_{\rm tot})=2\norm{(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(k)}_{\rm tot}}^2$, with $J_I,\Delta_I$ those of the $k$-th net; the vector $(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(1)}_{\rm tot}$ lies in $\HT^{(1)}$,
+[insert] ...and $\mathcal U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm tot}$, and || MAIN:  || II: $\mathcal U$ maps it to $(c_1/c_2)^{1/2}(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(2)}_{\rm tot}$; as $\mathcal U$ is isometric, so $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$,
+[replace] ...U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm tot}$, and as in || MAIN: Step~5 || II: the proof
+[delete] ...tot}$, and as in Step~5 of || MAIN: that proof, || II: 
+[replace] ...in Step~5 of that proof, REF || MAIN: gives $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$. || II: .
+[delete] ...fixes $\Omega$, maps $\cF_1(I)'_\sa$ onto $\cF_1^\rho(I)'_\sa$ || MAIN: ( || II: 
+[delete] ...maps $\cF_1(I)'_\sa$ onto $\cF_1^\rho(I)'_\sa$ ( REF || MAIN: (e)) || II: 
+[replace] ...used: the transported modular group is || MAIN: $\Theta^*(\Delta_I^\rho)^{it}\Theta=\Gamma(\widetilde || II: $\Theta^*(\Delta_I^\rho)^{it}\Theta=\Gamma(\breve
+[delete] ...the M\"obius unitary of $\delta_I(-2\pi t)$ || MAIN: ( || II: 
+[replace] ...unitary of $\delta_I(-2\pi t)$ ( REF || MAIN: (a),(b)), || II: ,
+[replace] ...map of REF , so that || MAIN: $\widetilde || II: $\breve
+[replace] ...$\eta_{\mathrm c}=T_\cF(\fc)\Omega$, the vector of REF || MAIN: (2). || II: .
+[replace] ...vector of REF (2). By REF || MAIN: (d), || II: ,

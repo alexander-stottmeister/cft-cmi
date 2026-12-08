@@ -1,0 +1,11 @@
+intro l.182: 4*Phi2 = c/(3 pi^2)                             |diff| = 0.0
+thm:B: gB/8 = c/(12 pi^2) with gB = 2c/(3 pi^2)              |diff| = 0.0
+conj:s2: pi^2 Phi2 = c/12                                    |diff| = 1.43e-42
+thm:global-bound r=1: (2 Phi2)^(-1/2) = pi sqrt6             |diff| = 9.18e-41
+thm:global-bound: 1/(6 pi^2) = 2 Phi2 (r=1)                  |diff| = 0.0
+cor:cubic: r x/2 = Phi2 zeta^2                               |diff| = 0.0
+cor:cubic: r x^2/4 = Phi2^2 zeta^4 / r                       |diff| = 0.0
+intro l.182: z^2 = x^2 + O(x^3): coeff x^2                   |diff| = 0.0
+   coeff x^0 + x^1                                           |diff| = 0.0
+intro l.162: (c/6)log(1+z) = (c/6) z + O(z^2): derivative at 0 |diff| = 0.0
+1/12 = 0.0833333 | ALL OK

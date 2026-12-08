@@ -1,0 +1,1190 @@
+\section{Networks of compressions}\label{sec:networks}
+
+In this section the vacuum of the $r$-component free fermion is recovered on a chain of adjacent
+intervals by a sequence of compressions, each of which conditions on part of the block recovered so
+far. The composite of the step maps is a piecewise M\"obius map, and its Schwarzian derivative is a sum
+of point masses, one for each \emph{corner} at which a step compresses. The recovered state depends on
+the protocol only through this measure (\cref{ss:net-calculus}). Among the piecewise M\"obius maps of
+the class $\mathrm{PM}(K)$, the recovered state is the vacuum exactly when the measure vanishes, and the
+measure does not vanish for any protocol whose last step keeps a non-empty part of the block
+(\cref{ss:net-rigidity}). At second order the recovery error is a quadratic form in the corner strengths
+whose kernel is computed in closed form in \cref{ss:net-kernel}; \cref{ss:net-law} proves this law for the
+protocols of the free fermion and, in every conformal net, for the product of stress-tensor implementers
+transported to the corners in canonical order.
+
+\subsection{Corner calculus}\label{ss:net-calculus}
+
+Throughout, $\cF_r$ is the net of \cref{def:fermion}, $\omega$ its vacuum, and for an interval $K$ we
+write $\hh_K=L^2(K;\CC^r)$. For an increasing $C^1$ diffeomorphism $\gamma$ of an open interval $K$
+onto $\gamma(K)\subseteq\RR$, $\Wpush{\gamma}\colon\hh_K\to\hh$ is the half-density push-forward
+$(\Wpush{\gamma}f)(u)=((\gamma^{-1})'(u))^{1/2}f(\gamma^{-1}(u))$ on $\gamma(K)$ and $0$ elsewhere,
+an isometry onto $\hh_{\gamma(K)}$ by the substitution $u=\gamma(x)$. The chain rule gives
+\begin{equation}\label{eq:net-functorial}
+ \Wpush{\gamma_1}\Wpush{\gamma_2}=\Wpush{\gamma_1\circ\gamma_2}\qquad\text{on }\hh_K,
+ \text{ whenever }\gamma_2(K)\text{ lies in the domain of }\gamma_1 ,
+\end{equation}
+because $((\gamma_1\circ\gamma_2)^{-1})'=((\gamma_2^{-1})'\circ\gamma_1^{-1})\cdot(\gamma_1^{-1})'$
+and all factors are positive. For $x\in\RR$ and $\sigma>0$ the \emph{parabolic maps} with corner $x$ are
+\begin{equation}\label{eq:net-parabolic}
+ k^{+}_{x,\sigma}(u)=\begin{cases}u,&u\le x,\\ x+\frac{u-x}{1+\sigma(u-x)},&u>x,\end{cases}
+ \qquad
+ k^{-}_{x,\sigma}(u)=\begin{cases}x+\frac{u-x}{1-\sigma(u-x)},&u<x,\\ u,&u\ge x,\end{cases}
+\end{equation}
+increasing $C^1$ bijections of $\RR$ onto $(-\infty,x+1/\sigma)$, respectively onto
+$(x-1/\sigma,\infty)$. In the chart of \cref{def:geometry},
+$k_s=k^{+}_{0,s/\lBC}$ on $I$. In the coordinate $w=1/(u-x)$ the map $k^{+}_{x,\sigma}$ is
+$w\mapsto w+\sigma$ on $\{w>0\}$ and the identity on $\{w<0\}$, and $k^{-}_{x,\sigma}$ is
+$w\mapsto w-\sigma$ on $\{w<0\}$ and the identity on $\{w>0\}$. For an open interval $K=(e_-,e_+)$
+(bounded, or with $e_-=-\infty$) we use the modular coordinate and its Jacobian
+\begin{equation}\label{eq:net-frame}
+ \begin{gathered}
+ y_K(x)=\log\frac{x-e_-}{e_+-x},\qquad \beta_K(x)=\frac{(x-e_-)(e_+-x)}{e_+-e_-}\\
+ \text{resp.}\qquad y_K(x)=-\log\Bigl(1-\frac{x}{e_+}\Bigr),\qquad\beta_K(x)=e_+-x,
+ \end{gathered}
+\end{equation}
+so that $\beta_K=\mathrm dx/\mathrm dy_K$; for the interval $I$ of \cref{def:geometry} we write $y:=y_I$ and $\betaI$.
+
+\begin{definition}\label{def:protocol}
+(i) A \emph{chain} is a finite set $\mathsf B$ of points of $\RR$ with at least three elements; its
+\emph{chain intervals} are the bounded components of $\RR\setminus\mathsf B$, and a \emph{block} is
+the open interval spanned by one or more consecutive chain intervals (it contains the chain points
+between them).
+
+(ii) A \emph{one-sided step} adjoining a block $C$ to a block $K$, where $C\cap K=\emptyset$ and
+$\overline C\cap\overline K$ is a single point, is given by a block $B\subseteq K$ with
+$\overline B\supseteq\overline C\cap\overline K$ and a number $s\ge\ell_C/\ell_B$, where
+$\ell_B,\ell_C$ are the lengths. Its \emph{corner} $x$ is the endpoint of $B$ not shared with $C$,
+its \emph{kept part} is $K\setminus\overline B$, and with $\sigma:=s/(\ell_B+\ell_C)$ its \emph{step
+map} is the restriction of $k^{+}_{x,\sigma}$ (if $C$ lies to the right of $K$) or of
+$k^{-}_{x,\sigma}$ (if $C$ lies to the left) to the block $K\cup C\cup(\overline K\cap\overline C)$.
+The step \emph{keeps a non-empty part} if $B\ne K$.
+
+(iii) A \emph{one-sided protocol} $\mathsf P$ consists of a starting block $K^{(0)}$ and steps
+$n=1,\dots,N$ ($N\ge1$), the $n$-th adjoining a block $C_n$ to $K^{(n-1)}$ with conditioning block
+$B_n$, corner $x^{(n)}$, parameter $\sigma_n$ and step map $k_n\colon K^{(n)}\to K^{(n-1)}$, where
+$K^{(n)}$ is the block spanned by $K^{(n-1)}$ and $C_n$. Its \emph{composite map} is
+$\gnet:=k_1\circ k_2\circ\dots\circ k_N\colon K^{(N)}\to K^{(0)}$ (the first step outermost), and
+we put $\gamma_n:=k_{n+1}\circ\dots\circ k_N$, $\gamma_N:=\id$.
+
+(iv) $\mathsf P$ satisfies hypothesis \emph{(N)} if no corner of an earlier step lies in the interior
+of the moving part $B_{n'}\cup C_{n'}$ of a later step: $x^{(n)}\notin\operatorname{int}
+\overline{B_{n'}\cup C_{n'}}$ for all $1\le n<n'\le N$.
+
+(v) For an open interval $K$, $\mathrm{PM}(K)$ is the set of $C^1$ maps $\gamma\colon K\to\RR$ with
+$\gamma'>0$ for which there are finitely many points of $K$ (\emph{breakpoints}) such that on the
+closure in $K$ of each component of their complement $\gamma$ agrees with a M\"obius map without
+pole there.
+
+(vi) A corner $x$ with parameter $\sigma$ inside an interval $K$ has \emph{strength}
+$\zeta=\sigma\beta_K(x)$ in the frame $K$ and \emph{modular position} $y_K(x)$.
+\end{definition}
+
+By the step map of (ii), $k^{\pm}_{x,\sigma}$ is the identity on the kept part, which lies on the side
+of $x$ away from $C$, and compresses the moving part $B\cup C$ towards $x$; the maps of a protocol are
+those of \cref{def:geometry} after a translation and possibly a reflection. The parameter range
+$s\ge\ell_C/\ell_B$ contains the zero-collar compression $s=\ell_C/\ell_B$, the ordinary Petz map
+$s=2\ell_C/\ell_B$ and the rotated Petz maps of \cref{prop:petz-borchers}.
+
+For $\gamma\in\mathrm{PM}(K)$ the function $v_\gamma:=\gamma''/\gamma'$ is defined off the breakpoints,
+smooth on each piece, with finite one-sided limits $v_\gamma(q^\pm)$ at each breakpoint $q$; we write
+$[v_\gamma]_q:=v_\gamma(q^+)-v_\gamma(q^-)$ and define the Schwarzian $\Schw{\gamma}$ as the
+distribution $v_\gamma'-\frac12v_\gamma^2$ on $K$, $v_\gamma'$ being the distributional derivative. For
+a $C^3$ map this is $\gamma'''/\gamma'-\frac32(\gamma''/\gamma')^2$.
+
+\begin{lemma}\label{lem:pm-schwarzian}
+Let $K$ be an open interval.
+\begin{enumerate}
+\item[(a)] For $\gamma\in\mathrm{PM}(K)$ with breakpoints $q_1,\dots,q_L$,
+ $\Schw{\gamma}=\sum_{i}[v_\gamma]_{q_i}\delta_{q_i}$.
+\item[(b)] For $x\in K$ and $\sigma>0$, $k:=k^{\pm}_{x,\sigma}$ satisfies $k|_K\in\mathrm{PM}(K)$
+ with the single breakpoint $x$, and $\Schw{k}=-2\sigma\delta_x$ for both signs.
+\item[(c)] If $\gamma\in\mathrm{PM}(K)$ and $\phi\in\mathrm{PM}(\gamma(K))$ with
+ $\Schw{\phi}=\sum_q m_q\delta_q$, then $\phi\circ\gamma\in\mathrm{PM}(K)$ and
+ $\Schw{\phi\circ\gamma}=\Schw{\gamma}+\sum_q m_q\,\gamma'(\gamma^{-1}(q))\,\delta_{\gamma^{-1}(q)}$; also
+ $\gamma^{-1}\in\mathrm{PM}(\gamma(K))$.
+\item[(d)] For $\gamma_1,\gamma_2\in\mathrm{PM}(K)$, $\Schw{\gamma_1}=\Schw{\gamma_2}$ if and only if
+ $\gamma_2=\mu\circ\gamma_1$ for a M\"obius map $\mu$ without pole on the open interval $\gamma_1(K)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) A M\"obius map $\mu(u)=(\mathsf au+\mathsf b)/(\mathsf cu+\mathsf d)$ with $\mathsf a\mathsf d-\mathsf b\mathsf c>0$ has $\mu'=(\mathsf a\mathsf d-\mathsf b\mathsf c)(\mathsf cu+\mathsf d)^{-2}$ and
+$v_\mu=-2\mathsf c/(\mathsf cu+\mathsf d)$, hence $v_\mu'-\frac12v_\mu^2=2\mathsf c^2(\mathsf cu+\mathsf d)^{-2}-2\mathsf c^2(\mathsf cu+\mathsf d)^{-2}=0$ off its pole. So
+$v_\gamma$ is smooth on each piece and satisfies $v_\gamma'=\frac12v_\gamma^2$ there. Being piecewise
+$C^1$ with finite one-sided limits, $v_\gamma$ is locally of bounded variation, and integration by parts
+on each piece gives the distributional derivative $v_\gamma'=\{v_\gamma'\}+\sum_i[v_\gamma]_{q_i}
+\delta_{q_i}$, where $\{v_\gamma'\}$ is the pointwise derivative off the breakpoints. Since $v_\gamma^2$
+is locally bounded, it carries no point mass, and $\{v_\gamma'\}-\frac12v_\gamma^2=0$ almost everywhere.
+
+(b) For $k^{+}_{x,\sigma}$ and $u>x$, $k'(u)=(1+\sigma(u-x))^{-2}$ and $k''(u)=-2\sigma(1+\sigma(u-x))^{-3}$,
+so $k'(x^+)=1$ and $v_k(x^+)=-2\sigma$; for $u<x$, $k=\id$, so $k'(x^-)=1$, $v_k(x^-)=0$. Thus $k$ is $C^1$
+with $k'>0$, the piece on $u\ge x$ is M\"obius with pole $x-1/\sigma\notin[x,\infty)$, and
+$[v_k]_x=-2\sigma$. For $k^{-}_{x,\sigma}$ and $u<x$, $v_k(u)=2\sigma/(1-\sigma(u-x))$, so $v_k(x^-)=2\sigma$,
+$v_k(x^+)=0$ and $[v_k]_x=-2\sigma$ again. Part (a) gives $\Schw{k}=-2\sigma\delta_x$.
+
+(c) The composite is $C^1$ with $(\phi\circ\gamma)'=(\phi'\circ\gamma)\gamma'>0$, and off the finite set
+$F$ formed by the breakpoints of $\gamma$ and the preimages of those of $\phi$ both maps are M\"obius on
+each piece, hence so is $\phi\circ\gamma$; thus $\phi\circ\gamma\in\mathrm{PM}(K)$. Off $F$,
+$v_{\phi\circ\gamma}=(v_\phi\circ\gamma)\gamma'+v_\gamma$. Since $\gamma$ and $\gamma'$ are continuous and
+$\gamma$ is increasing, at $u\in F$ this gives $[v_{\phi\circ\gamma}]_u=\gamma'(u)[v_\phi]_{\gamma(u)}
++[v_\gamma]_u$, and (a), applied three times, is the formula. The inverse $\gamma^{-1}$ is $C^1$ with
+$(\gamma^{-1})'=1/(\gamma'\circ\gamma^{-1})>0$ and M\"obius on the image of each piece.
+
+(d) If $\gamma_2=\mu\circ\gamma_1$, then $\Schw{\mu}=0$ by (a), and (c) gives
+$\Schw{\gamma_2}=\Schw{\gamma_1}$. Conversely, let $\psi:=\gamma_2\circ\gamma_1^{-1}\in
+\mathrm{PM}(\gamma_1(K))$, by (c). Then $\gamma_2=\psi\circ\gamma_1$, and (c) gives
+$0=\Schw{\gamma_2}-\Schw{\gamma_1}=\sum_q m_q\gamma_1'(\gamma_1^{-1}(q))\delta_{\gamma_1^{-1}(q)}$, so
+every jump $m_q=[v_\psi]_q$ vanishes, as $\gamma_1'>0$ and point masses at distinct points are linearly
+independent. At a breakpoint $q$ of $\psi$ with adjacent M\"obius pieces $\mu_\pm$, continuity of
+$\psi$, $\psi'$ and $v_\psi$ gives $\mu_-(q)=\mu_+(q)$, $\mu_-'(q)=\mu_+'(q)$ and $\mu_-''(q)=\mu_+''(q)$.
+A M\"obius map without pole at $q$ is determined by these three numbers, because it can be written as
+$\mu(u)=\mu(q)+\mu'(q)(u-q)/(1+\mathsf c_0(u-q))$ with $\mathsf c_0=-\mu''(q)/(2\mu'(q))$. Hence $\mu_-=\mu_+$, $\psi$
+has no breakpoint, and $\psi$ is one M\"obius map $\mu$, finite on the open interval $\gamma_1(K)$. The
+closed interval cannot replace the open one: $\gamma_1=\id$ and $\gamma_2(u)=u/(1-u)$ on $K=(0,1)$ have
+equal Schwarzians, and $\mu=\gamma_2$ has its pole at $1$.
+\end{proof}
+
+\begin{theorem}\label{thm:general-rule}
+For every one-sided protocol, $\gnet\in\mathrm{PM}(K^{(N)})$ and
+\begin{equation}\label{eq:net-general-rule}
+ \Schw{\gnet}=-2\sum_{n\,:\,x^{(n)}\in\gamma_n(K^{(N)})}\sigma_n\,\gamma_n'\bigl(\gamma_n^{-1}(x^{(n)})\bigr)\,
+ \delta_{\gamma_n^{-1}(x^{(n)})},
+\end{equation}
+masses at coinciding points being added. A step whose corner does not lie in the open interval
+$\gamma_n(K^{(N)})$ contributes nothing.
+\end{theorem}
+
+\begin{proof}
+Each $k_n$ maps $K^{(n)}$ into $K^{(n-1)}$, so $\gamma_n(K^{(N)})\subseteq K^{(n)}$ and the composites are
+defined. We show by downward induction on $n$ that $\gamma_{n-1}=k_n\circ\gamma_n\in\mathrm{PM}(K^{(N)})$
+and that $\Schw{\gamma_{n-1}}$ is given by the terms of \eqref{eq:net-general-rule} with index at least
+$n$; for $n=1$ this is the claim, since $\gamma_0=\gnet$. For $n=N+1$ the statement is
+$\gamma_N=\id$, $\Schw{\id}=0$. For the inductive step, the restriction of $k_n$ to the open interval
+$\gamma_n(K^{(N)})$ belongs to $\mathrm{PM}(\gamma_n(K^{(N)}))$ and its Schwarzian is
+$-2\sigma_n\delta_{x^{(n)}}$ if $x^{(n)}\in\gamma_n(K^{(N)})$ and $0$ otherwise, by
+\cref{lem:pm-schwarzian}(b) (if $x^{(n)}$ is not in that interval, $k_n$ is a single M\"obius map without
+pole there). \Cref{lem:pm-schwarzian}(c) with $\gamma=\gamma_n$ and $\phi=k_n$ gives
+$\Schw{k_n\circ\gamma_n}=\Schw{\gamma_n}-2\sigma_n\gamma_n'(\gamma_n^{-1}(x^{(n)}))\delta_{\gamma_n^{-1}(x^{(n)})}$
+in the first case and $\Schw{\gamma_n}$ in the second.
+\end{proof}
+
+\begin{theorem}\label{thm:corner-calculus}
+Let $\mathsf P$ satisfy \textup{(N)}. Then every corner is a chain point, and
+\begin{equation}\label{eq:net-corner-calculus}
+ \Schw{\gnet}=-2\sum_{j=1}^M m_j\,\delta_{x_j},\qquad m_j:=\sum_{n\,:\,x^{(n)}=x_j}\sigma_n ,
+\end{equation}
+where $x_1<\dots<x_M$ are the distinct corners lying in $K^{(N)}$. In particular $\Schw{\gnet}$
+depends only on the multiset of pairs $(x^{(n)},\sigma_n)$, not on the order of the steps. Each of the
+following conditions implies \textup{(N)}: \textup{(a)} every $B_n$ and every $C_n$ is a single chain
+interval, and $K^{(0)}$ contains at least two chain intervals; \textup{(b)} all corners coincide;
+\textup{(c)} $N=1$.
+\end{theorem}
+
+\begin{proof}
+A corner is an endpoint of a block, hence a chain point. Let $n<n'$; we show that $k_{n'}$ fixes
+$x^{(n)}$ with derivative $1$. The corner $x^{(n)}$ is an endpoint of $B_n\subseteq K^{(n-1)}$, so
+$x^{(n)}\in\overline{K^{(n-1)}}\subseteq\overline{K^{(n'-1)}}$. Suppose $C_{n'}$ lies to the right of
+$K^{(n'-1)}$ (the other case is the mirror image), and let $e$ be the right endpoint of $C_{n'}$. Then
+$\overline{K^{(n'-1)}}$ lies to the left of the junction of $B_{n'}$ and $C_{n'}$, so $x^{(n)}<e$, and
+\textup{(N)} excludes $x^{(n)}\in(x^{(n')},e)$. Hence $x^{(n)}\le x^{(n')}$, and since
+$k_{n'}=k^{+}_{x^{(n')},\sigma_{n'}}$ is the identity on $(-\infty,x^{(n')}]$ and $C^1$ with derivative
+$1$ at $x^{(n')}$ (\cref{lem:pm-schwarzian}(b)), the claim follows. By the chain rule,
+$\gamma_n(x^{(n)})=x^{(n)}$ and $\gamma_n'(x^{(n)})=1$ for every $n$. If $x^{(n)}\in K^{(N)}$, then
+$x^{(n)}=\gamma_n(x^{(n)})\in\gamma_n(K^{(N)})$ and $\gamma_n^{-1}(x^{(n)})=x^{(n)}$; if
+$x^{(n)}\notin K^{(N)}$, then $x^{(n)}$ is an endpoint of $K^{(N)}\supseteq K^{(n)}$, so
+$x^{(n)}\notin\gamma_n(K^{(N)})$. Inserting this into \eqref{eq:net-general-rule} gives
+\eqref{eq:net-corner-calculus}.
+
+Condition (c) is vacuous and (b) holds because a corner is an endpoint of the moving part of its own step.
+Assume (a) and $n<n'$. Since $K^{(n-1)}\supseteq K^{(0)}$ contains at least two chain intervals and
+$B_n$ is one of them, $B_n\ne K^{(n-1)}$, and $x^{(n)}$ is the chain point separating $B_n$ from the
+rest of $K^{(n-1)}$; it is an interior point of $K^{(n-1)}$, hence of $K^{(n'-1)}$. As $B_{n'}$ and
+$C_{n'}$ are single chain intervals, the only chain point in the interior of
+$\overline{B_{n'}\cup C_{n'}}$ is their common endpoint, which is an endpoint of $K^{(n'-1)}$. Hence
+$x^{(n)}$ is not in that interior.
+\end{proof}
+
+Single-interval conditioning alone does not imply (N). Take the chain $\{0,1,2,3\}$, the starting block
+$K^{(0)}=(1,2)$, and ordinary Petz steps ($s=2\ell_C/\ell_B$). Step~1 adjoins $C_1=(2,3)$ with
+$B_1=(1,2)$, so its corner is $x^{(1)}=1$ and $\sigma_1=1$; step~2 adjoins $C_2=(0,1)$ to
+$K^{(1)}=(1,3)$ with $B_2=(1,2)$, so $x^{(2)}=2$, $\sigma_2=1$ and $k_2=k^{-}_{2,1}$. Here
+$x^{(1)}=1$ lies in the interior of $\overline{B_2\cup C_2}=[0,2]$, and
+$\gamma_1(K^{(2)})=k_2((0,3))=(4/3,3)$ does not contain $x^{(1)}$. By \cref{thm:general-rule},
+$\Schw{\gnet}=-2\delta_2$, so by \cref{lem:pm-schwarzian}(d) $\gnet$ is a M\"obius map composed with
+$k_2$, and by \cref{thm:state-schwarzian} below the first step does not change the recovered state.
+
+Let $\mu(x)=(\mathsf ax+\mathsf b)/(\mathsf cx+\mathsf d)$ with $\mathsf M=\begin{psmallmatrix}\mathsf a&\mathsf b\\\mathsf c&\mathsf d\end{psmallmatrix}\in\mathrm{SL}(2,\RR)$, let
+$\widetilde W_{\mathsf M}$ be the unitary of \cref{lem:moebius-vacuum}, which commutes with $\Pp$, and let $K$ be an
+open interval not containing the pole of $\mu$. The equation $\mu(x)=\mathsf a/\mathsf c$ would give $\mathsf a\mathsf d=\mathsf b\mathsf c$, so
+$\mathsf a-\mathsf cy\ne0$ on the interval $\mu(K)$ and has a constant sign $\epsilon_K$ there; as
+$(\mu^{-1})'(y)=(\mathsf a-\mathsf cy)^{-2}$, $\widetilde W_{\mathsf M}f=\epsilon_K\Wpush{\mu}f$ for $f\in\hh_K$. We put
+$\Wpush{\mu}^K:=\epsilon_K\widetilde W_{\mathsf M}$, a unitary of $\hh$ commuting with $\Pp$ that agrees with $\Wpush\mu$
+on $\hh_K$. For an affine $\mu(x)=\lambda x+t$, $\lambda>0$, we may take $\mathsf a=\lambda^{1/2}$, $\mathsf c=0$, and then
+$\Wpush{\mu}^K=\Wpush\mu$ on all of $\hh$ for every $K$; we write $\Wpush\mu$. A unitary $V$ commuting
+with $\Pp$ has an implementer $\Gamma(V)$ with $\Gamma(V)a(f)\Gamma(V)^*=a(Vf)$, by item~(i) of the implementability paragraph in \cref{ss:pre-fermion}, since $\Pm V\Pp=\Pp V\Pm=0$; and
+$\omega\circ\Ad\Gamma(V)=\omega$: both are normal states of the irreducible Fock representation, and
+$\omega(a^*(Vf)a(Vg))=\ip{Vg}{\Pp Vf}=\ip g{\Pp f}$ shows that they are the same quasi-free state on the
+CAR algebra. Since $\Wpush\mu\hh_K=\hh_{\mu(K)}$, $\Ad\Gamma(\Wpush{\mu}^K)$ maps $\cF_r(K)$ onto
+$\cF_r(\mu(K))$ and extends $a(f)\mapsto a(\Wpush\mu f)$, $f\in\hh_K$.
+
+\begin{lemma}\label{lem:net-step}
+Let $K$ be a bounded open interval, $x\in\overline K$, $\sigma>0$, and $k:=k^{\pm}_{x,\sigma}|_K$. The map
+$a(f)\mapsto a(\Wpush{k}f)$, $f\in\hh_K$, extends uniquely to a normal $*$-isomorphism $\alpha_k$ of
+$\cF_r(K)$ onto a von Neumann subalgebra of $\cF_r(k(K))$.
+\end{lemma}
+
+\begin{proof}
+Uniqueness holds because the CAR algebra of $\hh_K$ is $\sigma$-weakly dense in $\cF_r(K)$. If
+$x\notin K$, then $k$ is the restriction of a M\"obius map $\mu$ without pole on $\overline K$, and
+$\alpha_k=\Ad\Gamma(\Wpush{\mu}^K)|_{\cF_r(K)}$. Let $x\in K=(e_-,e_+)$ and consider $k^{+}_{x,\sigma}$.
+With the translation $\mu_0(u)=u-x$, the configuration $\mu_0(K)$ is that of \cref{def:geometry} with
+$\lA=x-e_-$ and $\lBC=e_+-x$, and $\mu_0\circ k\circ\mu_0^{-1}=k_s$ with $s=\sigma\lBC$. Choosing
+$\lB=\lBC/(1+s)$ and $\lC=s\lBC/(1+s)$ gives $\sstar=\lC/\lB=s$, so \cref{thm:normal} provides the
+normal $*$-isomorphism $\alpha_s$ extending $a(f)\mapsto a(\Wpush{k_s}f)$ on $\cF_r(\mu_0(K))$, with
+values in $\cF_r(k_s(\mu_0(K)))$. By \eqref{eq:net-functorial},
+$\alpha_k:=\Ad\Gamma(\Wpush{\mu_0})^*\circ\alpha_s\circ\Ad\Gamma(\Wpush{\mu_0})$ is the required extension.
+For $k^{-}_{x,\sigma}$ we use $k^{-}_{x,\sigma}=\mu\circ k^{+}_{x,\sigma}$ with the M\"obius map
+$\mu(u)=x+(u-x)/(1-\sigma(u-x))$, which is $w\mapsto w-\sigma$ in the coordinate $w=1/(u-x)$. Its pole
+$x+1/\sigma$ lies to the right of $k^{+}_{x,\sigma}(e_+)=x+(e_+-x)/(1+\sigma(e_+-x))$, hence off the
+closure of $K_+:=k^{+}_{x,\sigma}(K)$, and $\alpha_k:=\Ad\Gamma(\Wpush{\mu}^{K_+})\circ\alpha_{k^{+}_{x,\sigma}|_K}$
+is the required extension, again by \eqref{eq:net-functorial}.
+\end{proof}
+
+For a step of a protocol, $s\ge\ell_C/\ell_B$ is equivalent to $k(B\cup C)\subseteq B$: for a step to the
+right, $k$ maps the far endpoint $x+\ell_B+\ell_C$ of the moving part to
+$x+(\ell_B+\ell_C)/(1+s)$, which is at most $x+\ell_B$ exactly when $s\ge\ell_C/\ell_B$. Hence
+$k_n(K^{(n)})\subseteq K^{(n-1)}$ and \cref{lem:net-step} gives the step maps
+$\alpha_n:=\alpha_{k_n}\colon\cF_r(K^{(n)})\to\cF_r(K^{(n-1)})$. For $s=\ell_C/\ell_B$ (with
+$B\ne K$) $\alpha_n$ is the zero-collar compression of \cref{thm:normal}, and for the rotated parameters
+it restricts to the rotated Petz maps described there. A protocol recovers from the vacuum on
+$K^{(0)}$ the state $\omega\circ\alpha_{\mathsf P}$ on $\cF_r(K^{(N)})$, where
+$\alpha_{\mathsf P}:=\alpha_1\circ\dots\circ\alpha_N$; each step is the map of its own inclusion,
+applied to the state produced by the earlier steps.
+
+\begin{theorem}\label{thm:state-schwarzian}
+\begin{enumerate}
+\item[(1)] For every one-sided protocol the map $\alpha_{\mathsf P}$ is a normal $*$-isomorphism of
+ $\cF_r(K^{(N)})$ onto a von Neumann subalgebra of $\cF_r(K^{(0)})$, and
+ $\alpha_{\mathsf P}(a(f))=a(\Wpush{\gnet}f)$ for every $f\in\hh_{K^{(N)}}$.
+\item[(2)] If two one-sided protocols with the same final block $K$ have composite maps $\gamma_1$,
+ $\gamma_2$ with $\Schw{\gamma_1}=\Schw{\gamma_2}$, their recovered states on $\cF_r(K)$ coincide. Under
+ \textup{(N)} the recovered state depends on $\mathsf P$ only through the corner measure
+ $\sum_jm_j\delta_{x_j}$ of \cref{thm:corner-calculus}.
+\item[(3)] For a bounded open interval $K$, $x\in K$, $\sigma>0$ and $k=k^{\pm}_{x,\sigma}|_K$, the state
+ $\omega\circ\alpha_k$ on $\cF_r(K)$ is the same for both signs, and, with $\Phi$ of \cref{def:Phi},
+ \[
+ -\log\Fid\bigl(\omega|_{\cF_r(K)},\omega\circ\alpha_k\bigr)=\Phi\bigl(\sigma\beta_K(x)\bigr).
+ \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) A composite of normal $*$-isomorphisms onto von Neumann subalgebras is again one, because the
+range of $\alpha_{n+1}$ lies in the domain of $\alpha_n$. On generators,
+$\alpha_{\mathsf P}(a(f))=a(\Wpush{k_1}\cdots\Wpush{k_N}f)=a(\Wpush{\gnet}f)$ by \eqref{eq:net-functorial}.
+
+(2) By \cref{lem:pm-schwarzian}(d), $\gamma_2=\mu\circ\gamma_1$ with $\mu$ M\"obius and without pole on
+$\gamma_1(K)$, so by \eqref{eq:net-functorial} $\Wpush{\gamma_2}=\Wpush{\mu}^{K_1}\Wpush{\gamma_1}$ on $\hh_K$,
+where $K_1:=\gamma_1(K)$ and $\Wpush{\mu}^{K_1}$ is the unitary defined before \cref{lem:net-step}. For
+$f,g\in\hh_K$,
+\[
+ \omega\bigl(a^*(\Wpush{\gamma_2}f)a(\Wpush{\gamma_2}g)\bigr)
+ =\ip{\Wpush{\mu}^{K_1}\Wpush{\gamma_1}g}{\Pp\Wpush{\mu}^{K_1}\Wpush{\gamma_1}f}
+ =\ip{\Wpush{\gamma_1}g}{\Pp\Wpush{\gamma_1}f},
+\]
+since $\Wpush{\mu}^{K_1}$ is unitary and commutes with $\Pp$. The two recovered states are gauge-invariant
+quasi-free states of the CAR algebra of $\hh_K$ with the same two-point function, hence equal there;
+being normal by (1), they agree on $\cF_r(K)$. The second sentence follows from
+\cref{thm:corner-calculus}.
+
+(3) With $\mu$ as in the proof of \cref{lem:net-step}, $k^{-}_{x,\sigma}=\mu\circ k^{+}_{x,\sigma}$ on
+$K$, and the computation of (2) shows that the two states coincide. For $k^{+}_{x,\sigma}$, the
+translation $\mu_0$ of that proof carries the pair $(\omega|_{\cF_r(K)},\omega\circ\alpha_k)$ to the
+pair $(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ of \cref{def:Phi}, with $\lA=x-e_-$, $\lBC=e_+-x$ and
+$s=\sigma\lBC$, through the $*$-isomorphism $\Ad\Gamma(\Wpush{\mu_0})$, which fixes $\omega$. The
+fidelity is invariant under a $*$-isomorphism applied to both states, and by \eqref{eq:zeta} the
+recovery variable of that configuration is $\lA s/(\lA+\lBC)=\sigma(x-e_-)(e_+-x)/(e_+-e_-)
+=\sigma\beta_K(x)$.
+\end{proof}
+
+\subsection{Rigidity}\label{ss:net-rigidity}
+
+For $\gamma\in\mathrm{PM}(K)$ let $\omega_\gamma$ be the gauge-invariant quasi-free state of the CAR
+algebra of $\hh_K$ with $\omega_\gamma(a^*(f)a(g))=\ip{\Wpush{\gamma}g}{\Pp\Wpush{\gamma}f}$, i.e.\
+$\omega\circ\alpha_\gamma$ for the Bogoliubov map $a(f)\mapsto a(\Wpush{\gamma}f)$. For a protocol,
+$\omega_{\gnet}$ is the restriction of the recovered state to the CAR algebra, by
+\cref{thm:state-schwarzian}(1).
+
+\begin{theorem}\label{thm:rigidity}
+Let $K$ be an open interval.
+\begin{enumerate}
+\item[(a)] If $\gamma\colon K\to\RR$ is $C^1$ with $\gamma'>0$ and
+ \begin{equation}\label{eq:net-2pt}
+ \frac{\sqrt{\gamma'(x)\gamma'(y)}}{\gamma(x)-\gamma(y)}=\frac1{x-y}\qquad\text{for all }x\ne y\text{ in }K,
+ \end{equation}
+ then $\gamma$ is the restriction of a M\"obius map without pole on $K$.
+\item[(b)] For $\gamma\in\mathrm{PM}(K)$ the following are equivalent: $\omega_\gamma=\omega$ on the CAR
+ algebra of $\hh_K$; $\gamma$ is the restriction of a M\"obius map without pole on $K$;
+ $\Schw{\gamma}=0$.
+\item[(c)] For every one-sided protocol whose last step keeps a non-empty part,
+ $\omega\circ\alpha_{\mathsf P}\ne\omega$ on $\cF_r(K^{(N)})$ and
+ $-\log\Fid(\omega|_{\cF_r(K^{(N)})},\omega\circ\alpha_{\mathsf P})>0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Since both sides of \eqref{eq:net-2pt} have the sign of $x-y$, the relation is equivalent to
+$(\gamma(x)-\gamma(y))^2=(x-y)^2\gamma'(x)\gamma'(y)$. Fix $y_1\in K$ and put $c_1:=\gamma'(y_1)>0$ and
+$g:=\gamma-\gamma(y_1)$, which vanishes only at $y_1$. On each component $K_\pm$ of $K\setminus\{y_1\}$,
+$g'(x)=g(x)^2/(c_1(x-y_1)^2)$, so $(1/g)'=-g'/g^2=(1/(c_1(x-y_1)))'$ and there are constants
+$A_\pm$ with $\gamma(x)=\gamma(y_1)+c_1(x-y_1)/(1+A_\pm c_1(x-y_1))$ on $K_\pm$. Thus $\gamma$ agrees on
+$K_\pm$ with a M\"obius map $\mu_\pm$, finite there. Pick $y_2\in K_+$; the same argument with base point
+$y_2$ gives a M\"obius map $\nu$ with $\gamma=\nu$ on the component of $K\setminus\{y_2\}$ containing
+$y_1$. Then $\nu=\mu_-$ and $\nu=\mu_+$ on non-empty open intervals, and two M\"obius maps that agree
+on an open interval are equal, being rational functions. Hence $\mu_-=\mu_+$, and $\gamma=\mu_+$ on $K$
+by continuity.
+
+(b) We first compute two-point functions off the diagonal. For $f,h\in\hh$ with compact supports at
+positive distance, $\ip h{\Pp f}=\int\!\!\int\overline{h(u)}\,(2\pi i)^{-1}(u-v)^{-1}f(v)\,\mathrm du\,
+\mathrm dv$. Indeed, $\Pp$ is the Fourier multiplier $\one_{(-\infty,0)}(p)$ (\cref{def:fermion}), so
+$\Pp f$ is the $L^2$-limit as $\epsilon\downarrow0$ of the functions with Fourier transform
+$e^{\epsilon p}\one_{(-\infty,0)}(p)\hat f(p)$, which equal
+$\int(2\pi)^{-1}\bigl(\int_{-\infty}^0e^{p(\epsilon+i(u-v))}\mathrm dp\bigr)f(v)\,\mathrm dv
+=\int(2\pi i)^{-1}(u-v-i\epsilon)^{-1}f(v)\,\mathrm dv$; on the support of $h$ the integrand converges
+uniformly as $\epsilon\downarrow0$. For $f,g\in C_c^\infty(K)$ with disjoint supports, $\Wpush{\gamma}f$
+and $\Wpush{\gamma}g$ have disjoint compact supports, and the substitution $u=\gamma(x)$, $v=\gamma(y)$
+gives
+\[
+ \omega_\gamma\bigl(a^*(f)a(g)\bigr)=\int\!\!\int\overline{g(x)}\,
+ \frac{\sqrt{\gamma'(x)\gamma'(y)}}{2\pi i\,(\gamma(x)-\gamma(y))}\,f(y)\,\mathrm dx\,\mathrm dy,
+\]
+and $\omega(a^*(f)a(g))$ is the same integral with $\gamma=\id$. If $\omega_\gamma=\omega$, the two
+kernels, which are continuous on $\{(x,y)\in K^2:x\ne y\}$, integrate equally against all such
+$\overline g\otimes f$, hence coincide there, and (a) shows that $\gamma$ is M\"obius. If $\gamma=\mu|_K$
+with $\mu$ M\"obius, the computation in the proof of \cref{thm:state-schwarzian}(2) with $\gamma_1=\id$
+gives $\omega_\gamma=\omega$. Finally, $\Schw{\gamma}=0=\Schw{\id}$ if and only if $\gamma=\mu\circ\id$
+with $\mu$ M\"obius and finite on $K$, by \cref{lem:pm-schwarzian}(d).
+
+(c) By \cref{thm:general-rule} every mass in $\Schw{\gnet}$ is negative, since $\sigma_n>0$ and
+$\gamma_n'>0$, so no cancellation occurs. The term $n=N$ is present: $\gamma_N=\id$, and because
+$B_N\ne K^{(N-1)}$, the corner $x^{(N)}$ is the chain point separating $B_N$ from the rest of
+$K^{(N-1)}$, an interior point of $K^{(N-1)}\subseteq K^{(N)}$. Hence $\Schw{\gnet}$ has a mass at most
+$-2\sigma_N<0$ at $x^{(N)}$, and by (b) $\omega_{\gnet}\ne\omega$ on the CAR algebra, so the recovered
+state differs from $\omega$ on $\cF_r(K^{(N)})$. Since $\Fid(\varphi,\psi)=1$ only for $\varphi=\psi$
+(\cref{lem:pre-fid-props}(c)), $-\log\Fid>0$.
+\end{proof}
+
+The hypothesis in (c) cannot be dropped. If the only step conditions on its whole starting block,
+$B_1=K^{(0)}$, its corner is an endpoint of $K^{(1)}$, the step map is a M\"obius map without pole on
+$\overline{K^{(1)}}$, and the recovered state is the vacuum by (b). Such a step acts as the identity on
+no part of the block; in \cref{def:protocol}(vi) its corner has strength $0$, since $\beta_{K^{(1)}}$
+vanishes at the endpoints. The proof of (c) uses neither \textup{(N)} nor any second-order information.
+
+\subsection{The corner kernel}\label{ss:net-kernel}
+
+In this subsection and the next, $I=(-\infty,\lBC)$ is the half-line chart of \cref{def:geometry}, with
+modular coordinate $y=-\log(1-x/\lBC)$ and $\betaI(x)=\lBC-x$; every one-particle operator acts as
+$X\otimes\one_{\CC^r}$, and we describe it by $X$. The dilations $\delta_I(t)$ of $I$
+(\cref{ss:pre-nets}) are, in this chart, the affine maps $\delta_I(t)(x)=\lBC-e^{-t}(\lBC-x)$, $t\in\RR$; they map $I$ and $I'=(\lBC,\infty)$ onto themselves and
+satisfy $y(\delta_I(t)x)=y(x)+t$. The modular frame of \cref{prop:gB-fermion} is the unitary
+$\mathfrak M\colon\hh_I\to L^2(\RR,\mathrm d\kappa)$,
+$(\mathfrak Mf)(\kappa)=(2\pi)^{-1}\int_{\RR}e^{-i\kappa y/2\pi}\betaI(x)^{1/2}f(x)\,\mathrm dy$ with
+$x=x(y)$, under which $\QK{I}$ is the multiplication by $q_\kappa=(1+e^{\kappa})^{-1}$. The \emph{modular
+kernel} $X(\kappa,\kappa')$ of a Hilbert--Schmidt operator $X$ on $\hh_I$ is the integral kernel of
+$\mathfrak MX\mathfrak M^*$, so that $\norm{X}_2^2=\iint\abs{X(\kappa,\kappa')}^2\mathrm d\kappa\,
+\mathrm d\kappa'$. We write $\kappa_\pm:=\kappa\pm\kappa'$ and
+\begin{align*}
+ \nu(\kappa,\kappa')&=q_\kappa(1-q_{\kappa'})+q_{\kappa'}(1-q_\kappa)
+ =\frac{\cosh(\kappa_-/2)}{\cosh(\kappa_+/2)+\cosh(\kappa_-/2)},\\
+ q_\kappa-q_{\kappa'}&=\frac{-\sinh(\kappa_-/2)}{\cosh(\kappa_+/2)+\cosh(\kappa_-/2)},
+\end{align*}
+both identities following from $(1+e^\kappa)(1+e^{\kappa'})=2e^{\kappa_+/2}(\cosh(\kappa_+/2)
++\cosh(\kappa_-/2))$; in particular $0<\nu\le1$. For hermitian Hilbert--Schmidt operators $X,Y$ on $\hh_I$
+whose modular kernels satisfy $\iint\abs X^2/\nu<\infty$ and $\iint\abs Y^2/\nu<\infty$ we put
+\begin{equation}\label{eq:net-gQ}
+ \gQ(X,Y):=\frac r4\operatorname{Re}\iint\frac{\overline{X(\kappa,\kappa')}\,Y(\kappa,\kappa')}
+ {\nu(\kappa,\kappa')}\,\mathrm d\kappa\,\mathrm d\kappa',\qquad\gQ(X):=\gQ(X,X).
+\end{equation}
+
+Each $\delta_I(t)$ is affine with positive slope, so $\Wpush{\delta_I(t)}$ is a unitary of $\hh$ commuting with $\Pp$ (see the paragraph before \cref{lem:net-step}) and with
+$E_I$. A direct computation with $(\delta_I(t)^{-1})'=e^t$ and $\lBC-\delta_I(t)(x)=e^{-t}(\lBC-x)$ shows
+that $\mathfrak M\Wpush{\delta_I(t)}\mathfrak M^*$ is the multiplication by $e^{-i\kappa t/2\pi}$: the
+half-density factor turns $\Wpush{\delta_I(t)}$ into the translation $y\mapsto y+t$, and the Fourier
+transform turns the translation into this phase. Hence the translate
+$X_t:=\Wpush{\delta_I(t)}X\Wpush{\delta_I(t)}^*$ of an operator $X$ on $\hh_I$ has the modular kernel
+\begin{equation}\label{eq:net-translate}
+ X_t(\kappa,\kappa')=e^{-i\kappa_-t/2\pi}X(\kappa,\kappa').
+\end{equation}
+Let $D^{(1)}$ be the first-order symbol defect of the single compression, the hermitian Hilbert--Schmidt
+operator of \cref{lem:fer-D1}, whose modular kernel is
+\begin{equation}\label{eq:net-D1}
+ D^{(1)}(\kappa,\kappa')=\frac{(q_\kappa-q_{\kappa'})\,\kappa_+}{\kappa_-(\kappa_-^2+4\pi^2)}
+ \qquad(\kappa\ne\kappa'),
+\end{equation}
+by \eqref{eq:fer-kernel} of \cref{lem:fer-D1}(2). There $\lBC=1$ and the frame is $\mathsf FV$, which is
+$\mathfrak M$ for $\lBC=1$; for general $\lBC$, the unitary dilation $V_{\lBC}g:=\lBC^{-1/2}g(\cdot/\lBC)$ satisfies
+$\mathfrak MV_{\lBC}=\mathsf FV$, since
+\[
+\betaI(x)^{1/2}\lBC^{-1/2}g(x/\lBC)=(1-x/\lBC)^{1/2}g(x/\lBC),
+\]
+and it carries
+$D^{(1)}$ for $\lBC=1$ to $D^{(1)}$ for $\lBC$ (see the paragraph before \cref{lem:net-product}), so the modular kernel does not
+depend on $\lBC$. Below only $\abs{D^{(1)}}^2$ and the products $\overline{D^{(1)}_{y}}D^{(1)}_{y'}$ of translates enter. By
+\cref{prop:gB-fermion},
+\[
+\gB=2r\iint\abs{D^{(1)}}^2/\nu=2r/(3\pi^2),\qquad\text{so}\qquad\iint\abs{D^{(1)}}^2/\nu=1/(3\pi^2).
+\] For $y\in\RR$ we write $D^{(1)}_y$ for the translate of $D^{(1)}$.
+
+\begin{lemma}\label{lem:net-fiber}
+For $\kappa_-\ne0$,
+\[
+ \int_{\RR}\frac{\abs{D^{(1)}(\kappa,\kappa')}^2}{\nu(\kappa,\kappa')}\,\mathrm d\kappa_+
+ =\frac23\,\frac{\tanh(\kappa_-/2)}{\kappa_-(\kappa_-^2+4\pi^2)},
+\]
+the integral being taken at fixed $\kappa_-$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:net-D1} and the two identities above,
+\[
+\frac{\abs{D^{(1)}}^2}\nu=\frac{\sinh^2(\kappa_-/2)\,\kappa_+^2}{\cosh(\kappa_-/2)\,
+(\cosh(\kappa_+/2)+\cosh(\kappa_-/2))\,\kappa_-^2(\kappa_-^2+4\pi^2)^2}.
+\]
+It therefore
+suffices to show that for $a>0$
+\begin{equation}\label{eq:net-Vint}
+ \int_{\RR}\frac{w^2\,\mathrm dw}{\cosh w+\cosh a}=\frac{2a(a^2+\pi^2)}{3\sinh a};
+\end{equation}
+with $\kappa_+=2w$ and $a=\abs{\kappa_-}/2$ this gives
+\[
+\int\frac{\kappa_+^2\,\mathrm d\kappa_+}{\cosh(\kappa_+/2)+\cosh(\kappa_-/2)}=\frac{2\kappa_-(\kappa_-^2+4\pi^2)}{3\sinh(\kappa_-/2)}
+\]
+(both sides are even in $\kappa_-$), and multiplying by the prefactor yields the
+claim. Put $\varphi(x)=(1+e^{-x})^{-1}$. Over a common denominator,
+$\varphi(w+a)-\varphi(w-a)=e^{-w}(e^a-e^{-a})/[(1+e^{-w-a})(1+e^{-w+a})]$, and
+$(1+e^{-w-a})(1+e^{-w+a})=2e^{-w}(\cosh w+\cosh a)$, so
+$(\cosh w+\cosh a)^{-1}=(\varphi(w+a)-\varphi(w-a))/\sinh a$. For $x\ne0$,
+$\varphi(x)=\one_{(0,\infty)}(x)-\operatorname{sgn}(x)\,\psi(\abs x)$ with $\psi(t)=(1+e^t)^{-1}$. The
+step-function part contributes $\int_{-a}^aw^2\,\mathrm dw=2a^3/3$. The remaining part is
+$\int w^2[\operatorname{sgn}(w-a)\psi(\abs{w-a})-\operatorname{sgn}(w+a)\psi(\abs{w+a})]\,\mathrm dw$;
+both integrals converge absolutely, and the substitutions $t=w-a$, $t=w+a$ turn it into
+$\int[(t+a)^2-(t-a)^2]\operatorname{sgn}(t)\psi(\abs t)\,\mathrm dt=8a\int_0^\infty t\,(1+e^t)^{-1}\mathrm dt$.
+Expanding $(1+e^t)^{-1}=\sum_{n\ge1}(-1)^{n-1}e^{-nt}$ for $t>0$, whose partial sums are bounded by
+$e^{-t}(1-e^{-t})^{-1}$, dominated convergence gives
+$\int_0^\infty t(1+e^t)^{-1}\mathrm dt=\sum_{n\ge1}(-1)^{n-1}n^{-2}=\pi^2/12$. Adding the two parts and
+dividing by $\sinh a$ gives \eqref{eq:net-Vint}.
+\end{proof}
+
+For $y\in\RR$ define the \emph{corner kernel} $\Ker(y):=\gQ(D^{(1)},D^{(1)}_y)/c$, where $c=r$ is the
+central charge of $\cF_r^\rho$ (\cref{prop:fermion-net}(d)). By \eqref{eq:net-translate}, $\abs{D^{(1)}_y}=\abs{D^{(1)}}$ pointwise, so
+$\Ker(y)$ is well defined.
+
+\begin{theorem}\label{thm:kernel}
+Put $\widehat\Ker(p):=\tanh(\pi p)/(48\pi^2p(1+p^2))$ for $p\ne0$ and $\widehat\Ker(0):=1/(48\pi)$, and
+$\varpi:=e^{-\abs y/2}$.
+\begin{enumerate}
+\item[(a)] $\widehat\Ker$ is even, continuous and strictly positive, $\widehat\Ker\in L^1(\RR)$, and
+ $\Ker(y)=\int_{\RR}\widehat\Ker(p)\cos(py)\,\mathrm dp$ for all $y\in\RR$.
+\item[(b)] With $a_n:=n+\frac12$, $\Ker(y)=\frac1{24\pi^2}\sum_{n\ge0}\frac{e^{-a_n\abs y}}{a_n(1-a_n^2)}$
+ for all $y$; in particular $\Ker(0)=1/(12\pi^2)$, and for $y\ne0$
+ \begin{equation}\label{eq:net-kernel-closed}
+ \Ker(y)=\frac1{12\pi^2}\Bigl[\cosh\frac y2-\sinh^2\frac y2\,\log\coth\frac{\abs y}4\Bigr].
+ \end{equation}
+\item[(c)] $\varpi(4-\varpi^2)/(36\pi^2)\le\Ker(y)\le\varpi/(9\pi^2)$ and
+ $\abs{\Ker(y)-\varpi/(9\pi^2)}\le\varpi^3/(36\pi^2)$ for all $y$; in particular $\Ker>0$.
+\item[(d)] $\Ker$ is even and strictly decreasing in $\abs y$; it is continuously differentiable with
+ $\Ker'(0)=0$, and it is not twice differentiable at $0$.
+\item[(e)] $\Ker$ is strictly positive definite: for distinct $y_1,\dots,y_M\in\RR$ and
+ $0\ne(z_1,\dots,z_M)\in\CC^M$, $\sum_{j,k}\overline{z_j}z_k\Ker(y_j-y_k)>0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Since $\tanh(\pi p)/p$ is even, continuous with value $\pi$ at $0$, positive and bounded by $\pi$,
+$\widehat\Ker$ is even, continuous, positive, and $\widehat\Ker(p)\le(48\pi(1+p^2))^{-1}$ is integrable.
+By \eqref{eq:net-gQ} and \eqref{eq:net-translate},
+\[
+r\Ker(y)=\frac r4\operatorname{Re}\iint e^{-i\kappa_-y/2\pi}\abs{D^{(1)}}^2\nu^{-1}\,\mathrm d\kappa\,
+\mathrm d\kappa'.
+\] The linear change of variables $(\kappa,\kappa')\mapsto(\kappa_-,\kappa_+)$ has
+Jacobian $\frac12$. The function $S(u):=\frac23\tanh(u/2)/(u(u^2+4\pi^2))$ of \cref{lem:net-fiber}
+satisfies $0<S(u)\le\frac13(u^2+4\pi^2)^{-1}$, so it is integrable; by Tonelli's theorem and
+\cref{lem:net-fiber} the integrand above is absolutely integrable, and Fubini's theorem gives
+$\Ker(y)=\frac18\int\cos(uy/2\pi)S(u)\,\mathrm du$. The substitution $u=2\pi p$ turns this into
+$\int\widehat\Ker(p)\cos(py)\,\mathrm dp$, since $\frac18\cdot2\pi\cdot S(2\pi p)=\widehat\Ker(p)$.
+
+(b) Let $y>0$; the case $y<0$ follows by evenness. Since $\widehat\Ker$ is even,
+$\Ker(y)=\int\widehat\Ker(p)e^{ipy}\,\mathrm dp$. The function
+$h(p)=\tanh(\pi p)e^{ipy}/(48\pi^2p(1+p^2))$ is meromorphic on $\CC$; its singularities at $p=0$ and
+$p=\pm i$ are removable, because $\tanh(\pi p)$ vanishes there, and its other poles are the zeros
+$p=\pm ia_n$ of $\cosh(\pi p)$, all simple. Since $\frac{\mathrm d}{\mathrm dp}\cosh(\pi p)=\pi\sinh(\pi p)$,
+the residue of $\tanh(\pi p)$ at $ia_n$ is $1/\pi$, and
+$2\pi i\operatorname{Res}_{ia_n}h=e^{-a_ny}/(24\pi^2a_n(1-a_n^2))$. Let $N\ge2$ be an integer and
+integrate $h$ over the boundary of the rectangle $[-N,N]\times[0,N]$, on which $h$ has no pole. On the top
+side, $\cosh(\pi(x+iN))=(-1)^N\cosh(\pi x)$ and $\sinh(\pi(x+iN))=(-1)^N\sinh(\pi x)$, so
+$\abs{\tanh}\le1$; on the vertical sides, $\abs{\cosh(\pi(\pm N+it))}^2=\sinh^2(\pi N)+\cos^2(\pi t)$ and
+$\abs{\sinh(\pi(\pm N+it))}^2=\sinh^2(\pi N)+\sin^2(\pi t)$, so $\abs{\tanh}\le\coth(\pi N)\le2$. On all
+three sides $\abs{e^{ipy}}\le1$ and $\abs{p(1+p^2)}\ge N(N^2-1)$, so their contribution is at most
+$8N/(48\pi^2N(N^2-1))\to0$. The residue theorem and $\int_{-N}^Nh\to\Ker(y)$ (dominated convergence) give
+the series for $y>0$. The series converges uniformly on $\RR$, since its terms are bounded by
+$\abs{a_n(1-a_n^2)}^{-1}$, which is summable; $\Ker$ is continuous by (a) and dominated convergence, so
+the series also holds at $y=0$.
+
+Write $d_n:=1/(a_n(1-a_n^2))$, so that $d_0=8/3$ and $d_n<0$ for $n\ge1$, and use
+$1/(a(1-a^2))=1/a+\frac12(1-a)^{-1}-\frac12(1+a)^{-1}$ together with $1-a_n=-a_{n-1}$ for $n\ge1$ and
+$1+a_n=a_{n+1}$. For the value at $0$, the partial sums telescope:
+$\sum_{n=0}^Nd_n=\sum_{n=0}^Na_n^{-1}+\frac12\bigl(2-\sum_{n=1}^{N}a_{n-1}^{-1}\bigr)
+-\frac12\sum_{n=0}^{N}a_{n+1}^{-1}=2+\frac12(a_N^{-1}-a_{N+1}^{-1})$, using $a_0^{-1}=2$. Hence
+$\sum_{n\ge0}d_n=2$ and $\Ker(0)=1/(12\pi^2)$. For $y\ne0$ put $\varpi=e^{-\abs y/2}\in(0,1)$, so that
+$e^{-a_n\abs y}=\varpi^{2n+1}$, and $A:=\operatorname{artanh}\varpi=\sum_{m\ge0}\varpi^{2m+1}/(2m+1)$.
+The three power series $\sum_n\varpi^{2n+1}/a_n=2A$,
+$\sum_n\varpi^{2n+1}/(1-a_n)=2\varpi-2\varpi^3-\sum_{n\ge2}2\varpi^{2n+1}/(2n-1)=2\varpi-2\varpi^2A$ and
+$\sum_n\varpi^{2n+1}/(1+a_n)=\sum_n2\varpi^{2n+1}/(2n+3)=2\varpi^{-2}(A-\varpi)$ converge absolutely, so
+\[
+ \sum_{n\ge0}d_n\varpi^{2n+1}=2A+\varpi-\varpi^2A-\varpi^{-2}A+\varpi^{-1}
+ =(\varpi+\varpi^{-1})-(\varpi^{-1}-\varpi)^2A .
+\]
+With $\varpi+\varpi^{-1}=2\cosh(y/2)$, $(\varpi^{-1}-\varpi)^2=4\sinh^2(y/2)$ and
+$A=\frac12\log\frac{1+\varpi}{1-\varpi}=\frac12\log\coth\frac{\abs y}4$, this is
+\eqref{eq:net-kernel-closed}.
+
+(c) From $\sum_nd_n=2$ and $d_0=8/3$ we get $\sum_{n\ge1}\abs{d_n}=2/3$. For $0<\varpi\le1$ and $n\ge1$,
+$0\le\abs{d_n}\varpi^{2n+1}\le\abs{d_n}\varpi^3$, hence
+$0\le\frac83\varpi-24\pi^2\Ker(y)=\sum_{n\ge1}\abs{d_n}\varpi^{2n+1}\le\frac23\varpi^3$. Dividing by
+$24\pi^2$ gives both inequalities of (c), and $\Ker(y)\ge\varpi(4-\varpi^2)/(36\pi^2)\ge\varpi/(12\pi^2)>0$.
+
+(d) Evenness follows from (a). On $[0,\infty)$ the series of (b) may be differentiated termwise: the
+differentiated series $-\sum_n e^{-a_ny}/(1-a_n^2)$ converges uniformly on $[0,\infty)$, its terms being
+bounded by $\abs{1-a_n^2}^{-1}$, which is summable. Since $1/(a^2-1)=\frac12(a_{n-1}^{-1}-a_{n+1}^{-1})$ for
+$a=a_n$, $n\ge1$, we have $\sum_{n\ge1}(a_n^2-1)^{-1}=\frac12(a_0^{-1}+a_1^{-1})=\frac43=(1-a_0^2)^{-1}$.
+Hence the one-sided derivative at $0$ is $-\frac1{24\pi^2}\sum_n(1-a_n^2)^{-1}=0$, and for $y>0$,
+using $e^{-a_ny}\le e^{-3y/2}$ for $n\ge1$, with equality for $n=1$ and strict inequality for $n\ge2$,
+\[
+ -24\pi^2\Ker'(y)=\tfrac43e^{-y/2}-\sum_{n\ge1}\frac{e^{-a_ny}}{a_n^2-1}
+ >\tfrac43\bigl(e^{-y/2}-e^{-3y/2}\bigr)>0 .
+\]
+By evenness, $\Ker$ is $C^1$ on $\RR$ with $\Ker'(0)=0$, and strictly decreasing in $\abs y$. On
+$[\epsilon,\infty)$, $\epsilon>0$, the series may be differentiated twice termwise (the terms
+$a_ne^{-a_ny}\abs{1-a_n^2}^{-1}$ are bounded by $\frac43a_ne^{-a_n\epsilon}$, which is summable, since
+$\abs{1-a_0^2}^{-1}=\frac43$ and $\abs{1-a_n^2}^{-1}\le\frac45$ for $n\ge1$), and for $y>0$
+$24\pi^2\Ker''(y)=\frac43\cdot\frac12e^{-y/2}-\sum_{n\ge1}a_ne^{-a_ny}/(a_n^2-1)$. As $y\downarrow0$ the
+last sum tends to $\sum_{n\ge1}a_n/(a_n^2-1)=\infty$ by monotone convergence, so
+$\Ker''(y)\to-\infty$. If $\Ker''(0)$ existed, then $\Ker''(0)=\lim_{y\downarrow0}\Ker'(y)/y$; by the
+mean value theorem $\Ker'(y)/y=\Ker''(\theta_y)$ for some $\theta_y\in(0,y)$, which tends to $-\infty$, a
+contradiction.
+
+(e) By (a) and evenness of $\widehat\Ker$,
+\[
+\sum_{j,k}\overline{z_j}z_k\Ker(y_j-y_k)=\int\widehat\Ker(p)\,\Bigl\lvert\sum_kz_ke^{-ipy_k}\Bigr\rvert^2
+\mathrm dp.
+\] The function $g(p)=\sum_kz_ke^{-ipy_k}$ is entire. If $g$ vanished on $\RR$, then
+$g^{(m)}(0)=\sum_kz_k(-iy_k)^m=0$ for $m=0,\dots,M-1$, and since the Vandermonde matrix
+$((-iy_k)^m)_{m,k}$ of the distinct numbers $-iy_k$ is invertible, $z=0$. Hence $g\not\equiv0$, its real
+zeros form a discrete set, and as $\widehat\Ker>0$ the integral is strictly positive.
+\end{proof}
+
+\subsection{The second-order network law}\label{ss:net-law}
+
+We keep the half-line chart $I=(-\infty,\lBC)$ of \cref{ss:net-kernel}. \emph{Corner data} are points
+$x_1<\dots<x_M$ of $I$ with masses $m_1,\dots,m_M>0$; their strengths and modular positions are
+$\zeta_k:=m_k\betaI(x_k)$ and $y_k:=y(x_k)$. For $s>0$ the \emph{canonical composite} is
+\begin{equation}\label{eq:net-canonical}
+ \Psi_s:=k^{+}_{x_1,sm_1}\circ k^{+}_{x_2,sm_2}\circ\dots\circ k^{+}_{x_M,sm_M}\big|_I .
+\end{equation}
+For $\sigma\ge0$ we write $k_\sigma:=k^{+}_{0,\sigma/\lBC}$, the compression of \cref{def:geometry} in this
+chart, whose strength at its corner $0$ is $\sigma$, and $\delta_k:=\delta_I(y_k)$.
+
+\begin{lemma}\label{lem:net-canon}
+\textup{(a)} $\Psi_s\in\mathrm{PM}(I)$, $\Psi_s(I)\subseteq I$, and
+$\Schw{\Psi_s}=-2s\sum_{k=1}^Mm_k\delta_{x_k}$.
+\textup{(b)} $\delta_k\circ k_{s\zeta_k}\circ\delta_k^{-1}=k^{+}_{x_k,sm_k}$ on $I$, for $k=1,\dots,M$.
+\end{lemma}
+
+\begin{proof}
+(a) For $x<\lBC$ and $\sigma>0$, $k^{+}_{x,\sigma}$ is the identity on $(-\infty,x]$ and satisfies
+$x<k^{+}_{x,\sigma}(u)<u$ for $x<u$, so it maps $I$ into $I$, and so does $\Psi_s$. Put
+$H_k:=k^{+}_{x_{k+1},sm_{k+1}}\circ\dots\circ k^{+}_{x_M,sm_M}|_I$, $H_M:=\id_I$. Every factor of $H_k$
+is the identity on $(-\infty,x_{k+1}]$, so $H_k$ is the identity on the neighbourhood $(-\infty,x_{k+1})$
+of $x_k$; hence $H_k^{-1}(x_k)=x_k$ and $H_k'(x_k)=1$. By downward induction on $k$, using
+\cref{lem:pm-schwarzian}(b),(c) with $\gamma=H_k$ and $\phi=k^{+}_{x_k,sm_k}$ restricted to $H_k(I)$
+(which contains $x_k$), $H_{k-1}\in\mathrm{PM}(I)$ and $\Schw{H_{k-1}}=-2s\sum_{j\ge k}m_j\delta_{x_j}$;
+$k=1$ is the claim, as $H_0=\Psi_s$.
+
+(b) The dilation $\delta_k(u)=\lBC-e^{-y_k}(\lBC-u)$ is affine with slope $e^{-y_k}$ and
+$\delta_k(0)=\lBC(1-e^{-y_k})=x_k$, because $y_k=-\log(1-x_k/\lBC)$. In the coordinate $w=1/(u-x)$ the
+parabolic map $k^{+}_{x,\sigma}$ is the translation by $\sigma$ on $\{w>0\}$, and $\delta_k$ carries the
+coordinate $1/u$ to $1/(\delta_k(u)-x_k)=e^{y_k}/u$. Hence
+$\delta_k\circ k^{+}_{0,\sigma}\circ\delta_k^{-1}=k^{+}_{x_k,e^{y_k}\sigma}$, and with
+$\sigma=s\zeta_k/\lBC$ the parameter is $s\zeta_ke^{y_k}/\lBC=sm_k$, since
+$\betaI(x_k)=\lBC-x_k=\lBC e^{-y_k}$.
+\end{proof}
+
+\begin{lemma}\label{lem:net-duhamel}
+Let $(U_\sigma)_{\sigma\in\RR}$ be a strongly continuous unitary group on $\hh$ with generator $G$,
+$U_\sigma=e^{\sigma G}$, $G^*=-G$, and assume that there are a Hilbert--Schmidt operator $C$ and a core
+$\mathcal D$ of $G$ with $\ip{\Pm\phi}{G\psi}+\ip{G\phi}{\Pm\psi}=\ip\phi{C\psi}$ for
+$\phi,\psi\in\mathcal D$. Put $\mathfrak G_\sigma:=\Pp-U_\sigma^*\Pp U_\sigma$. Then $C=C^*$ and
+\begin{enumerate}
+\item[(a)] $\mathfrak G_\sigma=\int_0^\sigma U_\tau^*CU_\tau\,\mathrm d\tau$, a Bochner integral in $\Stwo$; hence
+ $\norm{\mathfrak G_\sigma}_2\le\abs\sigma\norm C_2$ and $\norm{\mathfrak G_\sigma-\sigma C}_2=o(\sigma)$ as $\sigma\to0$;
+\item[(b)] $\Pp C\Pp=\Pm C\Pm=0$, so $C=b+b^*$ with $b:=\Pm C\Pp$;
+\item[(c)] $\Pm U_\sigma\Pp=U_\sigma \mathfrak G_\sigma\Pp$ and $\Pp U_\sigma\Pm=-U_\sigma \mathfrak G_\sigma\Pm$; in particular
+ both are Hilbert--Schmidt and $\norm{\Pm U_\sigma\Pp-\sigma b}_2=o(\sigma)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Both sides of the defining identity are continuous in the graph norm of $G$, so it extends to
+$\phi,\psi\in D(G)$; exchanging $\phi$ and $\psi$ and conjugating shows $C=C^*$. The map
+$\tau\mapsto U_\tau^*CU_\tau$ is continuous into $\Stwo$: for rank-one $C$ this follows from strong
+continuity, finite-rank operators are dense in $\Stwo$, and conjugation is $\Stwo$-isometric. For
+$\phi,\psi\in D(G)$, $\tau\mapsto U_\tau\phi$ and $U_\tau\psi$ are $C^1$ in norm with derivatives
+$GU_\tau\phi$, $GU_\tau\psi$, and $U_\tau D(G)=D(G)$, so
+$\frac{\mathrm d}{\mathrm d\tau}\ip{U_\tau\phi}{\Pm U_\tau\psi}=\ip{GU_\tau\phi}{\Pm U_\tau\psi}
++\ip{U_\tau\phi}{\Pm GU_\tau\psi}=\ip{U_\tau\phi}{CU_\tau\psi}$, which is continuous in $\tau$.
+Integrating from $0$ to $\sigma$ gives $\ip\phi{(U_\sigma^*\Pm U_\sigma-\Pm)\psi}=
+\ip\phi{\int_0^\sigma U_\tau^*CU_\tau\,\mathrm d\tau\,\psi}$, and $U_\sigma^*\Pm U_\sigma-\Pm=\mathfrak G_\sigma$
+because $\Pm=\one-\Pp$. By density of $D(G)$ this is (a); the bounds follow from
+$\norm{\mathfrak G_\sigma-\sigma C}_2\le\abs{\int_0^\sigma\norm{U_\tau^*CU_\tau-C}_2\mathrm d\tau}$ and continuity.
+(b) $\Pp \mathfrak G_\sigma\Pp=\Pp U_\sigma^*\Pm U_\sigma\Pp\ge0$ and $\Pm \mathfrak G_\sigma\Pm=-\Pm U_\sigma^*\Pp U_\sigma\Pm\le0$
+for every real $\sigma$. Dividing by $\sigma>0$ and by $\sigma<0$ and letting $\sigma\to0$ with (a) gives
+$\Pp C\Pp\ge0\ge\Pp C\Pp$ and likewise for $\Pm$. (c) $U_\sigma^*\Pm U_\sigma=\Pm+\mathfrak G_\sigma$ and
+$U_\sigma^*\Pp U_\sigma=\Pp-\mathfrak G_\sigma$; multiply by $U_\sigma$ on the left and by $\Pp$, resp.\ $\Pm$, on
+the right. Then $\norm{\Pm U_\sigma\Pp-\sigma b}_2\le\norm{\mathfrak G_\sigma-\sigma C}_2+\abs\sigma\norm{(U_\sigma-\one)
+C\Pp}_2$, and the last norm tends to $0$ by the argument for the continuity above, since $C\Pp=b$ by (b).
+\end{proof}
+
+Let $\widetilde W_\sigma$ be the group of \cref{lem:implementer} and
+$\mathfrak G_\sigma=\Pp-\widetilde W_\sigma^*\Pp\widetilde W_\sigma$. For $r=1$ and $\lBC=1$, \cref{lem:fer-Gamma} gives
+$\sigma^{-1}\mathfrak G_\sigma\to\mathfrak G$ in $\Stwo$ with $\mathfrak G=\mathfrak G^*$. The same holds for every $\lBC>0$:
+by \eqref{eq:fer-fc}, $\fc(x)=\lBC f(x/\lBC)$ with $f$ the field for $\lBC=1$, so the flow of $\fc$ is
+$x\mapsto\lBC\widetilde k_\sigma(x/\lBC)$ with $\widetilde k_\sigma$ the flow of $f$, and $\widetilde W_\sigma$ is the conjugate of the
+group for $\lBC=1$ by the unitary dilation $g\mapsto\lBC^{-1/2}g(\cdot/\lBC)$, which commutes with $\Pp$. For
+$r$ components $\widetilde W_\sigma$ and $\Pp$ are $r$-fold direct sums. Let $C:=\lim_{\sigma\to0}\sigma^{-1}\mathfrak G_\sigma$ and
+let $G$ be the generator of $\widetilde W_\sigma$. Then the hypothesis of \cref{lem:net-duhamel} holds with the core
+$\mathcal D=D(G)$: for $\phi,\psi\in D(G)$, $\sigma\mapsto\widetilde W_\sigma\phi$ and $\widetilde W_\sigma\psi$ are
+differentiable at $0$ with derivatives $G\phi$, $G\psi$, and $\Pm=\one-\Pp$ gives
+$\ip\phi{\mathfrak G_\sigma\psi}=\ip{\widetilde W_\sigma\phi}{\Pm\widetilde W_\sigma\psi}-\ip\phi{\Pm\psi}$; dividing by
+$\sigma$ and letting $\sigma\to0$ gives $\ip{G\phi}{\Pm\psi}+\ip{\Pm\phi}{G\psi}=\ip\phi{C\psi}$. We write
+$b=\Pm C\Pp$. For
+$\sigma\ge0$ the symbol of the recovered state $\omega\circ\alpha_\sigma$ on $\hh_I$ is
+$E_I\widetilde W_\sigma^*\Pp\widetilde W_\sigma E_I=\QK I-E_I\mathfrak G_\sigma E_I$, so by
+\cref{lem:net-duhamel}(a) the first-order symbol defect of \cref{lem:fer-D1} is $D^{(1)}=E_ICE_I$.
+
+For $s\ge0$ put $W^{(k)}(s):=\Wpush{\delta_k}\widetilde W_{s\zeta_k}\Wpush{\delta_k}^*$,
+$W_{\rm tot}(s):=W^{(1)}(s)\cdots W^{(M)}(s)$ and $\mathfrak G_{\rm tot}(s):=\Pp-W_{\rm tot}(s)^*\Pp W_{\rm tot}(s)$.
+
+\begin{lemma}\label{lem:net-product}
+For $s\ge0$:
+\begin{enumerate}
+\item[(a)] $W_{\rm tot}(s)f=\Wpush{\Psi_s}f$ for $f\in\hh_I$;
+\item[(b)] $\norm{\mathfrak G_{\rm tot}(s)}_2\le s\norm C_2\sum_k\zeta_k$, and $\Pm W_{\rm tot}(s)\Pp=W_{\rm tot}(s)\mathfrak G_{\rm tot}(s)\Pp$,
+ $\Pp W_{\rm tot}(s)\Pm=-W_{\rm tot}(s)\mathfrak G_{\rm tot}(s)\Pm$ are Hilbert--Schmidt;
+\item[(c)] $W_{\rm tot}(s)$ has an implementer $\Gamma(W_{\rm tot}(s))$; $\alpha_{\Psi_s}:=\Ad\Gamma(W_{\rm tot}(s))|_{\cF_r(I)}$
+ is a normal $*$-isomorphism of $\cF_r(I)$ onto a von Neumann subalgebra of $\cF_r(\Psi_s(I))$ with
+ $\alpha_{\Psi_s}(a(f))=a(\Wpush{\Psi_s}f)$, and $\xi_s:=\Gamma(W_{\rm tot}(s))^*\Omega$ is a vector
+ representative of $\omega_s:=\omega\circ\alpha_{\Psi_s}$ on $\cF_r(I)$, whose two-point symbol on $\hh_I$ is
+ $\widetilde Q_s:=\QK I-E_I\mathfrak G_{\rm tot}(s)E_I$;
+\item[(d)] with $T_k:=\Wpush{\delta_k}C\Wpush{\delta_k}^*$, $\norm{\mathfrak G_{\rm tot}(s)-s\sum_k\zeta_kT_k}_2=o(s)$ as
+ $s\downarrow0$; consequently $\norm{\QK I-\widetilde Q_s-s\Dd_{\rm tot}}_2=o(s)$ with
+ $\Dd_{\rm tot}:=\sum_k\zeta_kD^{(1)}_{y_k}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $\Wpush{\delta_k}$ is the unitary of the affine map $\delta_k$, it commutes with $\Pp$, maps $\hh_I$ onto $\hh_I$,
+and $\Wpush{\delta_k}^*=\Wpush{\delta_k^{-1}}$. For $f\in\hh_I$ and $\sigma\ge0$,
+$\widetilde W_\sigma f=\Wpush{k_\sigma}f$ (\cref{lem:implementer}), so \eqref{eq:net-functorial} and
+\cref{lem:net-canon}(b) give $W^{(k)}(s)f=\Wpush{k^{+}_{x_k,sm_k}}f\in\hh_I$. Applying this to the factors
+from the right and using \eqref{eq:net-functorial} once more yields (a).
+(b) For unitaries $W_1,W_2$, $\Pp-W_2^*W_1^*\Pp W_1W_2=(\Pp-W_2^*\Pp W_2)+W_2^*(\Pp-W_1^*\Pp W_1)W_2$.
+By induction, $\mathfrak G_{\rm tot}(s)=\sum_kU_k(s)^*\mathfrak G^{(k)}(s)U_k(s)$ with $U_k:=W^{(k+1)}\cdots W^{(M)}$
+($U_M:=\one$) and
+\[
+\mathfrak G^{(k)}(s):=\Pp-W^{(k)}(s)^*\Pp W^{(k)}(s)=\Wpush{\delta_k}\mathfrak G_{s\zeta_k}\Wpush{\delta_k}^*,
+\]
+since $\Wpush{\delta_k}$ commutes with $\Pp$. \Cref{lem:net-duhamel}(a) and
+unitary invariance of $\norm\cdot_2$ give the bound, and the block identities follow as in
+\cref{lem:net-duhamel}(c).
+(c) By (b) and the implementability criterion of \cref{ss:pre-fermion}, item (i), the implementer exists, and
+$\Gamma(W_{\rm tot})a(f)\Gamma(W_{\rm tot})^*=a(W_{\rm tot}f)=a(\Wpush{\Psi_s}f)$ for $f\in\hh_I$ by (a).
+As $\Ad\Gamma(W_{\rm tot})$ is a normal $*$-automorphism of all bounded operators, it maps
+$\cF_r(I)=\{a(f):f\in\hh_I\}''$ onto $\{a(\Wpush{\Psi_s}f):f\in\hh_I\}''\subseteq\cF_r(\Psi_s(I))$. Then
+$\ip{\xi_s}{x\xi_s}=\omega(\alpha_{\Psi_s}(x))$, and for $f,g\in\hh_I$,
+$\omega_s(a^*(f)a(g))=\ip{W_{\rm tot}g}{\Pp W_{\rm tot}f}=\ip g{E_IW_{\rm tot}^*\Pp W_{\rm tot}E_If}$.
+(d) Each $\sigma\mapsto\widetilde W_\sigma$ is strongly continuous, so $U_k(s)\to\one$ strongly as
+$s\downarrow0$, and $\norm{U_k^*TU_k-T}_2\to0$ for every $T\in\Stwo$ (finite-rank approximation, as in the
+proof of \cref{lem:net-duhamel}). Hence
+$\norm{\mathfrak G_{\rm tot}-s\sum_k\zeta_kT_k}_2\le\sum_k\bigl[\norm{\mathfrak G_{s\zeta_k}-s\zeta_kC}_2+s\zeta_k
+\norm{U_k^*T_kU_k-T_k}_2\bigr]=o(s)$. Finally $\QK I-\widetilde Q_s=E_I\mathfrak G_{\rm tot}E_I$,
+$\norm{E_IXE_I}_2\le\norm X_2$, and $E_IT_kE_I=\Wpush{\delta_k}E_ICE_I\Wpush{\delta_k}^*=D^{(1)}_{y_k}$,
+because $\Wpush{\delta_k}$ commutes with $E_I$.
+\end{proof}
+
+The \emph{network error} of the corner data is $\Phinet(s):=-\log\Fid(\omega|_{\cF_r(I)},\omega_s)$. By
+\eqref{eq:net-translate}, the modular kernel of $\Dd_{\rm tot}$ is
+$\sum_k\zeta_ke^{-i\kappa_-y_k/2\pi}D^{(1)}(\kappa,\kappa')$, so, by Minkowski's inequality,
+\[
+\iint\abs{\Dd_{\rm tot}}^2/\nu\le\Bigl(\sum_k\zeta_k\Bigr)^2/(3\pi^2);
+\]
+and, since $\overline{D^{(1)}_{y_j}}D^{(1)}_{y_k}=\abs{D^{(1)}}^2e^{-i\kappa_-(y_k-y_j)/2\pi}$ and $\Ker$ is even,
+\begin{equation}\label{eq:net-gQtot}
+ \gQ(\Dd_{\rm tot})=\sum_{j,k=1}^M\zeta_j\zeta_k\,\gQ\bigl(D^{(1)},D^{(1)}_{y_k-y_j}\bigr)
+ =c\sum_{j,k=1}^M\zeta_j\zeta_k\,\Ker(y_j-y_k).
+\end{equation}
+
+\begin{lemma}\label{lem:net-frame}
+Let $K=(e_-,e_+)$ be bounded and $\mu_K(u):=\lBC(2u-e_--e_+)/(u-e_-)$. Then $\mu_K$ is a M\"obius map of
+$K$ onto $I$ with $y\circ\mu_K=y_K$ and $\mu_K'\beta_K=\betaI\circ\mu_K$. Let $\gamma\in\mathrm{PM}(K)$ with
+$\gamma(K)\subseteq K$ and $\Schw\gamma=-2\sum_jm_j\delta_{x_j}$, $x_1<\dots<x_M$ in $K$, $m_j>0$, and assume
+that $a(f)\mapsto a(\Wpush\gamma f)$, $f\in\hh_K$, extends to a normal $*$-isomorphism $\alpha_\gamma$ of
+$\cF_r(K)$ into $\cF_r(K)$. Then $-\log\Fid(\omega|_{\cF_r(K)},\omega\circ\alpha_\gamma)=\Phinet(1)$ for
+the corner data $\tilde x_j:=\mu_K(x_j)$, $\tilde m_j:=m_j/\mu_K'(x_j)$, whose strengths and modular
+positions are $m_j\beta_K(x_j)$ and $y_K(x_j)$. This applies to $\gamma=\gnet$ for every one-sided protocol
+satisfying \textup{(N)} with final block $K$, with the corner measure of \cref{thm:corner-calculus}.
+\end{lemma}
+
+\begin{proof}
+$1-\mu_K(u)/\lBC=(e_+-u)/(u-e_-)$, so $y(\mu_K(u))=\log((u-e_-)/(e_+-u))=y_K(u)$, which increases from
+$-\infty$ to $\infty$ on $K$; the pole $e_-$ of $\mu_K$ is not in $K$. Differentiating $y\circ\mu_K=y_K$
+gives $\mu_K'/\betaI(\mu_K)=1/\beta_K$. Put $\tilde\gamma:=\mu_K\circ\gamma\circ\mu_K^{-1}\in\mathrm{PM}(I)$.
+\Cref{lem:pm-schwarzian}(c), applied to $\gamma\circ\mu_K^{-1}$ (the M\"obius map $\mu_K^{-1}$ has
+Schwarzian $0$ and $(\mu_K^{-1})'(\mu_K(x_j))=1/\mu_K'(x_j)$) and then to $\mu_K\circ(\gamma\circ\mu_K^{-1})$,
+gives $\Schw{\tilde\gamma}=-2\sum_j\tilde m_j\delta_{\tilde x_j}=\Schw{\Psi_1}$ by \cref{lem:net-canon}(a).
+By \cref{lem:pm-schwarzian}(d), $\tilde\gamma=\chi\circ\Psi_1$ with a M\"obius map $\chi$, so by
+\eqref{eq:net-functorial} $\Wpush\gamma=(\Wpush{\mu_K}^K)^*\Wpush\chi^{I_1}\Wpush{\Psi_1}\Wpush{\mu_K}^K$ on $\hh_K$, with $I_1:=\Psi_1(I)$ and the unitaries defined before \cref{lem:net-step} ($\mu_K$ has its pole $e_-$ outside $K$, $\chi$ has no pole on $I_1$). As
+these unitaries commute with $\Pp$ and $\Wpush{\mu_K}^K=\Wpush{\mu_K}$ on $\hh_K$, for $f,g\in\hh_K$
+\begin{align*}
+ \omega\bigl(\alpha_\gamma(a^*(f)a(g))\bigr)&=\ip{\Wpush\gamma g}{\Pp\Wpush\gamma f}
+ =\ip{\Wpush{\Psi_1}\Wpush{\mu_K}g}{\Pp\Wpush{\Psi_1}\Wpush{\mu_K}f}\\
+ &=\omega_1\bigl(a^*(\Wpush{\mu_K}f)a(\Wpush{\mu_K}g)\bigr).
+\end{align*}
+Both $\omega\circ\alpha_\gamma$ and $\omega_1\circ\Ad\Gamma(\Wpush{\mu_K}^K)$ are normal on $\cF_r(K)$ and are
+the same quasi-free state on the CAR algebra of $\hh_K$, so they coincide; and
+$\omega\circ\Ad\Gamma(\Wpush{\mu_K}^K)=\omega$. The fidelity is invariant under the $*$-isomorphism
+$\Ad\Gamma(\Wpush{\mu_K}^K)\colon\cF_r(K)\to\cF_r(I)$ applied to both states. The strengths:
+$\tilde m_j\betaI(\tilde x_j)=m_j\beta_K(x_j)$ by the derivative identity. The last sentence follows from
+\cref{thm:corner-calculus} and \cref{thm:state-schwarzian}(1).
+\end{proof}
+
+A protocol thus realises the member $s=1$ of the family $\Psi_s$ for its own corner data; the asymptotic
+statements below concern the scaling $s\downarrow0$ of all corner masses at fixed positions.
+
+\begin{lemma}\label{lem:net-legendre}
+Let $A$ be a hermitian Hilbert--Schmidt operator on $\hh_I$ of the form $A_1\otimes\one_{\CC^r}$ whose
+modular kernel satisfies $\iint\abs{A_1}^2/\nu<\infty$. Then, with $\tau$ ranging over the hermitian
+finite-rank operators on $\hh_I$,
+\[
+ \sup_\tau\bigl[2\Tr(A\tau)-\Tr(\QK I\tau(\one-\QK I)\tau)\bigr]=2r\iint\frac{\abs{A_1(\kappa,\kappa')}^2}
+ {\nu(\kappa,\kappa')}\,\mathrm d\kappa\,\mathrm d\kappa'=8\,\gQ(A),
+\]
+where $\gQ(A)$ is \eqref{eq:net-gQ} evaluated on the scalar kernel $A_1$.
+\end{lemma}
+
+\begin{proof}
+Under $\mathfrak M\otimes\one$, $\tau$ has a matrix-valued kernel $\tau(\kappa,\kappa')\in M_r(\CC)$ with
+$\tau(\kappa',\kappa)=\tau(\kappa,\kappa')^*$ and $\iint\abs{\tau}^2<\infty$, $\abs\cdot$ the
+Hilbert--Schmidt norm of $M_r(\CC)$, and $\QK I$ is the multiplication by $q_\kappa$. Traces of products of
+two Hilbert--Schmidt operators are integrals of kernels, so
+\[
+\Tr(A\tau)=\iint\operatorname{tr}(A_1(\kappa,\kappa')\tau(\kappa,\kappa')^*),
+\]
+which is real, and
+$\Tr(\QK I\tau(\one-\QK I)\tau)=\iint q_\kappa(1-q_{\kappa'})\abs{\tau(\kappa,\kappa')}^2
+=\frac12\iint\nu\abs\tau^2$, by symmetrising in $(\kappa,\kappa')$. Completing the square pointwise,
+\[
+ 2\Tr(A\tau)-\Tr(\QK I\tau(\one-\QK I)\tau)=2r\iint\frac{\abs{A_1}^2}\nu
+ -\frac12\iint\nu\,\Bigl\lvert\tau-\frac{2A_1\otimes\one}{\nu}\Bigr\rvert^2 ,
+\]
+so the supremum is at most $2r\iint\abs{A_1}^2/\nu$. The kernel $X:=2(A_1\otimes\one)/\nu$ is hermitian
+and lies in $L^2(\nu\,\mathrm d\kappa\,\mathrm d\kappa')$. Its truncations
+$X\one_{\{\abs X\le n,\abs\kappa\le n,\abs{\kappa'}\le n\}}$ are hermitian, square integrable, and converge
+to $X$ in $L^2(\nu)$ by dominated convergence; hermitian Hilbert--Schmidt operators are $\norm\cdot_2$-limits
+of hermitian finite-rank ones (spectral truncation), and $\norm\cdot_{L^2(\nu)}\le\norm\cdot_2$ as $\nu\le1$.
+Hence the remainder term can be made arbitrarily small, and the supremum is attained in the limit.
+\end{proof}
+
+Let $\mathcal A'_I$ be the set of bounded self-adjoint operators $h'$ on $\hh$ with
+$h'=E_{I'}h'E_{I'}$ and $\Pm h'\Pp\in\Stwo$, where $I'=(\lBC,\infty)$; it contains the admissible
+commutant generators of \cref{prop:ff-infimum}. We regard $\Stwo$ as a real Hilbert space with
+$\ip XY_{\RR}:=\operatorname{Re}\Tr(X^*Y)$ and put $\mathcal L:=\{\Pm\tau\Pp\}$, $\tau$ hermitian of finite
+rank on $\hh_I$, and $\mathcal K:=\{i\Pm h'\Pp:h'\in\mathcal A'_I\}$, two real subspaces, with orthogonal
+projection $\Pi_{\mathcal L}$ onto $\overline{\mathcal L}$. Let
+$b_{\rm tot}:=\sum_k\zeta_k\Wpush{\delta_k}b\Wpush{\delta_k}^*$.
+
+\begin{lemma}\label{lem:net-infimum}
+\textup{(a)} $\mathcal L\perp\mathcal K$. \textup{(b)} For every hermitian finite-rank operator $\tau$ on
+$\hh_I$, $\norm{\Pm\tau\Pp}_2^2=\Tr(\QK I\tau(\one-\QK I)\tau)$ and
+$2\ip{b_{\rm tot}}{\Pm\tau\Pp}_{\RR}=\Tr(\Dd_{\rm tot}\tau)$. \textup{(c)}
+$\inf_{h'\in\mathcal A'_I}\norm{b_{\rm tot}+i\Pm h'\Pp}_2^2=\norm{\Pi_{\mathcal L}b_{\rm tot}}_2^2
+=2\gQ(\Dd_{\rm tot})$.
+\end{lemma}
+
+\begin{proof}
+(a) Since $\tau=\tau E_I$ and $h'=E_{I'}h'$ with $E_IE_{I'}=0$, we have $\tau h'=0$ and
+$\Tr((\Pm\tau\Pp)^*i\Pm h'\Pp)=i\Tr(\tau\Pm h'\Pp)=-i\Tr(\tau\Pp h'\Pp)$, by $\Pm=\one-\Pp$ and by cyclicity
+(all operators are trace class after multiplication by $\tau$). The trace of the product of the hermitian
+trace-class $\tau$ and the hermitian $\Pp h'\Pp$ is real, so the real part vanishes.
+(b) With $\tau=E_I\tau E_I$ and $\QK I=E_I\Pp E_I$,
+\begin{align*}
+\norm{\Pm\tau\Pp}_2^2&=\Tr(\Pp\tau\Pm\tau)=\Tr(\Pp\tau^2)-\Tr(\Pp\tau\Pp\tau)\\
+&=\Tr(\QK I\tau^2)-\Tr(\QK I\tau\QK I\tau).
+\end{align*}
+For the second identity let $C_{\rm tot}:=\sum_k\zeta_kT_k=b_{\rm tot}+b_{\rm tot}^*$ (by
+\cref{lem:net-duhamel}(b), as $\Wpush{\delta_k}$ commutes with $\Pp$). Since $\tau$ is hermitian,
+$\Tr(b_{\rm tot}\tau)=\overline{\Tr(b_{\rm tot}^*\tau)}$, so
+$\Tr(C_{\rm tot}\tau)=2\operatorname{Re}\Tr(b_{\rm tot}^*\tau)=2\operatorname{Re}\Tr(b_{\rm tot}^*\Pm\tau\Pp)$,
+as $b_{\rm tot}^*=\Pp b_{\rm tot}^*\Pm$; and $\Tr(C_{\rm tot}\tau)=\Tr(E_IC_{\rm tot}E_I\tau)=\Tr(\Dd_{\rm tot}\tau)$
+by \cref{lem:net-product}(d).
+(c) For $X\in\Stwo$, $\sup_{Y\in\mathcal L}[2\ip XY_{\RR}-\norm Y_2^2]=\norm{\Pi_{\mathcal L}X}_2^2$, since
+$2\ip XY_\RR-\norm Y_2^2=\norm{\Pi_{\mathcal L}X}_2^2-\norm{\Pi_{\mathcal L}X-Y}_2^2$ for $Y\in\mathcal L$ and
+$\mathcal L$ is dense in $\overline{\mathcal L}$. By (b) and \cref{lem:net-legendre} with $A=\frac12\Dd_{\rm tot}$,
+$\norm{\Pi_{\mathcal L}b_{\rm tot}}_2^2=8\gQ(\frac12\Dd_{\rm tot})=2\gQ(\Dd_{\rm tot})$.
+Consider first $M=1$, $y_1=0$, $\zeta_1=1$, so $b_{\rm tot}=b$ and $\Dd_{\rm tot}=D^{(1)}$, and
+$\norm{\Pi_{\mathcal L}b}_2^2=2\gQ(D^{(1)})=r/(6\pi^2)$. The generator of $\widetilde W_\sigma$ is
+$-\Lie{\fc}$, so $b=-\Pm\Lie{\fc}\Pp$ in the sense of \cref{lem:fer-Gamma}; by \cref{prop:ff-infimum},
+applied to each of the $r$ components with $h'=h'_1\otimes\one_{\CC^r}$ and $h'_1\mapsto-h'_1$,
+$\inf_{h'}\norm{b+i\Pm h'\Pp}_2^2\le r\cdot2\cdot\frac{\gB}8\big|_{r=1}=\frac r{6\pi^2}$. This uses
+\cref{prop:ff-infimum}(1), stated for $\lBC=1$, for every $\lBC>0$: the unitary dilation
+$V_{\lBC}g:=\lBC^{-1/2}g(\cdot/\lBC)$ commutes with $\Pp$ and $\Pm$, maps $\hh_{(1,\infty)}$ onto $\hh_{I'}$, and carries $C$,
+hence $b$, for $\lBC=1$ to $C$, resp.\ $b$, for $\lBC$ (paragraph before \cref{lem:net-product}); so
+$h'_1\mapsto V_{\lBC}h'_1V_{\lBC}^*$ maps the finite-rank self-adjoint operators on $\hh_{(1,\infty)}$ into
+$\mathcal A'_I$, with $\norm{b+i\Pm V_{\lBC}h'_1V_{\lBC}^*\Pp}_2=\norm{V_{\lBC}^*bV_{\lBC}+i\Pm h'_1\Pp}_2$ by
+unitary invariance of $\norm\cdot_2$. The left side is
+$\dist(b,\overline{\mathcal K})^2=\norm{\Pi^\perp b}_2^2$, $\Pi^\perp$ the projection onto
+$\overline{\mathcal K}^\perp\supseteq\overline{\mathcal L}$ (by (a), and $\mathcal K=-\mathcal K$). Since
+$\norm{\Pi^\perp b}_2^2=\norm{\Pi_{\mathcal L}b}_2^2+\norm{(\Pi^\perp-\Pi_{\mathcal L})b}_2^2$, we get
+$\Pi^\perp b=\Pi_{\mathcal L}b$, i.e.\ $b-\Pi_{\mathcal L}b\in\overline{\mathcal K}$. Conjugation by
+$\Wpush{\delta_k}$ is an orthogonal map of $\Stwo$ that maps $\mathcal L$ onto $\mathcal L$ and $\mathcal K$
+onto $\mathcal K$, because $\Wpush{\delta_k}$ commutes with $\Pp$ and maps $\hh_I$ and $\hh_{I'}$ onto
+themselves; hence it commutes with $\Pi_{\mathcal L}$, and $b_{\rm tot}-\Pi_{\mathcal L}b_{\rm tot}\in
+\overline{\mathcal K}$. For $Z\in\overline{\mathcal K}$, Pythagoras gives $\norm{b_{\rm tot}-Z}_2^2=
+\norm{\Pi_{\mathcal L}b_{\rm tot}}_2^2+\norm{b_{\rm tot}-\Pi_{\mathcal L}b_{\rm tot}-Z}_2^2$, and the infimum
+over $Z\in\mathcal K$ is $\norm{\Pi_{\mathcal L}b_{\rm tot}}_2^2$.
+\end{proof}
+
+\begin{theorem}\label{thm:network-ff}
+For the $r$-component free fermion ($c=r$) and fixed corner data,
+\[
+ \Phinet(s)=s^2\,c\sum_{j,k=1}^M\zeta_j\zeta_k\,\Ker(y_j-y_k)+o(s^2)\qquad(s\downarrow0),
+\]
+with $\Ker$ of \cref{thm:kernel}. By \cref{lem:net-frame} the same holds for $-\log\Fid$ of the maps
+$\gamma$ of that lemma with $\Schw\gamma=-2s\sum_jm_j\delta_{x_j}$ on a bounded interval $K$, the strengths and
+positions being taken in the frame $K$.
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:net-gQtot} we must show $\Phinet(s)=s^2\gQ(\Dd_{\rm tot})+o(s^2)$.
+
+\emph{Lower bound.} Let $\tau=\sum_i\lambda_i\ip{e_i}{\cdot\,}e_i$ be hermitian of finite rank on $\hh_I$, with
+$(e_i)$ orthonormal, and $\mathrm d\Gamma(\tau):=\sum_i\lambda_ia^*(e_i)a(e_i)\in\cF_r(I)_\sa$. For a gauge-invariant
+quasi-free state with symbol $Q$ on $\hh_I$, \cref{def:fermion} and the anticommutation relations
+$a(e_i)a^*(e_j)=\delta_{ij}-a^*(e_j)a(e_i)$ give $\omega_Q(\mathrm d\Gamma(\tau))=\Tr(Q\tau)$ and
+$\omega_Q(\mathrm d\Gamma(\tau)^2)=\Tr(Q\tau^2)-\Tr(Q\tau Q\tau)+\Tr(Q\tau)^2$. For $0<s<\norm{\mathrm d\Gamma(\tau)}^{-1}$, the
+operator $x_s:=\one+s\mathrm d\Gamma(\tau)$ is positive and invertible, with
+\[
+x_s^{-1}=\one-s\mathrm d\Gamma(\tau)+s^2\mathrm d\Gamma(\tau)^2+O(s^3)
+\]
+in norm, and
+\eqref{eq:pre-AU-inf} gives $\Fid(\omega,\omega_s)^2\le\omega(x_s)\,\omega_s(x_s^{-1})$. By
+\cref{lem:net-product}(c),(d), $\omega_s(\mathrm d\Gamma(\tau))=\Tr(\QK I\tau)-s\Tr(\Dd_{\rm tot}\tau)+o(s)$, using
+$\abs{\Tr(X\tau)}\le\norm X_2\norm\tau_2$, and $\omega_s(\mathrm d\Gamma(\tau)^2)\to\omega(\mathrm d\Gamma(\tau)^2)$, since
+$\widetilde Q_s\to\QK I$ in norm. Hence
+$\omega(x_s)\,\omega_s(x_s^{-1})=1+s^2\bigl[\Tr(\Dd_{\rm tot}\tau)+\Tr(\QK I\tau(\one-\QK I)\tau)\bigr]+o(s^2)$,
+the terms of order $s$ cancelling. With $-\log t\ge\frac12(1-t^2)$ for $t\in(0,1]$ and $\tau$ replaced by
+$-\tau$,
+\[
+ \liminf_{s\downarrow0}\frac{\Phinet(s)}{s^2}\ge\frac12\bigl[\Tr(\Dd_{\rm tot}\tau)-\Tr(\QK I\tau(\one-\QK I)\tau)\bigr].
+\]
+The supremum over $\tau$ of the right side is $\frac12\cdot8\gQ(\frac12\Dd_{\rm tot})=\gQ(\Dd_{\rm tot})$ by
+\cref{lem:net-legendre}.
+
+\emph{Upper bound.} Let $h'\in\mathcal A'_I$ and $U:=W_{\rm tot}(s)e^{ish'}$. The group $e^{\sigma ih'}$
+satisfies the hypothesis of \cref{lem:net-duhamel} with $C'=i[\Pm,h']=i(\Pm h'\Pp-\Pp h'\Pm)$ and
+$b'=i\Pm h'\Pp$, so $\Pm e^{ish'}\Pp=is\Pm h'\Pp+o(s)$ and $\norm{\Pp e^{ish'}\Pm}_2\le s\norm{C'}_2$, and
+$e^{ish'}$ has an implementer $\Gamma(e^{ish'})$. As $e^{ish'}f=f$ for $f\in\hh_I$,
+$\Gamma(e^{ish'})$ commutes with $\cF_r(I)$, so $\Gamma(e^{ish'})^*\xi_s$ is a vector representative of
+$\omega_s$, and $\Gamma(U):=\Gamma(W_{\rm tot}(s))\Gamma(e^{ish'})$ implements $U$. By \cref{def:fidelity},
+$\Fid(\omega,\omega_s)\ge\abs{\ip\Omega{\Gamma(U)^*\Omega}}$. Let $V:=\Pm U\Pp$. From
+$\Pm W_{\rm tot}=W_{\rm tot}(\Pm+\mathfrak G_{\rm tot})$,
+\[
+ W_{\rm tot}^*V=\Pm e^{ish'}\Pp+\mathfrak G_{\rm tot}\Pp+\mathfrak G_{\rm tot}(e^{ish'}-\one)\Pp
+ =s\bigl(b_{\rm tot}+i\Pm h'\Pp\bigr)+o(s)
+\]
+in $\Stwo$, by \cref{lem:net-product}(b),(d), $\norm{e^{ish'}-\one}\le s\norm{h'}$, and
+$T_k\Pp=\Wpush{\delta_k}C\Pp\Wpush{\delta_k}^*=\Wpush{\delta_k}b\Wpush{\delta_k}^*$. Similarly
+$\Pp U\Pm=\Pp W_{\rm tot}\Pp\cdot\Pp e^{ish'}\Pm-W_{\rm tot}\mathfrak G_{\rm tot}\Pm\cdot\Pm e^{ish'}\Pm$ has
+$\norm{\Pp U\Pm}_2=O(s)$. For small $s$ both blocks have norm less than $1$; then
+$(\Pp U\Pp)^*(\Pp U\Pp)=\Pp-V^*V$ and $(\Pp U\Pp)(\Pp U\Pp)^*=\Pp-(\Pp U\Pm)(\Pp U\Pm)^*$ are bounded below on
+$\Pp\hh$, so $\Pp U\Pp$ is invertible there and has index zero. \Cref{thm:overlap} gives
+$\abs{\ip\Omega{\Gamma(U)^*\Omega}}=\det(\one-V^*V)^{1/2}$, and with the singular values $v_i$ of $V$ and
+$-\log(1-t)\le t/(1-t)$,
+\[
+ \Phinet(s)\le-\frac12\sum_i\log(1-v_i^2)\le\frac{\norm V_2^2}{2(1-\norm V^2)}
+ =\frac{s^2}2\norm{b_{\rm tot}+i\Pm h'\Pp}_2^2+o(s^2).
+\]
+Taking the infimum over $h'$ with \cref{lem:net-infimum}(c) gives
+$\limsup_{s\downarrow0}\Phinet(s)/s^2\le\gQ(\Dd_{\rm tot})$.
+\end{proof}
+
+The remainder $o(s^2)$ depends on the corner data; uniformity in the positions is addressed for two corners
+in \cref{thm:two-corner-uniform}. For $M=1$ the coefficient is $c\zeta^2\Ker(0)=c\zeta^2/(12\pi^2)$, the value of
+\cref{thm:A}, and coincident positions add their strengths, since $\Ker(0)(\zeta_j+\zeta_k)^2$ is the value
+for a single corner of strength $\zeta_j+\zeta_k$.
+
+\begin{proposition}\label{prop:network-global}
+For the $r$-component free fermion ($c=r$) and corner data with $\zeta_\Sigma:=\sum_k\zeta_k$, if $s\ge0$ satisfies $2s^2\zeta_\Sigma^2/(12\pi^2)<1$, then
+\[
+ \Phinet(s)\le-\frac c2\log\Bigl(1-\frac{2s^2\zeta_\Sigma^2}{12\pi^2}\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+All one-particle operators below are $r$-fold direct sums $X_1\otimes\one_{\CC^r}$, and a subscript $1$
+denotes the component. Let $h'\in\mathcal A'_I$ be of this form and $X:=-\Lie{\fc}+ih'$ on
+$D(\Lie{\fc})$, $-\Lie{\fc}$ being the generator of $\widetilde W_\sigma$. For a bounded self-adjoint $B$
+and a self-adjoint $A$, $(A+B)^*=A+B$ on $D(A)$, since $\ip\phi{(A+B)\psi}=\ip{\phi'}\psi$ for all
+$\psi\in D(A)$ is equivalent to $\ip\phi{A\psi}=\ip{\phi'-B\phi}\psi$. Hence $iX$ is self-adjoint, and
+$e^{\sigma X}$ is a strongly continuous unitary group with $e^{\sigma X}D(X)=D(X)$
+\cite[Thm.~5.1, pp.~123--124]{Teschl}. The form identity of \cref{lem:net-duhamel} holds for $X$ with
+$C_X:=C+i[\Pm,h']$ on the core $D(X)=D(\Lie{\fc})$: add
+$\ip{\Pm\phi}{ih'\psi}+\ip{ih'\phi}{\Pm\psi}=\ip\phi{i[\Pm,h']\psi}$ to the identity for $-\Lie{\fc}$ proved
+before \cref{lem:net-product}, and $i[\Pm,h']=i(\Pm h'\Pp-\Pp h'\Pm)\in\Stwo$ since $\Pm h'\Pp\in\Stwo$. So $b_X:=\Pm C_X\Pp=b+i\Pm h'\Pp$, and \cref{lem:net-duhamel}(a), applied to $(e^{\sigma X})_{\sigma\in\RR}$,
+gives $\sigma^{-1}(\Pp-e^{-\sigma X}\Pp e^{\sigma X})\to C_X$ in $\Stwo$ as $\sigma\to0$ (from both sides), which is
+the hypothesis of \cref{thm:index-zero}. Hence \cref{lem:group-bound} gives
+$\norm{\Pm e^{\sigma X}\Pp}_2\le\abs\sigma\norm{b_X}_2$ for all real $\sigma$; as
+$(\Pp e^{\sigma X}\Pm)^*=\Pm e^{-\sigma X}\Pp$, also $\norm{\Pp e^{\sigma X}\Pm}_2\le\abs\sigma\norm{b_X}_2$.
+
+\emph{Step 1: $e^{\sigma X}f=\widetilde W_\sigma f$ for $\sigma\ge0$ and $f\in\hh_I$.} Since
+$\widetilde W_\tau\hh_I\subseteq\hh_I$ for $\tau\ge0$ (\cref{lem:implementer}), the vectors
+$\epsilon^{-1}\int_0^\epsilon\widetilde W_\tau f\,\mathrm d\tau$ lie in $\hh_I\cap D(X)$ and converge to $f$, so we may
+assume $f\in D(X)$. Put $\varphi(\tau):=e^{(\sigma-\tau)X}\widetilde W_\tau f$ for $0\le\tau\le\sigma$. Splitting
+the difference quotient as $e^{(\sigma-\tau-h)X}h^{-1}(\widetilde W_{\tau+h}f-\widetilde W_\tau f)+
+h^{-1}(e^{(\sigma-\tau-h)X}-e^{(\sigma-\tau)X})\widetilde W_\tau f$ and using
+\cite[Thm.~5.1\,(ii),(iii)]{Teschl} for both groups, $\varphi$ is differentiable with
+$\varphi'(\tau)=e^{(\sigma-\tau)X}(-\Lie{\fc}-X)\widetilde W_\tau f=-ie^{(\sigma-\tau)X}h'\widetilde W_\tau f=0$,
+because $\widetilde W_\tau f\in\hh_I$ and $h'E_I=0$. Hence $\varphi(\sigma)=\varphi(0)$.
+
+\emph{Step 2: a vector representative.} Let
+$U(s):=\prod_{k=1}^M\Wpush{\delta_k}e^{s\zeta_kX}\Wpush{\delta_k}^*$ (ordered as in $W_{\rm tot}$). By Step~1,
+$\Wpush{\delta_k}\hh_I=\hh_I$ and \cref{lem:net-product}(a), $U(s)f=W_{\rm tot}(s)f$ for $f\in\hh_I$, so
+$\widehat U(s):=W_{\rm tot}(s)^*U(s)$ is a unitary fixing $\hh_I$ pointwise; it maps $\hh_{I'}=\hh_I^\perp$ onto
+itself. For unitaries, $\Pm AB\Pp=\Pm A\Pp B\Pp+\Pm A\Pm B\Pp$ shows
+$\norm{\Pm AB\Pp}_2\le\norm{\Pm A\Pp}_2+\norm{\Pm B\Pp}_2$, and likewise for $\Pp AB\Pm$. Hence the off-diagonal
+blocks of $U(s)$ are Hilbert--Schmidt, with
+\[
+ \norm{\Pm U(s)\Pp}_2\le s\zeta_\Sigma\norm{b_X}_2,\qquad\norm{\Pp U(s)\Pm}_2\le s\zeta_\Sigma\norm{b_X}_2,
+\]
+as conjugation by $\Wpush{\delta_k}$ preserves these norms; so are those of $\widehat U(s)$, by
+\cref{lem:net-product}(b). Thus $\widehat U(s)$ has an implementer commuting with $\cF_r(I)$, and as in the proof of
+\cref{thm:network-ff}, $\Fid(\omega,\omega_s)\ge\abs{\ip\Omega{\Gamma(U(s))^*\Omega}}$ with
+$\Gamma(U(s)):=\Gamma(W_{\rm tot}(s))\Gamma(\widehat U(s))$.
+
+\emph{Step 3: the bound.} Assume $s^2\zeta_\Sigma^2\norm{(b_X)_1}_2^2<1$. Then both blocks of $U(s)_1$ have
+norm less than $1$, $\Pp U(s)\Pp$ has index zero as in the proof of \cref{thm:network-ff}, and
+\cref{thm:overlap} with $V=\Pm U(s)\Pp=V_1\otimes\one$ gives
+$\abs{\ip\Omega{\Gamma(U(s))\Omega}}=\det(\one-V_1^*V_1)^{r/2}\ge(1-\norm{V_1}_2^2)^{r/2}$, using
+$\prod_i(1-v_i^2)\ge1-\sum_iv_i^2$ for $v_i\in[0,1)$. Hence
+$\Phinet(s)\le-\frac r2\log(1-s^2\zeta_\Sigma^2\norm{(b_X)_1}_2^2)$. By \cref{lem:net-infimum}(c) with
+$M=1$, $y_1=0$, $\zeta_1=1$ and $r=1$, $\inf_{h'}\norm{(b_X)_1}_2^2=2\gQ(D^{(1)})|_{r=1}=2/(12\pi^2)$. Under
+the hypothesis $2s^2\zeta_\Sigma^2/(12\pi^2)<1$ there are $h'$ with $s^2\zeta_\Sigma^2\norm{(b_X)_1}_2^2<1$
+arbitrarily close to $2s^2\zeta_\Sigma^2/(12\pi^2)$, and continuity of $t\mapsto-\log(1-t)$ on $[0,1)$
+together with $c=r$ gives the claim.
+\end{proof}
+
+For one corner at $x_1=0$ with $\zeta_1=1$ we have $\delta_1=\id$, $W_{\rm tot}(s)=\widetilde W_s$ and, by
+\cref{lem:net-product}(c) and \cref{rem:fer-halfline}, $\Phinet(s)=\Phi(s)$; in this case \cref{prop:network-global} is
+\cref{thm:global-bound}.
+
+\begin{theorem}\label{thm:two-corner-uniform}
+Let $M=2$, consider the $r$-component free fermion ($c=r$), and let $\mathcal Z\subset(0,\infty)^2$ be
+compact. For every $\epsilon>0$ there is $s_\epsilon>0$ such that for all $s\in(0,s_\epsilon]$, all
+$(\zeta_1,\zeta_2)\in\mathcal Z$ and all positions $y_1<y_2$,
+\[
+ \Phinet(s)\le s^2c\bigl[\Ker(0)(\zeta_1^2+\zeta_2^2)+2\zeta_1\zeta_2\Ker(y_2-y_1)+\epsilon\bigr].
+\]
+\end{theorem}
+
+\begin{proof}
+Corner data are determined by $(\zeta_k,y_k)$ through $x_k=\lBC(1-e^{-y_k})$ and $m_k=\zeta_k/\betaI(x_k)$. We
+work with the component $r=1$ of every operator and drop the subscript $1$; by Step~3 of the proof of
+\cref{prop:network-global}, $\Phinet(s)\le-\frac r2\log\det(\one-R^*R)$ for $R:=\Pm U(s)\Pp$ whenever the
+off-diagonal blocks of $U(s)$ have norm less than $1$, where $U(s)=U^{(1)}(s)U^{(2)}(s)$,
+$U^{(j)}(s)=\Wpush{\delta_j}U_{s\zeta_j}\Wpush{\delta_j}^*$ and $U_\sigma=e^{\sigma X}$ for a fixed
+$h'\in\mathcal A'_I$. Let $\hat b:=b_X=b+i\Pm h'\Pp$ and $\hat b_j:=\Wpush{\delta_j}\hat b\Wpush{\delta_j}^*$.
+
+\emph{Step 1: choice of $h'$.} By the proof of \cref{lem:net-infimum}(c), $\Pi_{\mathcal L}b-b\in\overline{\mathcal K}$;
+so for $\varsigma\in(0,1]$ there is $h'$ with $\norm{\hat b-\Pi_{\mathcal L}b}_2\le\varsigma$. Since conjugation by
+$\Wpush{\delta_j}$ commutes with $\Pi_{\mathcal L}$ and preserves $\norm\cdot_2$,
+$\zeta_1\hat b_1+\zeta_2\hat b_2=\Pi_{\mathcal L}b_{\rm tot}+\sum_j\zeta_j\Wpush{\delta_j}(\hat b-\Pi_{\mathcal L}b)
+\Wpush{\delta_j}^*$, and with $g:=\gQ(\Dd_{\rm tot})|_{r=1}$ and $\bar\zeta:=\max_{\mathcal Z}(\zeta_1+\zeta_2)$,
+\cref{lem:net-infimum}(c) gives $\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2\le(2g)^{1/2}+\bar\zeta\varsigma$.
+
+\emph{Step 2: one group.} By \cref{lem:net-duhamel}(c) for $X$,
+$\norm{\Pm U_\sigma\Pp-\sigma\hat b}_2\le\sigma\epsilon_1(\sigma)$ with $\epsilon_1(\sigma)\to0$ as $\sigma\downarrow0$; and
+$\epsilon_2(\sigma):=\norm{(U_\sigma-\one)\hat b^*}_2+\norm{(U_\sigma^*-\one)\hat b}_2\to0$, by strong continuity and
+finite-rank approximation. Replacing $\epsilon_1,\epsilon_2$ by $\sup_{[0,\sigma]}$, we may take them nondecreasing.
+These bounds hold verbatim for $\Wpush{\delta_j}U_\sigma\Wpush{\delta_j}^*$ and $\hat b_j$, because
+$\Wpush{\delta_j}$ commutes with $\Pp,\Pm$. Also $\norm{\Pm U_\sigma\Pp}_2\le\sigma\norm{\hat b}_2$ by
+\cref{lem:group-bound}, whose hypothesis, that of \cref{thm:index-zero}, holds for $(U_\sigma)_{\sigma\in\RR}$ by
+\cref{lem:net-duhamel}(a), as shown in the proof of \cref{prop:network-global}.
+
+\emph{Step 3: the cross term.} Inserting $\one=\Pp+\Pm$ between the two factors,
+$R=R_1A_2+B_1R_2$ with $R_j:=\Pm U^{(j)}\Pp$, $A_2:=\Pp U^{(2)}\Pp$, $B_1:=\Pm U^{(1)}\Pm$, so
+$\norm R_2^2\le\norm{R_1}_2^2+\norm{R_2}_2^2+2\operatorname{Re}\Tr(A_2^*R_1^*B_1R_2)$ and
+$\norm{R_j}_2\le s\zeta_j\norm{\hat b}_2$. Write $R_j=s\zeta_j\hat b_j+R'_j$ with
+$\norm{R_j'}_2\le s\zeta_j\epsilon_1(s\zeta_j)$. Expanding bilinearly and using $\abs{\Tr(YZ)}\le\norm Y_2\norm Z_2$ and
+$\norm{A_2},\norm{B_1}\le1$,
+$\abs{\Tr(A_2^*R_1^*B_1R_2)-s^2\zeta_1\zeta_2\Tr(A_2^*\hat b_1^*B_1\hat b_2)}\le s^2\zeta_1\zeta_2
+\bigl(\norm{\hat b}_2[\epsilon_1(s\zeta_1)+\epsilon_1(s\zeta_2)]+\epsilon_1(s\zeta_1)\epsilon_1(s\zeta_2)\bigr)$. Since
+$\hat b_1^*=\Pp\hat b_1^*\Pm$ and $\hat b_2=\Pm\hat b_2\Pp$,
+\[
+ \Tr(A_2^*\hat b_1^*B_1\hat b_2)-\Tr(\hat b_1^*\hat b_2)
+ =\Tr\bigl(\hat b_2(U^{(2)*}-\one)\Pp\,\hat b_1^*B_1\bigr)+\Tr\bigl(\hat b_1^*(U^{(1)}-\one)\Pm\hat b_2\bigr),
+\]
+and $\norm{\hat b_2(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)\hat b_2^*}_2$ and
+$\norm{\hat b_1^*(U^{(1)}-\one)}_2=\norm{(U^{(1)*}-\one)\hat b_1}_2$ are bounded by $\epsilon_2(s\zeta_2)$ and
+$\epsilon_2(s\zeta_1)$. Collecting terms and using
+$\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2^2=(\zeta_1^2+\zeta_2^2)\norm{\hat b}_2^2+2\zeta_1\zeta_2\operatorname{Re}
+\Tr(\hat b_1^*\hat b_2)$,
+\begin{gather*}
+ \norm R_2^2\le s^2\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2^2+s^2E(s),\\
+ E(s):=2\bar\zeta^2\bigl(\norm{\hat b}_2[2\epsilon_1(s\bar\zeta)+2\epsilon_2(s\bar\zeta)]+\epsilon_1(s\bar\zeta)^2\bigr),
+\end{gather*}
+where $E(s)\to0$ as $s\downarrow0$ and $E$ does not depend on $y_1,y_2$ or on $(\zeta_1,\zeta_2)\in\mathcal Z$.
+
+\emph{Step 4.} By Step~2 of the proof of \cref{prop:network-global}, both off-diagonal blocks of $U(s)$ have
+$\norm\cdot_2\le s\bar\zeta\norm{\hat b}_2$. For $s\bar\zeta\norm{\hat b}_2\le\frac12$, the inequalities
+$-\log(1-t)\le t/(1-t)\le t+2t^2$ on $[0,\frac12]$, applied to the singular values of $R$, give
+$\Phinet(s)\le\frac r2\norm R_2^2(1+2s^2\bar\zeta^2\norm{\hat b}_2^2)$. With Steps~1 and~3 and
+$g\le\Ker(0)\bar\zeta^2$,
+\begin{multline*}
+ \frac{\Phinet(s)}{s^2}\le r\,g+\frac r2\Bigl[\bar\zeta^2\bigl(2(2\Ker(0))^{1/2}\varsigma+\varsigma^2\bigr)+E(s)\Bigr]\\
+ +r\,s^2\bar\zeta^2\norm{\hat b}_2^2\bigl[\bar\zeta^2\bigl((2\Ker(0))^{1/2}+1\bigr)^2+E(s)\bigr].
+\end{multline*}
+Choose $\varsigma$ so that the $\varsigma$-terms are at most $\epsilon/2$; this fixes $h'$ and $\hat b$. Then choose
+$s_\epsilon$ so that the remaining terms are at most $\epsilon/2$ for $s\le s_\epsilon$. Finally
+$r\,g=c\sum_{j,k}\zeta_j\zeta_k\Ker(y_j-y_k)$ by \eqref{eq:net-gQtot}, and $\Ker$ is even.
+\end{proof}
+
+We apply this to two of the sequential recovery protocols of \cite[Sec.~5, pp.~43--45, Fig.~24]{VWZ}. Let
+$a,b>0$ and consider the chain $\{0,a,a+b,a+2b,2a+2b\}$ with $A=(0,a)$, $B=(a,a+b)$, $C=(a+b,a+2b)$ and
+$D=(a+2b,2a+2b)$, so $\lA=a$, $\lB=b$, $\ell_C=b$, $\ell_D=a$; the parameter
+$\mathsf x=\lA(\ell_C+\ell_D)/((\lA+\lB)(\lB+\ell_C+\ell_D))$ of \cite[eq.~(5.9), p.~47]{VWZ} equals
+$a/(a+2b)$. \emph{Protocol~1} starts from $AB$ and adjoins $CD$ in one step conditioned on $B$;
+\emph{Protocol~2} starts from $AB$, adjoins $C$ conditioned on $B$, and then adjoins $D$ conditioned on $C$.
+Every step is the ordinary Petz map $s=2\ell_C/\ell_B$ of its own inclusion (\cref{def:protocol}), and we
+write $\Phi^{(i)}:=-\log\Fid(\omega|_{\cF_r(ABCD)},\omega\circ\alpha_{\mathsf P_i})$, where $ABCD$ stands
+for the block $(0,2a+2b)$.
+
+\begin{corollary}\label{cor:vwz}
+For the $r$-component free fermion,
+$1\le\liminf\Phi^{(2)}/\Phi^{(1)}\le\limsup\Phi^{(2)}/\Phi^{(1)}\le2$ as $a/b\to0$.
+\end{corollary}
+
+\begin{proof}
+Put $t:=a/b$ and $K:=(0,2a+2b)$, so $\beta_K(x)=x(2a+2b-x)/(2a+2b)$. Protocol~1 has the single corner $a$
+with $\sigma=2(a+b)/(b(a+2b))$ and strength $\sigma\beta_K(a)=t$; by \cref{thm:state-schwarzian}(3),
+$\Phi^{(1)}=\Phi(t)$. Protocol~2 has $\sigma_1=1/b$ with corner $a$ and $\sigma_2=2a/(b(a+b))$ with corner
+$a+b$; it satisfies \textup{(N)}, because $a\notin(a+b,2a+2b)$. Its strengths in the frame $K$ are
+$\zeta_1=\sigma_1\beta_K(a)=t(t+2)/(2(t+1))$ and $\zeta_2=\sigma_2\beta_K(a+b)=t$, and its modular positions
+$y_K(a)=\log(t/(t+2))$ and $y_K(a+b)=0$. By \cref{lem:net-frame}, $\Phi^{(2)}=\Phinet(t)$ for corner data with
+strengths $\hat\zeta_1:=(t+2)/(2(t+1))$, $\hat\zeta_2:=1$ and these positions, since multiplying all masses by
+$t$ turns $\Psi_1$ into $\Psi_t$.
+
+\emph{Upper bound.} For $t\le1$, $(\hat\zeta_1,\hat\zeta_2)\in\mathcal Z:=[\frac34,1]\times\{1\}$. Given
+$\epsilon>0$, \cref{thm:two-corner-uniform} gives, for $t\le s_\epsilon$,
+$\Phi^{(2)}\le t^2c[\Ker(0)(\hat\zeta_1^2+1)+2\hat\zeta_1\Ker(\log\frac{t+2}t)+\epsilon]$, although the separation
+$\log\frac{t+2}t$ varies with $t$. As $t\to0$, $\hat\zeta_1\to1$ and
+$\Ker(\log\frac{t+2}t)\le(t/(t+2))^{1/2}/(9\pi^2)\to0$ by \cref{thm:kernel}(c), while
+$\Phi^{(1)}=\Phi(t)=t^2c\Ker(0)(1+o(1))$ by \cref{thm:A}. Hence $\limsup\Phi^{(2)}/\Phi^{(1)}\le
+(2\Ker(0)+\epsilon)/\Ker(0)$ for every $\epsilon>0$.
+
+\emph{Lower bound.} Let $K_0:=(a,2a+2b)=BCD$. By \cref{lem:pre-fid-props}(a), $\Phi^{(2)}$ is at least $-\log\Fid$
+of the restrictions to $\cF_r(K_0)$. The second step map $k_2=k^{+}_{a+b,\sigma_2}$ maps $K_0$ into $K_0$, and on
+$k_2(K_0)\subseteq K_0$ the first step map is the single M\"obius map $\mu(u)=a+(u-a)/(1+\sigma_1(u-a))$, whose pole
+$a-1/\sigma_1$ lies outside $K_0$. Hence $\gnet=\mu\circ k_2$ on $K_0$, and the computation in the proof of
+\cref{thm:state-schwarzian}(2), with $\Wpush\mu^{k_2(K_0)}$, shows that the restriction of the recovered state to
+$\cF_r(K_0)$ is the normal state $\omega\circ\alpha_{k_2|_{K_0}}$ of \cref{lem:net-step}. By
+\cref{thm:state-schwarzian}(3) its error is $\Phi(\sigma_2\beta_{K_0}(a+b))$ with
+$\beta_{K_0}(a+b)=b(a+b)/(a+2b)$, i.e.\ $\Phi(2t/(t+2))$. By \cref{thm:A},
+$\Phi(2t/(t+2))/\Phi(t)\to1$ as $t\to0$.
+\end{proof}
+
+The constant $2$ is the limit of $(\hat\zeta_1^2+\hat\zeta_2^2)\Ker(0)/\Ker(0)$, the cross term vanishing as the
+separation grows; that the ratio tends to $2$ is \cref{conj:vwz}.
+
+We turn to an arbitrary conformal net $(\cA,U,\Omega)$ of \cref{def:net} with central charge $c$, in the
+half-line chart, with $U_\sigma=e^{i\sigma T(\fc)}$ and $\eta_{\mathrm c}=T(\fc)\Omega$ as in \cref{thm:implementation}. For
+corner data put $t_k:=-y_k/(2\pi)$; by (BW), $\Delta_I^{it_k}=U(\delta_I(-2\pi t_k))=U(\delta_k)$. For $s\in\RR$ let
+\begin{gather*}
+ U^{(k)}(s):=\Delta_I^{it_k}U_{s\zeta_k}\Delta_I^{-it_k},\qquad U(s):=U^{(1)}(s)\cdots U^{(M)}(s),\\
+ \omega^{\cA}_s:=\omega\circ\Ad U(s)|_{\cA(I)} .
+\end{gather*}
+By \cref{thm:implementation}(H1) and by covariance, the automorphism $\Ad U^{(k)}(s)$ maps $\cA(K)$ onto
+$\cA(\delta_k\widetilde k_{s\zeta_k}\delta_k^{-1}K)$ for every interval $K$, and by \cref{lem:net-canon}(b) the
+point map of $U(s)$ restricts on $I$ to the canonical composite $\Psi_s$; for the free fermion the
+corresponding product of one-particle implementers is $W_{\rm tot}(s)$ of \cref{lem:net-product}.
+
+\begin{theorem}\label{thm:network-c}
+For every conformal net of \cref{def:net} with central charge $c$ and fixed corner data,
+\[
+ -\log\Fid\bigl(\omega,\omega^{\cA}_s\bigr)=s^2c\sum_{j,k=1}^M\zeta_j\zeta_k\,\Ker(y_j-y_k)+o(s^2)\qquad(s\downarrow0).
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1: the tangent vector.} Put $\xi_s:=U(s)^*\Omega$ and $\eta_{\rm tot}:=\sum_k\zeta_k\Delta_I^{it_k}\eta_{\mathrm c}$.
+Since $\Delta_I^{-it_k}\Omega=\Omega$, \cref{thm:implementation}(H2) gives
+$U^{(k)}(s)^*\Omega=\Omega-is\zeta_k\Delta_I^{it_k}\eta_{\mathrm c}+o(s)$ as $s\to0$, from both sides. If
+$U^{(m)*}\cdots U^{(1)*}\Omega=\Omega-is\sum_{k\le m}\zeta_k\Delta_I^{it_k}\eta_{\mathrm c}+o(s)$, then applying the
+unitary $U^{(m+1)}(s)^*$, which tends to $\one$ strongly as $s\to0$, gives the same statement for
+$m+1$. Hence $\norm{\xi_s-\Omega+is\eta_{\rm tot}}=o(s)$ as $s\to0$.
+
+\emph{Step 2: the expansion.} $\Omega$ is cyclic and separating for $\cA(I)$, and $\omega^{\cA}_s$ is the vector
+state of $\xi_s$ on $\cA(I)$. The unit vectors $(\xi_s)_{s\in\RR}$ satisfy $\xi_0=\Omega$ and, by Step~1,
+$\norm{\xi_s-\Omega-s\dot\xi_0}=o(s)$ as $s\to0$ with $\dot\xi_0=-i\eta_{\rm tot}$, so $i\dot\xi_0=\eta_{\rm tot}$. These are
+the hypotheses of \cref{thm:second-variation} for every $s_0>0$, which gives
+$-\log\Fid(\omega,\omega^{\cA}_s)=\frac{s^2}8\gB(\eta_{\rm tot})+o(s^2)$ as $s\to0$, in particular as $s\downarrow0$, with $\gB$ the Bures form of
+$(\cA(I),\Omega)$ (\cref{def:bures}).
+
+\emph{Step 3: comparison of two nets.} Let $\mathcal N_1,\mathcal N_2$ be conformal or graded conformal nets with
+central charges $c_1,c_2$. We show $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$. If
+$c_k=0$, then $\eta^{(k)}_{\mathrm c}=0$ (proof of \cref{thm:c-linear}), so $\eta^{(k)}_{\rm tot}=0$, $\gB^{(k)}(\eta^{(k)}_{\rm tot})=0$,
+and both sides vanish. Let $c_1,c_2>0$, and let $\mathcal U\colon\HT^{(1)}\to\HT^{(2)}$ be the unitary of
+Steps~1--4 of the proof of \cref{thm:c-linear}. It satisfies $\mathcal U\eta_{\mathrm c}^{(1)}=(c_1/c_2)^{1/2}\eta_{\mathrm c}^{(2)}$,
+intertwines $\Delta_I^{it}$, $J_I$ and $(\one+\Delta_I)^{-1/2}$ on $\HT$, and $\HT$ is invariant under these
+operators (\cref{lem:HT-reduces}). Hence $\eta^{(1)}_{\rm tot}\in\HT^{(1)}$ and
+$\mathcal U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm tot}$, and as in Step~5 of that proof,
+\cref{thm:three-faces} gives $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$.
+
+\emph{Step 4: the value.} We evaluate the common value in the one-component free fermion $\cF_1^\rho$, a graded
+conformal net with $c=1$ (\cref{prop:fermion-net}), transported by the antiunitary $\Theta$ to $\cF_1$. As $\Theta$
+fixes $\Omega$, maps $\cF_1(I)'_\sa$ onto $\cF_1^\rho(I)'_\sa$ (\cref{prop:fermion-net}(e)) and preserves
+$\operatorname{Re}\ip\cdot\cdot$, the Bures form of $(\cF_1^\rho(I),\Omega)$ at a vector $\xi$ equals that of
+$(\cF_1(I),\Omega)$ at $\Theta^*\xi$. Two properties are used: the transported modular group is
+$\Theta^*(\Delta_I^\rho)^{it}\Theta=\Gamma(\widetilde W_{D_I(-2\pi t)})$, the second quantisation fixing $\Omega$ of the
+M\"obius unitary of $\delta_I(-2\pi t)$ (\cref{prop:fermion-BW}(a),(b)), which in the half-line chart is the
+affine map of \cref{ss:net-kernel}, so that $\widetilde W_{D_I(-2\pi t_k)}=\Wpush{\delta_k}$; and the implementers
+$\Gamma(\widetilde W_\sigma)$ of \cref{lem:fermion-first-order} satisfy
+$\norm{\Gamma(\widetilde W_\sigma)^*\Omega-\Omega+i\sigma\eta_{\mathrm c}}=o(\sigma)$ with $\eta_{\mathrm c}=T_\cF(\fc)\Omega$, the vector of
+\cref{prop:ff-infimum}(2). By \cref{prop:fermion-stress}(d), $\Theta^*\eta^\rho_{\rm tot}=-\sum_k\zeta_k
+\Gamma(\Wpush{\delta_k})\eta_{\mathrm c}$ for the vector $\eta^\rho_{\rm tot}$ of Step~1 formed in $\cF_1^\rho$. With these choices,
+$\Gamma(W_{\rm tot}(s)):=\prod_k\Gamma(\Wpush{\delta_k})\Gamma(\widetilde W_{s\zeta_k})\Gamma(\Wpush{\delta_k})^*$, defined for
+every $s\in\RR$, is an implementer of $W_{\rm tot}(s)$ for $s\ge0$, and the argument of Step~1, with
+\cref{lem:fermion-first-order} valid as $\sigma\to0$ from both sides, gives
+$\norm{\Gamma(W_{\rm tot}(s))^*\Omega-\Omega+is\sum_k\zeta_k\Gamma(\Wpush{\delta_k})\eta_{\mathrm c}}=o(s)$ as $s\to0$. So
+\cref{thm:second-variation} applies to the unit vectors $\Gamma(W_{\rm tot}(s))^*\Omega$, $s\in\RR$; for $s\ge0$ these
+are vector representatives of $\omega_s$ by \cref{lem:net-product}(c), and the expansion as $s\downarrow0$ together with \cref{thm:network-ff} with $r=1$ give
+$\frac18\gB\bigl(\sum_k\zeta_k\Gamma(\Wpush{\delta_k})\eta_{\mathrm c}\bigr)=\sum_{j,k}\zeta_j\zeta_k\Ker(y_j-y_k)$ for $\cF_1$, and
+hence $\frac18\gB(\eta^\rho_{\rm tot})=\sum_{j,k}\zeta_j\zeta_k\Ker(y_j-y_k)$ for $\cF_1^\rho$, the Bures form being
+invariant under $\xi\mapsto-\xi$. By Step~3, $\frac18\gB(\eta_{\rm tot})=c\sum_{j,k}\zeta_j\zeta_k\Ker(y_j-y_k)$ for
+every net, and Step~2 proves the theorem.
+\end{proof}
+
+The theorem concerns the product $U(s)$ in the canonical order, right compressions only. For the free
+fermion, \cref{lem:net-frame} identifies the recovered state of every one-sided protocol satisfying
+\textup{(N)}, Protocols~1 and~2 above included, with the member $s=1$ of the family $\Psi_s$ for the corner data
+of that protocol in the frame of its final block. This identification uses the one-particle form of the
+free fermion's implementers (\cref{thm:state-schwarzian}), and the protocol statements of this section,
+\cref{cor:vwz} included, are proved for the free fermion only.

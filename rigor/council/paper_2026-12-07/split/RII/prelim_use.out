@@ -1,0 +1,48 @@
+sec:prelim                   local= 1 viaI= 0 inprelim= 0  intro:153
+ss:pre-geometry              local= 0 viaI= 0 inprelim= 0  
+def:geometry                 local= 1 viaI= 7 inprelim= 1  intro:7 networks:34I networks:45I networks:84I networks:240I networks:385I networks:594I optimality:4I
+eq:zeta                      local= 0 viaI= 2 inprelim= 1  networks:305I optimality:39I
+lem:cross-ratio              local= 0 viaI= 1 inprelim= 2  optimality:59I
+ss:pre-nets                  local= 0 viaI= 1 inprelim= 3  networks:388I
+def:net                      local= 0 viaI= 4 inprelim= 2  networks:1119I networks:1132I outlook:17I outlook:35I
+def:uni-graded               local= 0 viaI= 0 inprelim= 2  
+eq:fer-fc                    local= 0 viaI= 1 inprelim= 2  networks:662I
+thm:implementation           local= 0 viaI= 3 inprelim= 1  networks:1120I networks:1126I networks:1140I
+ss:pre-fidelity              local= 0 viaI= 0 inprelim= 0  
+def:fidelity                 local= 0 viaI= 1 inprelim= 1  networks:909I
+eq:AU-inf                    local= 1 viaI= 0 inprelim= 0  networks:891
+eq:AU-sup                    local= 0 viaI= 0 inprelim= 1  
+lem:pre-fid-props            local= 0 viaI= 2 inprelim= 1  networks:374I networks:1105I
+def:bures                    local= 0 viaI= 1 inprelim= 1  networks:1151I
+thm:three-faces              local= 1 viaI= 0 inprelim= 1  networks:1160
+thm:second-variation         local= 0 viaI= 2 inprelim= 1  networks:1149I networks:1183I
+thm:B                        local= 1 viaI= 2 inprelim= 2  intro:26 outlook:8I outlook:12I
+ss:pre-fermion               local= 0 viaI= 0 inprelim= 1  
+def:fermion                  local= 0 viaI= 8 inprelim= 1  networks:17I networks:349I networks:883I optimality:75I optimality:194I optimality:251I optimality:305I optimality:539I
+prop:pre-implementability    local= 0 viaI= 3 inprelim= 1  networks:224I networks:711I optimality:741I
+lem:moebius-vacuum           local= 0 viaI= 1 inprelim= 2  networks:217I
+ss:pre-compression           local= 0 viaI= 0 inprelim= 0  
+eq:fer-What                  local= 0 viaI= 1 inprelim= 1  optimality:651I
+prop:petz-borchers           local= 0 viaI= 4 inprelim= 2  networks:86I optimality:35I optimality:57I optimality:191I
+thm:normal                   local= 0 viaI= 6 inprelim= 3  networks:242I networks:258I optimality:33I optimality:49I optimality:191I optimality:207I
+lem:fer-flow                 local= 0 viaI= 3 inprelim= 1  networks:699I networks:961I optimality:738I
+lem:implementer              local= 0 viaI= 8 inprelim= 4  networks:659I networks:699I networks:961I optimality:616I optimality:651I optimality:738I optimality:740I optimality:802I
+lem:moebius-ff               local= 0 viaI= 3 inprelim= 2  optimality:56I optimality:844I outlook:45I
+def:Phi                      local= 0 viaI= 5 inprelim= 1  networks:274I networks:303I optimality:56I optimality:150I outlook:13I
+prop:monotone                local= 0 viaI= 2 inprelim= 1  optimality:61I optimality:169I
+thm:index-zero               local= 0 viaI= 4 inprelim= 2  networks:657I networks:956I networks:1031I optimality:641I
+lem:group-bound              local= 0 viaI= 2 inprelim= 1  networks:956I networks:1031I
+thm:global-bound             local= 0 viaI= 2 inprelim= 1  networks:999I optimality:68I
+cor:cubic                    local= 0 viaI= 1 inprelim= 1  optimality:71I
+ss:pre-conformal             local= 0 viaI= 0 inprelim= 0  
+prop:fermion-BW              local= 0 viaI= 1 inprelim= 1  networks:1173I
+lem:fermion-first-order      local= 0 viaI= 2 inprelim= 1  networks:1175I networks:1181I
+ss:pre-second                local= 0 viaI= 0 inprelim= 0  
+lem:fer-Gamma                local= 1 viaI= 6 inprelim= 1  networks:660I networks:847I optimality:617I optimality:634 optimality:640I optimality:645I optimality:648I
+prop:one-particle            local= 0 viaI= 1 inprelim= 1  optimality:806I
+lem:fer-D1                   local= 0 viaI= 3 inprelim= 2  networks:419I networks:424I networks:674I
+eq:fer-kernel                local= 0 viaI= 1 inprelim= 0  networks:424I
+prop:gB-fermion              local= 0 viaI= 2 inprelim= 2  networks:389I networks:433I
+thm:overlap                  local= 0 viaI= 3 inprelim= 1  networks:921I networks:987I optimality:762I
+prop:ff-infimum              local= 0 viaI= 4 inprelim= 1  networks:811I networks:847I networks:850I networks:1177I
+thm:A                        local= 1 viaI= 9 inprelim= 1  intro:24 networks:934I networks:1102I networks:1112I optimality:64I optimality:797I optimality:811I optimality:824I outlook:13I outlook:68I

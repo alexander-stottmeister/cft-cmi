@@ -1,0 +1,44 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink]{cleveref}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\crefname{conjecture}{Conjecture}{Conjectures}
+
+\input{macros}
+
+\begin{document}
+
+\title[Recovery of the vacuum in chiral CFT]{Recovery of the vacuum across adjacent intervals in chiral
+conformal field theory: a universal quadratic law}
+
+\author{Alexander Stottmeister}
+\address{Institut f\"ur Theoretische Physik, Leibniz Universit\"at Hannover}
+
+\subjclass[2020]{Primary 81T40; Secondary 46L60, 81T05, 81P45}
+\keywords{conformal nets, Petz recovery map, fidelity, conditional mutual information, free fermion,
+Bures metric, stress tensor}
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\maketitle
+
+\input{sec_networks}
+
+\input{refs}
+
+\end{document}

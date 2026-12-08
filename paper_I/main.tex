@@ -1,0 +1,76 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem*{introA}{Theorem A}
+\newtheorem*{introB}{Theorem B}
+\newtheorem*{introthm}{Theorem}
+\newtheorem*{introconj}{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\crefname{conjecture}{Conjecture}{Conjectures}
+
+\input{macros}
+
+\begin{document}
+
+\title[Recovery of the vacuum in chiral CFT]{Recovery of the vacuum across adjacent intervals in chiral
+conformal field theory: a universal quadratic law}
+
+\author{Alexander Stottmeister}
+\thanks{This work is a collaboration with AI agents: Anthropic's Claude wrote the structured proofs and this
+manuscript, implemented and ran the numerical computations, and refereed the results adversarially, all under the
+author's direction. The AI systems are not authors, and the author is responsible for the content; see the section
+on provenance and AI use at the end.}
+\address{Institut f\"ur Theoretische Physik, Leibniz Universit\"at Hannover}
+
+\subjclass[2020]{Primary 81T40; Secondary 46L60, 81T05, 81P45}
+\keywords{conformal nets, Petz recovery map, fidelity, conditional mutual information, free fermion,
+Bures metric, stress tensor}
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\maketitle
+
+\input{sec_intro}
+\input{sec_prelim}
+\input{sec_fermion}
+\input{sec_universality}
+\input{sec_outlook}
+
+\section*{Provenance and AI use}
+
+The work reported here was carried out in collaboration with AI agents (Claude, Anthropic) directed by the author.
+Agents wrote the structured proofs and the present manuscript, implemented and ran the numerical computations
+reported in \cref{ss:out-numerics}, and refereed the results adversarially. Authors and referees were separate
+instances of Claude Opus, and no referee examined a text it had written. The referee reports record for each
+statement examined whether it stands, stands after a repair, or fails, and every objection was applied or answered;
+the repairs were re-examined by a further referee instance, separate from the authors and from the referees of the
+first round. The division of the material between this paper and its companion, with the editorial changes it
+required, was made afterwards, also by agents; the new statements and the edits of this division were examined by a
+further referee instance. External results were read from the PDF files of the sources and never quoted from
+memory; the books \cite{Ahlfors} and \cite{Kato} could not be obtained, so they are cited without theorem numbers and
+the facts used from them are stated in the text. Beyond the author's direction of the work, no human has checked the
+proofs line by line. The referee reports, the change logs, and the scripts with their saved output are kept in the
+project repository alongside the proofs.
+
+AI systems are not authors of this paper. The author set the problems, took the mathematical decisions, judged what
+counts as settled, and is responsible for the content, including any error the process failed to catch. Numerical
+values are labelled as such and are measurements by a stated method, not proofs.
+
+
+\input{refs}
+
+\end{document}

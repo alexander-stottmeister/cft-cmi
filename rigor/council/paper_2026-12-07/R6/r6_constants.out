@@ -1,0 +1,54 @@
+C1 r=1 (2Phi2)^-1/2 vs pi*sqrt(6/r): value=7.6952989809711845733 ref=7.6952989809711845733 |diff|=0.0 tol=1.0e-25 OK
+C1 r=1 boundary 2Phi2 z^2: value=1.0 ref=1 |diff|=0.0 tol=1.0e-25 OK
+C1 r=2 (2Phi2)^-1/2 vs pi*sqrt(6/r): value=5.4413980927026535518 ref=5.4413980927026535518 |diff|=0.0 tol=1.0e-25 OK
+C1 r=2 boundary 2Phi2 z^2: value=1.0 ref=1 |diff|=0.0 tol=1.0e-25 OK
+C1 r=3 (2Phi2)^-1/2 vs pi*sqrt(6/r): value=4.442882938158366247 ref=4.442882938158366247 |diff|=7.89e-31 tol=1.0e-25 OK
+C1 r=3 boundary 2Phi2 z^2: value=1.0 ref=1 |diff|=1.97e-31 tol=1.0e-25 OK
+C1 r=4 (2Phi2)^-1/2 vs pi*sqrt(6/r): value=3.8476494904855922866 ref=3.8476494904855922866 |diff|=0.0 tol=1.0e-25 OK
+C1 r=4 boundary 2Phi2 z^2: value=1.0 ref=1 |diff|=0.0 tol=1.0e-25 OK
+C1 r=8 (2Phi2)^-1/2 vs pi*sqrt(6/r): value=2.7206990463513267759 ref=2.7206990463513267759 |diff|=0.0 tol=1.0e-25 OK
+C1 r=8 boundary 2Phi2 z^2: value=1.0 ref=1 |diff|=0.0 tol=1.0e-25 OK
+C1 values pi*sqrt(6/r), r=1..4: ['7.695298980971184573264218', '5.441398092702653551782235', '4.442882938158366247015881', '3.847649490485592286632109']
+C2 r=1 gB/4 vs 2Phi2: value=0.016886863940389628574 ref=0.016886863940389628574 |diff|=0.0 tol=1.0e-25 OK
+C2 r=1 gB/8 vs r/(12pi^2): value=0.008443431970194814287 ref=0.008443431970194814287 |diff|=0.0 tol=1.0e-25 OK
+C2 r=3 gB/4 vs 2Phi2: value=0.050660591821168885722 ref=0.050660591821168885722 |diff|=0.0 tol=1.0e-25 OK
+C2 r=3 gB/8 vs r/(12pi^2): value=0.025330295910584442861 ref=0.025330295910584442861 |diff|=0.0 tol=1.0e-25 OK
+C3 r=1 z=0.5000: network-global(M=1)=0.00211532629438 <= global-bound=0.00211532629438 OK
+C3 r=1 z=2.0000: network-global(M=1)=0.0349685098281 <= global-bound=0.0349685098281 OK
+C3 r=1 z=6.9258: network-global(M=1)=0.830365603411 <= global-bound=0.830365603411 OK
+C3 r=2 z=0.5000: network-global(M=1)=0.00423065258876 <= global-bound=0.0042396398348 OK
+C3 r=2 z=2.0000: network-global(M=1)=0.0699370196563 <= global-bound=0.0725677511873 OK
+C3 r=2 z=4.8973: network-global(M=1)=0.519193873437 <= global-bound=0.830365603411 OK
+C3 r=4 z=0.5000: network-global(M=1)=0.00846130517753 <= global-bound=0.00851553641161 OK
+C3 r=4 z=2.0000: network-global(M=1)=0.139874039313 <= global-bound=0.157485405112 OK
+C3 r=4 z=3.4629: network-global(M=1)=0.452546888646 <= global-bound=0.830365603411 OK
+K0 Lambda(0) series vs 1/(12pi^2): value=0.008443431970194814287 ref=0.008443431970194814287 |diff|=0.0 tol=1.0e-25 OK
+K0 sum d_n vs 2: value=2.0 ref=2 |diff|=0.0 tol=1.0e-25 OK
+K0 sum_{n>=1} 1/(a_n^2-1) vs 4/3: value=1.3333333333333333333 ref=1.3333333333333333333 |diff|=0.0 tol=1.0e-25 OK
+K0 Fourier Lambda(0) vs 1/(12pi^2): value=0.008443431970194814287 ref=0.008443431970194814287 |diff|=0.0 tol=1.0e-12 OK
+K0 decay constant (8/3)/(24pi^2) vs 1/(9pi^2): value=0.011257909293593085716 ref=0.011257909293593085716 |diff|=1.54e-33 tol=1.0e-25 OK
+K0 Khat(0)=lim: value=0.006631455962162305657 ref=0.006631455962162305657 |diff|=2.84e-26 tol=1.0e-20 OK
+K1 y=0.1 closed form vs series: value=0.0083760521409076618159 ref=0.0083760521409076618159 |diff|=0.0 tol=1.0e-25 OK
+K1 y=0.1 Fourier vs series: value=0.0083760521409076618159 ref=0.0083760521409076618159 |diff|=3.08e-32 tol=1.0e-12 OK
+K2 y=0.1 bounds of (c): OK
+K3 y=0.1 -Lambda'=0.00113767756173823 > (4/3)(e^-y/2-e^-3y/2)/(24pi^2) > 0: OK
+K1 y=0.5 closed form vs series: value=0.0075854659720100960138 ref=0.0075854659720100960138 |diff|=0.0 tol=1.0e-25 OK
+K1 y=0.5 Fourier vs series: value=0.0075854659720100960138 ref=0.0075854659720100960138 |diff|=0.0 tol=1.0e-12 OK
+K2 y=0.5 bounds of (c): OK
+K3 y=0.5 -Lambda'=0.00245309890587577 > (4/3)(e^-y/2-e^-3y/2)/(24pi^2) > 0: OK
+K1 y=1.0 closed form vs series: value=0.006295550720003693731 ref=0.006295550720003693731 |diff|=1.54e-33 tol=1.0e-25 OK
+K1 y=1.0 Fourier vs series: value=0.006295550720003693731 ref=0.006295550720003693731 |diff|=7.7e-34 tol=1.0e-12 OK
+K2 y=1.0 bounds of (c): OK
+K3 y=1.0 -Lambda'=0.00257996089941949 > (4/3)(e^-y/2-e^-3y/2)/(24pi^2) > 0: OK
+K1 y=3.0 closed form vs series: value=0.0024867853653679709068 ref=0.0024867853653679709068 |diff|=3.85e-34 tol=1.0e-25 OK
+K1 y=3.0 Fourier vs series: value=0.0024867853653679709068 ref=0.0024867853653679709068 |diff|=0.0 tol=1.0e-12 OK
+K2 y=3.0 bounds of (c): OK
+K3 y=3.0 -Lambda'=0.00121801492962863 > (4/3)(e^-y/2-e^-3y/2)/(24pi^2) > 0: OK
+K1 y=10.0 closed form vs series: value=0.000075854507372159352854 ref=0.000075854507372159352854 |diff|=3.2e-30 tol=1.0e-25 OK
+K1 y=10.0 Fourier vs series: value=0.000075854507372159352854 ref=0.000075854507372159352854 |diff|=0.0 tol=1.0e-12 OK
+K2 y=10.0 bounds of (c): OK
+K3 y=10.0 -Lambda'=3.79265649130299e-5 > (4/3)(e^-y/2-e^-3y/2)/(24pi^2) > 0: OK
+V1 a=0.7 eq:net-Vint: value=6.3730370717407788706 ref=6.3730370717407788706 |diff|=7.89e-31 tol=1.0e-12 OK
+V1 a=2.0 eq:net-Vint: value=5.0988468781727572637 ref=5.0988468781727572637 |diff|=0.0 tol=1.0e-12 OK
+V2 int tanh(u/2)/(u(u^2+4pi^2)) du vs 1/pi^2: value=0.10132118364233777144 ref=0.10132118364233777144 |diff|=1.23e-32 tol=1.0e-12 OK
+ALL PART-1 CHECKS PASS

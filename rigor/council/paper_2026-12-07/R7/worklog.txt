@@ -1,0 +1,97 @@
+R7 worklog (raw findings while reading)
+prelim:
+- prelim l.211-222 lem:TT-norm(d) proof divides by c ("48pi^2/c") but def:net now allows c=0 (l.76-78): proof fails for c=0 (claim of finiteness of int p^3|f^|^2 is c-independent). Inter-part inconsistency created by F1 change.
+- prelim l.45 italic a in "x->x+a" vs sans-serif a (Moebius entry) same sentence; l.132 a = character exponent. minor.
+- prelim l.47 mu generic Moebius map vs mu_s compression (intro l.62). minor.
+- prelim l.5 K = generic interval; later Lambda_K (BW lift) l.1244.
+- NOTATION F: \Fid=F fidelity (prelim l.286) vs F real function/vector field on S^1 (prelim l.64-96, l.1167) vs F(E1,E2) LX mutual info (l.836-857). Same section. \cF fermion net distinct (calligraphic) ok.
+- NOTATION Phi,Psi unit vectors (prelim l.349-393) vs Phi(zeta) error function (main symbol). Also S Tomita (l.396) vs S(.||.) relent vs S(AB) entropies (l.584).
+- NOTATION z: cross ratio, but z as one-particle vector (l.612 "z -> a_Q(z)"), circle point (l.870, 1056), z(t) sign (l.1104-1107), z_1 wedge.. (l.894).
+- NOTATION Z: Derez Z=k (l.611), Z real space hh with j (l.633), later (X,Z) in Cqf, compact set Z.
+- NOTATION \widetilde W_M (Moebius, M in SL2) vs \widetilde W_s, \widetilde W_sigma (implementer of lem:implementer) prelim l.1157,1290: same base symbol, different object classes.
+- NOTATION T: stress tensor T(f) vs T_{-a} translation one-particle operator (l.1278) vs \mathcal T HS op (l.1145) vs \mathcal T channel (intro l.34). U(a) translation group (l.1278) reuses U.
+- NOTATION delta: dilation delta_K(u) (l.46) vs delta in D_c diffeo (l.1081) vs Dirac delta_{x_j} (intro l.149) vs Kronecker.
+- NOTATION Fourier transform defined twice (l.103 and l.596). harmless duplication.
+- NOTATION Y real Hilbert space (l.660) vs Y_0,Y_1 operators (l.437) vs Y product of creators (l.1209).
+- NOTATION R: G~ rotation R(theta) (l.1000), interval R (l.941), reflection operator R (l.824).
+- STRUCTURE prelim forward refs to sec_fermion: l.954 lem:fer-HS used for G_gamma; lem:pre-pushforward proof uses lem:fer-HS (l.997); prop:fermion-net Step3 l.1100 "D_c as in lem:fer-HS" though D_c defined l.1081; prop:fermion-stress(b) uses lem:fer-flow, lem:fer-HS, eq:fer-fc, eq:uni-fc, lem:implementer; lem:fermion-first-order uses lem:implementer; l.1031 def:uni-graded (sec 4); l.1286 prop:petz-borchers(2); l.715 prop:fermion-BW. Not circular as far as read, but violates 2.4; fix: move ss "Conformal structure of the free fermion" (prelim l.867-1305, ~11 pp) to after these lemmas or move lem:fer-flow/fer-HS into prelim.
+- LX: rem:LX-conjecture l.858-861 discusses a misprint "6r" in LX: check PDF. thm:LX c=r claim: check LX's normalisation (complex fermions).
+fermion:
+- [MUST] fermion l.401 rem:fer-halfline "beta=l_BC^{-1}, alpha/beta=s": alpha,beta undefined (proof of thm:trace-norm uses m_0,m_1, l.213-214); leftover of renaming; collides with alpha_s, beta_s. Replace by "m_0=\lBC^{-1}, m_1/m_0=s".
+- NOTATION \mathcal F (=\cF glyph) Fourier unitary in modular frame (fermion l.661ff, lem:fer-modular, lem:fer-D1) vs \cF_r fermion net, same section. serious-ish.
+- NOTATION V: antiunitary reflection (prelim l.880, prop:fermion-stress(d)) vs unitary to modular frame (fermion l.660). 
+- NOTATION varpi(a,b) two-variable function (fermion l.663) vs varpi=e^{-|y|/2} (intro l.175, thm:kernel).
+- NOTATION omega as real variable in lem:fer-sinh (fermion l.666-679) while omega is the vacuum state.
+- NOTATION c dummy: fermion l.223 "int e^{-c rho}=c^{-1}", l.536 c_i:=det(1-Q_i), l.676 "c>0" — central charge c in the same section (F1 claimed sweep). C_i operators (l.561) vs interval C.
+- NOTATION three W's: \widehat W_sigma (Borchers group, fermion l.11), \widetilde W_s (implementer, l.372), \widetilde W_M (Moebius, prelim l.745), \widehat W_{mu_ch} (l.421), W_gamma push-forward, W_t (prelim l.1283). \widehat vs \widetilde on same letter with same type of index (real sigma): guideline 3 decoration violation.
+- NOTATION beta_s: CAR iso (fermion l.237) vs Ad Gamma(W Exp(sf)) (prelim l.1205) vs beta_I frame function.
+- NOTATION alpha_s defined twice: thm:normal (finite config) and lem:implementer l.377 (half-line), reconciled in rem:fer-halfline. acceptable but awkward.
+- NOTATION T_a defined twice (fermion l.10 and l.61).
+- NOTATION k: k_s compression map vs k:=p-q (prelim l.733), k=lambda-lambda' (fermion l.740), k(p,q) kernel.
+- NOTATION K: generic interval vs K(tau,tau') kernel (fermion l.708).
+- STRUCTURE prop:monotone proof (l.473-476) forward-refs proofs of thm:linear-bound and thm:qf-fidelity(2).
+- CITATION Ahlfors (fermion l.678) no locator; not in refs/.
+- [MUST] fermion l.849 (proof lem:fer-Gamma) "and c\ge C^{-1}": c is leftover of renaming inf gamma' -> lambda_0 in lem:fer-HS (F1 F-3 item 4); replace "c\ge C^{-1}" by "\lambda_0\ge C^{-1}".
+- INCONSISTENT constants: lem:fer-HS proof l.346 |varkappa|<=3eta_2/(2lambda_0) vs prelim l.958 (i) |varkappa_gamma|<=eta_2/lambda_0; same bound stated twice with different constants; and prelim l.953-969 duplicates fermion l.342-366 (economy).
+- [SERIOUS NOTATION] \mathfrak L_O (real subspace, fermion l.905) and \Lie f = \mathfrak L_f (Lie derivative) same glyph, both in proof of prop:ff-infimum(1) l.946-949 ("\mathfrak L_{I'}" and "\mathfrak L_{f_c}"). Rename subspace e.g. \mathcal V_O.
+- [SERIOUS NOTATION] lem:fer-wick l.908-929: B in F_r(O)_sa (B is the interval B) and b in F_r(I')_sa while b,b^* are Fock annihilation/creation ops in same proof; prop:ff-infimum proof l.946 b:=P-GP+ next to b^* in iota. Also b = cutoff function in eq:fer-fc l.304.
+- NOTATION thm:overlap/prop:uhlmann-ff l.862,876: A:=P+UP- (A interval), V:=P-UP+ (V reflection/frame unitary), X:=P+UP+.
+- NOTATION E: projection onto H^(1,1) (fermion l.897) vs E projection onto h_BC (intro l.217, optimality) vs E_K, E_n.
+- NOTATION g_B: def:bures g_B(xi) function of a vector; prop:gB-fermion l.766 redefines g_B := sup L(l) as a number; Thm B uses both. Overloaded.
+- NOTATION sans-serif L(l) functional (fermion l.640, 763) vs \mathsf L_u in optimality (check).
+- NOTATION x,y as vectors in b^*(x)b^*(y) (fermion l.897).
+universality:
+- [NOTATION serious] hat = Fourier transform (\hat f(p), thm:regularity(c) uni l.57, prelim l.103) vs \widehat f := q_A^{-1}(mu_A)_* f, \widehat I, \widehat omega (uni l.571-598) transported objects; same section, same letter f.
+- NOTATION f' as a second field (lem:uni-local l.135, lem:ext-indep l.220) while ' = derivative throughout.
+- NOTATION Klein twist: \Klein=Upsilon (prelim l.650, fermion l.926) vs Z:=(1+i Gamma)/(1+i) (uni l.370): one object, two symbols.
+- NOTATION A_k part of log Delta_k (uni l.447) vs interval A; Psi unitary (uni l.432); E(x) cond. expectation (l.367); E^{(k)}_m eigenspaces (l.501).
+- NOTATION eta_c (italic c subscript = compression) vs central charge c; eta used for tangent vector (thm:second-variation) and eta_0,1,2 constants.
+- DUPLICATION eq:uni-fc = eq:fer-fc (identical definition, two labels); mu_s defined fermion eq:fer-mu and uni l.14; \widetilde k_s defined twice; G~,R(theta) defined twice (prelim l.1000, uni l.339).
+- OVERLAP lem:moebius-ff (free fermion Moebius reduction, mu_ch) vs thm:moebius-general (mu_A): parallel reductions, different symbols for essentially the same map (mu_ch = mu_A/l_BC).
+- STYLE rem:additivity l.516-518 "This additivity is a consequence of ..., not of ...; ... alone would not give it" artificial contrast / anticipating objection.
+- thm:B / cor:B-finite vs intro: OK.
+networks:
+- [MUST] networks l.45 "for K=I these are y and \betaI of \cref{def:geometry}": def:geometry (prelim l.227-248) defines neither y nor beta_I; beta_I and y appear only in intro l.153-154 and networks l.385-386. Dangling target. Repair: define y and beta_I in def:geometry (half-line chart) or point to ss:net-kernel / eq:net-frame.
+- [CROSS-PART] prop:network-global (networks l.935-993) with M=1, x_1=0 gives Phi(zeta)<= -(r/2)log(1-zeta^2/(6pi^2)) for all zeta<pi sqrt6, every r; this is stronger than thm:global-bound (fermion l.1043-1058; intro l.94-100) -1/2 log(1-r zeta^2/(6pi^2)) on zeta<pi sqrt(6/r) for r>=2 (Bernoulli). Intro advertises the weaker form; cor:cubic and range pi sqrt(6/r) are artefacts. Repair: state thm:global-bound via r-fold factorisation (det(1-V^*V)=det(1-V_1^*V_1)^r, as in Step 3 of prop:network-global) or remark the relation.
+- NOTATION lem:net-canon (l.595-619): delta_k := delta_I(y_k) dilation and delta_{x_k} point masses in the same lemma; k index and k_sigma compression map in the same formula "delta_k o k_{s zeta_k} o delta_k^{-1} ... k=1..M".
+- NOTATION modular frame: \mathcal F V (fermion) vs \mathfrak M (networks l.389): same object two symbols. Unitary of thm:c-linear: Psi (uni l.432) vs \mathcal U (networks l.1149).
+- NOTATION U(s): one-particle product (networks l.969) vs Hilbert-space product of implementers (l.1118), same section.
+- NOTATION thm:two-corner-uniform proof l.1029: A_2, B_1 operators while A,B intervals of cor:vwz (l.1067); b operator (b_X, \hat b l.1010) and b>0 length (l.1067); D interval vs D^{(1)}.
+- NOTATION hat overload: Fourier (\hat f, \widehat\Ker), \widehat W_sigma, \widehat f/\widehat I transported, \hat b=b_X, \hat zeta_j rescaled, \widehat U(s).
+- NOTATION varsigma small parameter (networks l.1013) vs varsigma^M_t modular automorphism (fermion l.56).
+- DUPLICATION networks l.216-228 re-derives lem:moebius-vacuum(b),(c) (constant sign, invariance of omega).
+- STYLE/SCOPE networks l.1180-1189 long paragraph of what is not established; l.1110-1112.
+- networks l.418 "D^{(1)} ... of prop:gB-fermion" — defined in lem:fer-D1 (prop uses it). minor wrong target kind.
+optimality:
+- [SERIOUS NOTATION] opt l.78 "Let C denote complex conjugation on hh" while C is the interval (def:channel l.15-24, same section); also C_0, C in Duhamel.
+- [SERIOUS NOTATION] thm:all-channel "Let r=1" while T(tau):=sum_r tau_r a^*(f_r)a(f_r) (opt l.504-505, l.533-544 n_r, sum_{r,q}): r summation index vs component number in same theorem.
+- [SERIOUS NOTATION] \mathcal H := S_2(P hh, P^perp hh) (opt l.620) = glyph of \cH (Hilbert/Fock space; \cH_+ (x) \cH_- l.208 same section).
+- NOTATION one operator, four names: P_- G P_+ = b (prop:ff-infimum proof fermion l.946; networks lem:net-duhamel b:=P_-CP_+, C=G) = M := -P^perp C_0 P (opt lem:opt-duhamel(4), C_0:=-G) = -P_- Lie_{f_c} P_+ (fermion l.842 definition). And P:=P_+, P^perp:=P_- (opt l.616) second names for P_pm.
+- DUPLICATION Duhamel formula for G_s proved three times: thm:index-zero (fermion l.1002-1020), lem:net-duhamel (networks l.622-655), lem:opt-duhamel (opt l.629-671); also lem:fer-Gamma. Economy ~1.5 pp.
+- NOTATION g_Q defined twice: networks eq:net-gQ (kernel integral, r/4 Re int /nu) and opt eq:opt-gap (sup_tau (Tr tau delta)^2/(8V)); agreement (lem:net-legendre) never stated.
+- NOTATION theta grading automorphism (opt l.11) vs theta_fr (opt) same section; Upsilon_+, Upsilon_1 grading unitaries (opt l.209, 301) vs \Klein=Upsilon twist (prelim l.650); iota homomorphism (opt l.299) vs iota isometry (prelim l.1145, fermion l.901); \mathcal E partial-trace channel (opt l.304) vs extension class \mathcal E (uni); c(.) creation ops of BJL (opt l.186) vs central charge; Z skew (Ext, opt l.625) vs Z self-adjoint in C_qf (opt l.269); sans-serif B: chain (networks def:protocol) vs self-dual field (opt l.111); Psi UCP map (opt l.354); F(sigma) (opt l.650).
+- CLEAN/DEFENSIVE opt l.5-7 "Every comparison concerns the exact quantity -log F unless a second-order functional is named, and every inequality is labelled as a lower bound, an upper bound or an identity for the quantity it bounds." (internal review discipline, 6.2/6.4) -> delete.
+- DEFENSIVE opt l.73-76 "Only the leading order is two-sided: ... no lower bound ... is asserted. The bound ... is an upper bound on the optimum;" ; opt l.528-530 "Items (1) and (2) are lower bounds on the exact quantity ... not only quasi-free ones. Item (3) ... makes no statement about -log F." (repeats intro l.206-207).
+optimality (tail):
+- NOTATION sans-serif L_u:=Eu*E (opt l.839) vs sans-serif L(l) functional (fermion); G skew finite-rank (thm:UH) vs G generator / G~ covering group; pi projection-like op in lem:opt-Q proof vs pi rep / number pi; Y:=-lambda G+Z_e.
+- opt l.852-858 finite-configuration reduction reuses mu_ch of lem:moebius-ff: OK.
+- rem:theta-numerics vs intro l.221-225 (0.0143; 0.384+-0.003; single method; no proved direction): OK.
+outlook:
+- NOTATION thm:km proof (5): Phi(w), Psi(w) auxiliary functions -- Phi is THE main symbol (fidelity loss, def:Phi, Phi_A two paragraphs later). Replace by g_1(w), g_2(w).
+- NOTATION thm:km: sigma_s spectral measure of s^{-1}w_s (proof (4)) vs sigma_z(O) modular extension (A_eps, (5)) in the same theorem; sigma sign in conj:2d; mu spectral measure vs mu_s Moebius maps; z complex variable in (A_eps). Repair: nu_s for the measure.
+- STYLE outlook l.118-119 "Item (3) holds for every O; item (4) follows from the identity (1) and uses no variational formula." process comment -> delete or merge.
+- [NUM-REPORTING] rem:numerics(1) "0.083(2)" while the same item reports p free: 0.0810-0.0824 and p=2: 0.0782-0.0785. Uncertainty (2) does not cover the spread across the extrapolations it lists (AGENTS 5: uncertainty = spread across admissible fits). Repair: quote "0.083 with p=1; 0.078-0.083 over the tail laws tried" or state why p=2 is inadmissible.
+- rem:numerics(2) 0.0837(5) from 0.0841, 0.0833: consistent arithmetic (midpoint 0.0837, half-spread 0.0004 -> (5) rounded up OK).
+- rem:numerics(3) vs conj:2d/thm:two-chirality: limit exponent 2 consistent.
+- thm:km proof spot-checks (not re-derivation): (5) w=i eps/2 gives lambda^{-eps/2}: OK; e^x-1<=2x for x<=log2: OK; (4) int lambda^{-eps} dmu <= C^2 by lsc: OK.
+- intro vs outlook: thm:km, rem:km-recovery, conj:s2, conj:2d, conj:vwz, rem:numerics to be compared with intro l.230-293.
+LX check (rendered refs/LongoXu_1712.07283.pdf p.21,22,25 at 90 and 220 dpi; R7/png/lx*.png):
+- [MUST, FALSE LITERATURE CLAIM] prelim l.859 "the coefficient is printed as $6r$ in \cite[Thm.~4.1\,(4) and Thm.~4.2\,(1)]{LX}": in refs/ copy (arXiv:1712.07283v1) both Thm 4.1(4) p.22 and Thm 4.2(1) p.25 print \frac r6 (zoom R7/png/lx22zoom-22.png, lx25zoom-25.png); text extraction gives "r\n6", the likely origin of the misreading. Repair: delete "the coefficient is printed as 6r ... while the formula ... has the coefficient r/6, in agreement with" -> "with G_B((a,b))=r/6 log|b-a| ... in agreement with Def 3.17/Thm 3.18".
+- [MINOR] intro l.25 and prelim l.863 "conjecture ... \cite[Rem.~4.3, p.~25]{LX}": the conjecture is the unnumbered paragraph after Remark 4.3 (Rem 4.3 concerns topological entropy). Repair: "\cite[p.~25, after Rem.~4.3]{LX}".
+- Thm 3.18 p.21: S = r(G(I1)+G(I2)-G(I1 u I2)), G with 1/6 (Def 3.17): matches intro eq:intro-LX normalisation c=r. OK. Thm 4.2 p.25 finite-index subnets: OK.
+- bibitem LX cites Adv. Math. 337 (2018) without pages, locators refer to arXiv v1 pagination: say "page numbers refer to arXiv:1712.07283v1" (same for every arXiv-paginated source).
+CITATIONS (R7/extract.py -> R7/txt/*.txt per-page; R7/loc.sh; renders R7/png/):
+intro locators (20): LX Thm3.18 p21 OK; LX Thm4.2 p25 OK; LX Rem4.3 p25 MINOR (conjecture is the paragraph after Rem 4.3); FR p1 OK; FR Thm5.1 p15 OK; JP Thm1 p7 OK; JP Sec6 p24 OK; JRSWW Cor4.1 p16 OK; FHSW Thm1 p6 OK; FHSW eq(25) p6 OK; FHSW Sec4.2 (pdf p31) OK hsm example; Wies93a p83 OK (abstract defines hsm, Delta^{-it}N Delta^{it} in N for t>=0 = negative modular parameter, matches); Borchers II.9 p322 OK; VWZ eq(2.13)+Fig5 p12 OK (f2~0.070, c eta^2; exponents 2.0,1.9,1.7,1.2 verbatim in caption); VWZ Sec5 pp43-44 OK (Sec 5 starts printed p43); VWZ abstract/p6 not opened in detail; CW Thm4.4 p13 OK (ess. s.a. on D_fin, sum |a_n||n|^{3/2}<inf); CW Prop4.5 p14 OK (strong resolvent continuity in ||.||_{3/2}); CDIT Sec4 p22 OK; SW Sec IV p6 OK (fidelity section).
+others (systematic: every distinct locator of each source, >=40): LX Thm4.1(4) p22 -> "6r" claim FALSE; LX Def3.17 p21, Prop3.4 p12 OK; CW Lemma4.6 p14, Lemma4.1 p11, Def2.1 p6 OK; CDIT Prop2.3 p6 OK; VWZ eq(5.9) p47 OK, eq(1.3) p3 OK, Fig.24 is on printed p45 (cited "Sec.5, pp.43-44, Fig.24") MINOR; PS Def1.1 p3, Def1.2 p4, Lemma4.1 p21, Thm5.1 p25 OK; NF Lemma3.1 p5 OK; FHSW eq(8) p4, (16) p5, (21) p5 OK; Sion Cor3.3 p174 OK; Teschl (pdf=printed+12) Thm5.1 p123, Cor4.6 p116, Lemma4.5 p116, Lemma4.9 p117, Lemma6.36 p155, Thm3.7 p96, Lemma2.24 p80, (2.94) p79, (3.52) p97 all OK; BJL Thm2.1 p4, Prop2.4 p6, Cor2.5 p7, Lemma3.3 p10, Prop3.4 p10, Lemma4.10 p16, Prop5.3 p22, Cor5.4 p22, Thm7.1 p27 OK; AU Thm2(1),(3) p6 OK (rendered), Def2 p4 OK; CKLW Thm3.4 p19, (25) p18, Thm6.10 p54, Prop3.2 p17, (20) p17, (30),(31) p19 OK; BGL Lemma2.1 cited p15, statement is on arXiv p14 MINOR; BGL Thm2.3 p15 OK; Derez Thm28 p29, Thm30 p31, Thm31 p32, Thm43 p47, Sec7.3 p31, Sec10.1 p46 OK; CKL07 Thm1, Thm2 p7 OK; Jones EP7 pdf p21 OK; Araki76 (1.1) p809, (1.3),(1.6) p810 OK.
+BIBLIOGRAPHY: 26 items, all cited. Incomplete: Ahlfors (no publisher/edition/year), Kato (same), Jones (no URL/publisher), AU/CDIT/CW/CKL07/Derez/NF arXiv only (REFERENCES.md gives CDIT = AHP 22 (2021)), BGL/LX/FHSW volume without pages, CKL07 "arXiv:0705.3609v2 (2008)". Locators refer to arXiv pagination: state it. Uncited-but-used: none found; no citation for Bisognano-Wichmann / Petz original / Kubo-Mori -> grep pending.
+NUMBERS: R7/kernel_check.py -> R7/kernel_check.out ALL PASS (Lambda(0)=1/(12pi^2) from series, series=closed form (5.11) at 5 points <1e-42, Fourier rep at 3 points <1e-43 (quadosc; first run with plain quad gave 1e-8, method error), bounds (c) on 399-point grid: 0 violations; 2/(3pi^2)=0.06754745576; 1/(12pi^2)=0.00844343197; pi sqrt6=7.695298981).

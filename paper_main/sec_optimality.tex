@@ -1,0 +1,884 @@
+\section{Optimality of the compression}\label{sec:optimality}
+
+This section compares the zero-collar compression with other recovery maps of the
+$r$-component free fermion $\cF_r$ (so $c=r$), with the geometry of \cref{def:geometry} and the
+vacuum $\omega$.
+
+\subsection{Recovery channels and the Petz map}\label{ss:opt-petz}
+
+Write $\theta$ for the grading automorphism of $\cF_r(K)$, $\theta(a(f))=-a(f)$.
+
+\begin{definition}\label{def:channel}
+A \emph{recovery channel} is a linear, completely positive, unital, normal and even
+($\alpha\circ\theta=\theta\circ\alpha$) map $\alpha\colon\cF_r(BC)\to\cF_r(B)$ for which there is a
+normal state $\omega^\alpha$ of $\cF_r(I)$ with
+\begin{equation}\label{eq:opt-recovered}
+ \omega^\alpha(xy)=\omega\bigl(x\,\alpha(y)\bigr),\qquad x\in\cF_r(A),\ y\in\cF_r(BC).
+\end{equation}
+$\omega^\alpha$ is the \emph{recovered state}, and the \emph{optimal recovery error} of the
+configuration is $\Phiopt:=\inf_\alpha\bigl[-\log\Fid(\omega,\omega^\alpha)\bigr]$, the fidelity
+taken on $\cF_r(I)$ and the infimum over all recovery channels. In the half-line chart we write
+$\Phiopt(\zcr)$ for the configuration $A=(-\infty,0)$, $B=(0,\lBC/(1+\zcr))$,
+$C=(\lBC/(1+\zcr),\lBC)$, whose cross ratio is $\zcr$.
+\end{definition}
+
+The state $\omega^\alpha$ is unique if it exists: elements of $\cF_r(A)$ and of $\cF_r(BC)$
+commute or anticommute according to their parities, so the linear span of the products $xy$ is a
+unital $*$-algebra; it contains $a(f)$ for every $f\in\hh_I=\hh_A\oplus\hh_{BC}$ and is therefore
+$\sigma$-weakly dense in $\cF_r(I)$, and two normal states that agree on it coincide. Because
+$\alpha$ is even, $\alpha(y)$ has the parity of $y$, so the right side of \eqref{eq:opt-recovered}
+respects the same commutation signs as the left side.
+
+\begin{proposition}\label{prop:petz-not-optimal}
+Let $\alpha_s$ $(s\ge\sstar)$ be the normal $*$-isomorphism of \cref{thm:normal}, $\alpha^{\rm P}$
+the Petz map and $\alpha^{\rm P}_t$ $(t\in\RR)$ the rotated Petz maps of $\cF_r(B)\subset\cF_r(BC)$
+(\cref{prop:petz-borchers}).
+\begin{enumerate}
+\item For every $s\ge\sstar$ the restriction $\alpha_s|_{\cF_r(BC)}$ is a recovery channel with
+ recovered state $\omega\circ\alpha_s$, and $-\log\Fid(\omega,\omega\circ\alpha_s)=\Phi(\zeta)$ with
+ $\zeta$ as in \eqref{eq:zeta}. The compression ($s=\sstar$) has error $\Phi(\zcr)$, the Petz map
+ has error $\Phi(2\zcr)$, the rotated Petz map $\alpha^{\rm P}_t$ has error $\Phi(\zcr(1+e^{2\pi t}))$, and
+ $\Phiopt\le\Phi(\zcr)\le\Phi(\zcr(1+e^{2\pi t}))$ for every $t\in\RR$.
+\item As $\zcr\to0$: $\Phi(\zcr)=\ftwo\zcr^2(1+o(1))$ and $\Phi(2\zcr)=4\ftwo\zcr^2(1+o(1))$, with
+ $\ftwo=c/(12\pi^2)$; hence $\Phi(2\zcr)/\Phi(\zcr)\to4$.
+\item For every $r\ge1$ and $0\le\zcr<\pi\sqrt6$: $\Phi(\zcr)\le-\frac r2\log\bigl(1-\zcr^2/(6\pi^2)\bigr)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) By \cref{thm:normal}, $\alpha_s$ is a normal $*$-isomorphism of $\cF_r(I)$ onto
+$\cF_r(I_s)$ which preserves parity and acts on generators by $a(f)\mapsto a(\Wpush{k_s}f)$. Since
+$k_s$ is the identity on $A$, $\alpha_s$ fixes $a(f)$ for $f\in\hh_A$ and hence, by normality,
+every element of $\cF_r(A)$. Since $k_s(BC)=(0,\lBC/(1+s))\subseteq B$ for $s\ge\sstar$, the
+restriction $\alpha_s|_{\cF_r(BC)}$ maps into $\cF_r(B)$; a unital normal $*$-homomorphism is
+completely positive, and $\alpha_s$ is even. For $x\in\cF_r(A)$, $y\in\cF_r(BC)$ we have
+$\omega(\alpha_s(xy))=\omega(x\,\alpha_s(y))$, so $\omega\circ\alpha_s$ satisfies
+\eqref{eq:opt-recovered}, and its error is $\Phi(\zeta)$ by \cref{def:Phi,lem:moebius-ff}. By
+\cref{prop:petz-borchers}, $\alpha^{\rm P}$ and $\alpha^{\rm P}_t$ coincide on $\cF_r(BC)$ with
+$\alpha_{2\sstar}$ and $\alpha_{s_t}$, $s_t=\sstar(1+e^{2\pi t})$; both normal maps agree on the
+generators $a(f)$, $f\in\hh_{BC}$. By \cref{lem:cross-ratio}, $\zeta=\zcr$ at $s=\sstar$, and $\zeta$
+is linear in $s$, so $\zeta=2\zcr$ at $s=2\sstar$ and $\zeta=\zcr(1+e^{2\pi t})$ at $s=s_t$. The
+inequalities follow from the definition of $\Phiopt$ and from \cref{prop:monotone}, since
+$\zcr(1+e^{2\pi t})>\zcr$.
+
+(2) \Cref{thm:A} gives $\Phi(\zeta)/\zeta^2\to\ftwo$ as $\zeta\to0$; evaluate at $\zeta=\zcr$ and
+$\zeta=2\zcr$. Both asymptotic statements are two-sided, so the ratio of the two exact errors
+converges to $4$.
+
+(3) This is \cref{thm:global-bound} at $\zeta=\zcr$.
+\end{proof}
+
+A rate is available only for the upper bound (item (3) and \cref{cor:cubic}). Whether the compression is optimal is the subject of
+\cref{ss:opt-quasifree,ss:opt-exact}.
+
+Two tools are used repeatedly below. Let $\mathsf K$ denote complex conjugation on
+$\hh=L^2(\RR;\CC^r)$; with the Fourier convention of \cref{def:fermion},
+$\widehat{\mathsf Kf}(p)=\overline{\hat f(-p)}$, so $\mathsf K\Pp\mathsf K=\Pm$.
+
+\begin{lemma}\label{lem:opt-generic}
+Let $K\subset\RR$ be a nonempty open interval. A function $f\in\Pp\hh$ or $f\in\Pm\hh$ that
+vanishes almost everywhere on $K$ is zero. Consequently, for every open set $\mathcal X\subseteq\RR$ such
+that $\mathcal X$ and $\RR\setminus\overline{\mathcal X}$ both contain an open interval,
+$\hh_{\mathcal X}\cap\Pp\hh=\hh_{\mathcal X}\cap\Pm\hh=\hh_{\mathcal X}^\perp\cap\Pp\hh=\hh_{\mathcal X}^\perp\cap\Pm\hh=\{0\}$.
+\end{lemma}
+
+\begin{proof}
+It suffices to treat one component and $f\in\Pp\hh$; the case $\Pm$ follows by applying $\mathsf K$.
+Thus $\hat f(p)=0$ for $p>0$. For $\operatorname{Im}w>0$ the function
+$h_w(x)=(x-w)^{-1}$ satisfies $h_w(x)=i\int_0^\infty e^{iqw}e^{-iqx}\,dq$, so
+$\hat h_w(p)=2\pi i\,e^{-ipw}\one_{(-\infty,0)}(p)$; for $\operatorname{Im}w<0$ likewise
+$\hat h_w(p)=-2\pi i\,e^{-ipw}\one_{(0,\infty)}(p)$. By Plancherel,
+$\int f(x)h_w(x)\,dx=(2\pi)^{-1}\int\hat f(p)\hat h_w(-p)\,dp$, whence the Cauchy integral
+$G(w):=(2\pi i)^{-1}\int_\RR f(x)(x-w)^{-1}dx$ vanishes for $\operatorname{Im}w>0$ and equals
+$-(2\pi)^{-1}\int_{-\infty}^0\hat f(p)e^{ipw}\,dp$ for $\operatorname{Im}w<0$. If $f=0$ a.e.\ on
+$K$, then $G(w)=(2\pi i)^{-1}\int_{\RR\setminus K}f(x)(x-w)^{-1}dx$ is holomorphic on the
+connected open set $\CC\setminus(\RR\setminus K)$ (differentiate under the integral; for $w$ in a
+compact subset the integrand is dominated by a multiple of $\abs{f(x)}(1+\abs x)^{-1}\in L^1$).
+It vanishes on the upper half-plane, hence everywhere. For fixed $y>0$ the function
+$x\mapsto G(x-iy)$ has Fourier transform $-\hat f(p)e^{py}\one_{(-\infty,0)}(p)$, which therefore
+vanishes; so $\hat f=0$ and $f=0$. The four intersections vanish because $\mathcal X$ and
+$\RR\setminus\overline{\mathcal X}$ contain open intervals.
+\end{proof}
+
+\emph{Self-dual form.} Let $\mathfrak k$ be a closed subspace of $L^2(\RR;\CC^m)$ with
+$\mathsf K\mathfrak k=\mathfrak k$, and let $P$ be a projection on $L^2(\RR;\CC^m)$; consider the Fock
+representation of $\mathrm{CAR}(L^2(\RR;\CC^m))$ with vacuum $\Omega$ and
+$\ip{\Omega}{a^*(f)a(g)\Omega}=\ip g{Pf}$. On $\mathfrak K:=L^2(\RR;\CC^m)^{\oplus2}$ put
+$\Gamma_{\rm sd}(f\oplus g):=\mathsf Kg\oplus\mathsf Kf$, $\mathsf B(f\oplus g):=a(f)+a^*(\mathsf Kg)$ and
+$P_{\rm sd}:=(\one-P)\oplus\mathsf KP\mathsf K$. Then $\mathsf B$ is antilinear,
+$\mathsf B(F)^*=\mathsf B(\Gamma_{\rm sd} F)$, $\{\mathsf B(F),\mathsf B(G)^*\}=\ip FG$,
+$\Gamma_{\rm sd} P_{\rm sd}\Gamma_{\rm sd}=\one-P_{\rm sd}$, and
+$\norm{\mathsf B(F)\Omega}^2=\norm{Pf}^2+\norm{(\one-P)\mathsf Kg}^2=\norm{(\one-P_{\rm sd})F}^2$. Hence the
+representation is the Fock representation of the self-dual CAR algebra of $(\mathfrak K,\Gamma_{\rm sd})$
+with basis projection $P_{\rm sd}$ in the sense of \cite[Sec.~2]{BJL}, with
+$\mathsf B(F)\Omega=P_{\rm sd}\Gamma_{\rm sd} F$. The subspace $\mathfrak q:=\mathfrak k\oplus\mathfrak k$ is
+$\Gamma_{\rm sd}$-invariant, $\mathsf M(\mathfrak q):=\{\mathsf B(F):F\in\mathfrak q\}''=\mathrm{CAR}(\mathfrak k)''$, and the
+one-particle space $\mathfrak p:=P_{\rm sd}\mathfrak K$ consists of the vectors
+$a(f)\Omega+a^*(g)\Omega$. Since $P_{\rm sd}$ is block diagonal,
+$\mathfrak p=(\one-P)L^2\oplus\mathsf K(PL^2)$, and the pair $(\mathfrak p,\mathfrak q)$ is in generic
+position (all four intersections of $\mathfrak p,\mathfrak p^\perp$ with
+$\mathfrak q,\mathfrak q^\perp$ vanish) as soon as $PL^2$ and $(\one-P)L^2$ meet $\mathfrak k$ and
+$\mathfrak k^\perp$ only in $0$. For $P=\Pp$ (or $P=\Pp\oplus\Pm$ on two components) and
+$\mathfrak k=\hh_{\mathcal X}$ this holds by \cref{lem:opt-generic}. Then $\Omega$ is cyclic and separating
+for $\mathsf M(\mathfrak q)$ \cite[Lemma~3.3 and Prop.~3.4, p.~10]{BJL} (Lemma~3.3 turns the vanishing intersections into the density conditions of Prop.~3.4), and the following hold
+\cite[Lemma~4.10, p.~16; Prop.~5.3, p.~22; Cor.~5.4, pp.~22--23]{BJL}: the Tomita operator $S$ of
+$(\mathsf M(\mathfrak q),\Omega)$, its modular operator and its modular conjugation leave every
+$n$-particle subspace invariant (for $\xi\in D(S)$ the $n$-particle component of $\xi$ lies in
+$D(S)$ and $S$ commutes with taking it); $D(S)\cap\mathfrak p=P_{\rm sd}\mathfrak q$ with
+$S(P_{\rm sd}F)=P_{\rm sd}\Gamma_{\rm sd} F$ for $F\in\mathfrak q$; and on $n$-particle vectors
+$\Delta(p_1\wedge\dots\wedge p_n)=\Delta_{\mathfrak p}p_1\wedge\dots\wedge\Delta_{\mathfrak p}p_n$,
+$J(p_1\wedge\dots\wedge p_n)=J_{\mathfrak p}p_n\wedge\dots\wedge J_{\mathfrak p}p_1$, where
+$\Delta_{\mathfrak p}$, $J_{\mathfrak p}$ are the polar parts of $S|_{\mathfrak p}$.
+
+For an inclusion $\cN\subset\cM$ of von Neumann algebras with a common cyclic and separating
+vector $\Omega$, the isometry of \cite[eq.~(16), p.~5]{FHSW} is the identity, and the rotated
+Petz map \cite[eq.~(25), p.~6]{FHSW} of the vector state of $\Omega$ is
+\begin{equation}\label{eq:opt-rotated}
+ \alpha^{\rm P}_t(y)=U^{\rm P}_t\,y\,(U^{\rm P}_t)^*,\qquad U^{\rm P}_t:=\Delta_\cN^{-it}J_\cN J_\cM\Delta_\cM^{it},\qquad
+ y\in\cM,\ t\in\RR .
+\end{equation}
+
+\emph{The massless Dirac fermion.} On the Fock space of $\mathrm{CAR}(\hh\oplus\hh)$, $r=1$, with
+vacuum $\Omega_{\rm D}$ of symbol $\Pp\oplus\Pm$ (right- and left-moving components), put
+$\cF_{\rm D}(\diamond_{\mathcal X}):=\{a(f\oplus g):f,g\in\hh_{\mathcal X}\}''$ for an open interval $\mathcal X$ of the time-zero
+line, $\diamond_{\mathcal X}$ its double cone, and $\omega_{\rm D}$ the vector state of $\Omega_{\rm D}$. Its
+rotated Petz maps $\alpha^{\rm D}_t$ are those of $\cF_{\rm D}(\diamond_B)\subset\cF_{\rm
+D}(\diamond_{BC})$, and recovery channels, recovered states and errors are defined as in
+\cref{def:channel} with $\cF_r(K)$ replaced by $\cF_{\rm D}(\diamond_K)$.
+
+\begin{theorem}\label{thm:two-chirality}
+Let $\Phi$ be the recovery error of \cref{def:Phi} for $r=1$, and let $\zcr$ be the cross ratio of
+the finite configuration $A,B,C$.
+\begin{enumerate}
+\item (One chirality.) For every $t\in\RR$ the rotated Petz map $\alpha^{\rm P}_t$ of
+ $\cF_1(B)\subset\cF_1(BC)$ is a recovery channel with
+ $-\log\Fid(\omega,\omega^{\alpha^{\rm P}_t})=\Phi(\zcr(1+e^{2\pi t}))$. This function of $t$ is
+ nondecreasing and bounded below by $\Phi(\zcr)$, the error of the compression.
+\item (Dirac fermion.) For every $t\in\RR$, $\alpha^{\rm D}_t$ is a recovery channel of the Dirac
+ fermion, and
+ \begin{equation}\label{eq:opt-two-chirality}
+  -\log\Fid\bigl(\omega_{\rm D},\omega_{\rm D}^{\alpha^{\rm D}_t}\bigr)
+  =\Phi\bigl(\zcr(1+e^{2\pi t})\bigr)+\Phi\bigl(\zcr(1+e^{-2\pi t})\bigr).
+ \end{equation}
+ The right side is even in $t$ and equals $2\Phi(2\zcr)$ at $t=0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) This is \cref{prop:petz-not-optimal}(1); the function is nondecreasing because
+$\zcr(1+e^{2\pi t})$ increases in $t$ and $\Phi$ is nondecreasing (\cref{prop:monotone}).
+
+(2) \emph{Step 1: one-particle form.} For a projection $P$ on $L^2(\RR;\CC^m)$ and the Fock
+representation with vacuum symbol $P$, write $\beta^P_t$ for the rotated Petz map
+\eqref{eq:opt-rotated} of $\mathrm{CAR}(\hh_B)''\subset\mathrm{CAR}(\hh_{BC})''$. Apply the
+self-dual form with $\mathfrak k=\hh_{\mathcal X}$, $\mathcal X\in\{B,BC\}$. By the quoted results of \cite{BJL},
+$\Delta_{\mathcal X}^{it}$ acts on $n$-particle vectors as the $n$-fold wedge power of
+$\Delta_{\mathfrak p,{\mathcal X}}^{it}$, and $J_{\mathcal X}$ as that of $J_{\mathfrak p,{\mathcal X}}$ followed by reversal of the
+order; in $U^{\rm P}_t$ the two reversals cancel, so $U^{\rm P}_t\Omega=\Omega$ and $U^{\rm P}_t$ acts on $n$-particle
+vectors as the wedge power of the unitary
+$v_t:=\Delta_{\mathfrak p,B}^{-it}J_{\mathfrak p,B}J_{\mathfrak p,BC}\Delta_{\mathfrak p,BC}^{it}$
+of $\mathfrak p$. With $\tilde v_t:=v_t\oplus\Gamma_{\rm sd} v_t\Gamma_{\rm sd}$ on
+$\mathfrak K=\mathfrak p\oplus\Gamma_{\rm sd}\mathfrak p$, which commutes with $\Gamma_{\rm sd}$ and $P_{\rm sd}$, and
+$\mathsf B(F)=c(P_{\rm sd}\Gamma_{\rm sd} F)^*+c(P_{\rm sd}F)$ in terms of the creation and annihilation
+operators of \cite[p.~5]{BJL}, we obtain $U^{\rm P}_t\mathsf B(F)(U^{\rm P}_t)^*=\mathsf B(\tilde v_tF)$. For the
+Dirac data ($m=2$, $P=\Pp\oplus\Pm$) the operators $P_{\rm sd}$, $\Gamma_{\rm sd}$ and $\mathfrak q$ are
+block diagonal for the splitting into the two components; hence so are the graph
+$\{(P_{\rm sd}F,P_{\rm sd}\Gamma_{\rm sd} F):F\in\mathfrak q\}$ of $S_{\mathcal X}|_{\mathfrak p}$, its polar parts, and
+$\tilde v_t$, whose two blocks are the operators obtained in the same way from $(\Pp,\hh_{\mathcal X})$ and
+from $(\Pm,\hh_{\mathcal X})$. Therefore, if $\beta^{\Pp}_t(a(f))=a(w_+f)$ and $\beta^{\Pm}_t(a(g))=a(w_-g)$
+for $f,g\in\hh_{BC}$, then $\alpha^{\rm D}_t(a(f\oplus g))=a(w_+f\oplus w_-g)$.
+
+\emph{Step 2: the two blocks.} By \cref{prop:petz-borchers,thm:normal}, $\beta^{\Pp}_t=\alpha^{\rm P}_t$
+acts by $w_+=\Wpush{k_{s_t}}$, $s_t=\sstar(1+e^{2\pi t})$. The map $a(g)\mapsto a(\mathsf Kg)$ extends to
+an antilinear $*$-automorphism $\tau$ of $\mathrm{CAR}(\hh)$, and the quasi-free formula of
+\cref{def:fermion} with $\ip{\mathsf Kg}{\Pp\mathsf Kf}=\overline{\ip g{\Pm f}}$ gives
+$\omega_{\Pp}\circ\tau=\overline{\omega_{\Pm}}$. Hence $\widehat{\mathsf K}(x\Omega_{\Pm}):=\tau(x)\Omega_{\Pp}$
+defines an antiunitary $\widehat{\mathsf K}$ between the two Fock spaces (isometric because
+$\norm{\tau(x)\Omega_{\Pp}}^2=\overline{\omega_{\Pm}(x^*x)}$, onto by cyclicity), with
+$\widehat{\mathsf K}x\widehat{\mathsf K}^*=\tau(x)$; it maps $\mathrm{CAR}(\hh_{\mathcal X})''$ onto $\mathrm{CAR}(\hh_{\mathcal X})''$. Conjugation
+by an antiunitary preserving the vacuum transforms Tomita operators into Tomita operators, so
+$\Delta^{it}\mapsto\Delta^{-it}$ and $J\mapsto J$, whence
+$\beta^{\Pm}_t=\tau^{-1}\circ\beta^{\Pp}_{-t}\circ\tau$ and $w_-=\mathsf K\Wpush{k_{s_{-t}}}\mathsf K=\Wpush{k_{s_{-t}}}$.
+
+\emph{Step 3: the recovered state.} By \cite[Prop.~2.4, p.~6, and Cor.~2.5, p.~7]{BJL} the Dirac Fock space
+is $\cH_+\otimes\cH_-$, the Fock spaces of the symbols $\Pp$ and $\Pm$, with
+$a(f\oplus g)=a(f)\otimes\one+\Upsilon_+\otimes a(g)$, $\Upsilon_+$ the grading unitary of
+$\cH_+$, and $\Omega_{\rm D}=\Omega_+\otimes\Omega_-$. Let $\varphi_+:=\omega_+\circ\alpha_{s_t}$ on
+$\cF_1(I)$ (\cref{thm:normal}) and $\varphi_-:=\overline{\omega_+\circ\alpha_{s_{-t}}\circ\tau}$ on
+$\mathrm{CAR}(\hh_I)''\subset B(\cH_-)$; if $\eta$ is a vector representative of
+$\omega_+\circ\alpha_{s_{-t}}$, then $\widehat{\mathsf K}^*\eta$ represents $\varphi_-$. Both states are even.
+For vector representatives $\xi_\pm$ of $\varphi_\pm$ the vector state $\varphi$ of
+$\xi_+\otimes\xi_-$ satisfies $\varphi(x_+x_-)=\varphi_+(x_+)\varphi_-(x_-)$ for $x_\pm$ in the two
+component algebras (the factor $\Upsilon_+$ only appears with odd $x_-$, where both sides vanish).
+For $x=x_+x_-\in\cF_{\rm D}(\diamond_A)$ and $y=y_+y_-\in\cF_{\rm D}(\diamond_{BC})$ with homogeneous
+factors, Step~1 and the product form of $\omega_{\rm D}$ give
+$\omega_{\rm D}(x\alpha^{\rm D}_t(y))=\epsilon\,\omega_+(x_+\alpha_{s_t}(y_+))\,
+\omega_-(x_-\tau^{-1}\alpha_{s_{-t}}\tau(y_-))=\epsilon\,\varphi_+(x_+y_+)\varphi_-(x_-y_-)
+=\varphi(xy)$ with the same sign $\epsilon=(-1)^{\abs{x_-}\abs{y_+}}$ on both sides. Such products
+span a $\sigma$-weakly dense $*$-algebra, so $\varphi=\omega_{\rm D}^{\alpha^{\rm D}_t}$, and
+$\alpha^{\rm D}_t=\Ad U^{\rm P}_t$ is a recovery channel (it maps into $\cF_{\rm D}(\diamond_B)$ because
+$s_{\pm t}\ge\sstar$).
+
+\emph{Step 4: factorisation of the fidelity.} By \cite[Thm.~2(3), p.~6]{AU}, $\Fid(\omega_{\rm
+D},\varphi)\ge\abs{\ip{\Omega_+\otimes\Omega_-}{\eta_+\otimes\eta_-}}$ for all vector
+representatives $\eta_\pm$ of $\varphi_\pm$, and the supremum of the right side is
+$\Fid(\omega_+,\varphi_+)\Fid(\omega_-,\varphi_-)$. Conversely, for even positive invertible
+$x_\pm$ the product $x=x_+x_-$ is positive invertible with $x^{-1}=x_+^{-1}x_-^{-1}$, and
+\cite[Thm.~2(1)]{AU} gives $\Fid(\omega_{\rm D},\varphi)\le\prod_\pm
+(\omega_\pm(x_\pm)\varphi_\pm(x_\pm^{-1}))^{1/2}$. The infimum over even $x_\pm$ is the infimum over
+all positive invertible $x_\pm$: the even part $y_{\rm e}=\frac12(y+\theta(y))$ of a positive
+invertible $y$ is positive invertible, $\omega_\pm(y_{\rm e})=\omega_\pm(y)$, and operator convexity
+of $y\mapsto y^{-1}$ gives $\varphi_\pm(y_{\rm e}^{-1})\le\varphi_\pm(y^{-1})$. Hence
+$\Fid(\omega_{\rm D},\varphi)=\Fid(\omega_+,\varphi_+)\Fid(\omega_-,\varphi_-)$. The first factor is
+$e^{-\Phi(\zcr(1+e^{2\pi t}))}$ by (1). Since $\widehat{\mathsf K}^*$ maps the vector representatives of
+$\omega_+$ and $\omega_+\circ\alpha_{s_{-t}}$ onto those of $\omega_-$ and $\varphi_-$ and
+$\abs{\ip{\widehat{\mathsf K}^*\xi}{\widehat{\mathsf K}^*\eta}}=\abs{\ip\xi\eta}$, the second factor is
+$e^{-\Phi(\zcr(1+e^{-2\pi t}))}$. This proves \eqref{eq:opt-two-chirality}; evenness is the
+interchange of the two terms.
+\end{proof}
+
+Whether the right side of \eqref{eq:opt-two-chirality} is minimal at $t=0$ for every $\zcr$ is
+not settled here. The twirled Petz map of \cite[eq.~(1.3), p.~3]{VWZ} contains the density matrices
+through the powers $\rho^{\pm i\lambda/2}$, so its parameter $\lambda$ corresponds to $2t$ up to a sign
+fixed by the identification of $\Delta^{it}$ with $\rho^{it}$; for the Dirac fermion the sign is
+immaterial because \eqref{eq:opt-two-chirality} is even in $t$.
+
+\subsection{Reduction to quasi-free channels}\label{ss:opt-quasifree}
+
+For the rest of this section $r=1$, $\omega$ is the vacuum of the chiral fermion and, for
+$\mathcal X,\mathcal Y\subset\RR$ measurable, $Q_{\mathcal X\mathcal Y}:=E_{\mathcal X}\Pp E_{\mathcal Y}|_{\hh_{\mathcal Y}}:\hh_{\mathcal Y}\to\hh_{\mathcal X}$, so that $\QK{\mathcal X}=Q_{\mathcal X\mathcal X}$.
+For a Hilbert space $\mathfrak k$ and $0\le Q\le\one$ on $\mathfrak k$, $\omega_Q$ is the
+gauge-invariant quasi-free state on $\mathrm{CAR}(\mathfrak k)$ with symbol $Q$ (\cref{def:fermion}).
+Let $\mathfrak k_1,\mathfrak k_2$ be finite-dimensional. A \emph{gauge-invariant quasi-free channel
+with data $(X,Y)$}, where $X:\mathfrak k_1\to\mathfrak k_2$ is linear and $Y=Y^*$ on $\mathfrak k_2$,
+is a linear, unital, completely positive, even map
+$\alpha:\mathrm{CAR}(\mathfrak k_2)\to\mathrm{CAR}(\mathfrak k_1)$ with
+$\omega_Q\circ\alpha=\omega_{XQX^*+Y}$ for every $0\le Q\le\one$ on $\mathfrak k_1$.
+
+\begin{proposition}\label{prop:qf-channels}
+\begin{enumerate}
+\item For finite-dimensional $\mathfrak k_1,\mathfrak k_2$, a gauge-invariant quasi-free channel
+with data $(X,Y)$ exists if and only if $Y\ge0$ and $XX^*+Y\le\one$.
+\item Let $\hh_B,\hh_{BC}$ be Hilbert spaces, $0\le R\le\one$ on $\hh_B$, and
+\begin{equation}\label{eq:opt-Cqf}
+\begin{split}
+\Cqf(R):=\{(X,Z):{}&X\in B(\hh_B,\hh_{BC}),\ Z=Z^*\in B(\hh_{BC}),\\
+&XRX^*\le Z\le\one-X(\one-R)X^*\}.
+\end{split}
+\end{equation}
+Then $(X,Z)\in\Cqf(R)$ if and only if $Z=XRX^*+Y$ with $Y\ge0$ and $XX^*+Y\le\one$, and $\Cqf(R)$
+is convex. We write $\Cqf:=\Cqf(\QK B)$.
+\item For $(X,Z)\in\Cqf$ the operator
+\begin{equation}\label{eq:opt-Qrec}
+Q_{\rm rec}(X,Z):=\begin{pmatrix}Q_{AA}&Q_{AB}X^*\\XQ_{BA}&Z\end{pmatrix}
+\quad\text{on }\hh_A\oplus\hh_{BC}
+\end{equation}
+satisfies $0\le Q_{\rm rec}(X,Z)\le\one$, and $(X,Z)\mapsto Q_{\rm rec}(X,Z)$ is affine.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) \emph{Necessity.} For a state $\psi$ on $\mathrm{CAR}(\mathfrak k)$ with two-point function
+$\psi(a^*(f)a(g))=\ip g{Q_\psi f}$ one has $\ip g{Q_\psi g}=\psi(a^*(g)a(g))\ge0$ and
+$\norm g^2-\ip g{Q_\psi g}=\psi(a(g)a^*(g))\ge0$, so $0\le Q_\psi\le\one$. Since $\alpha$ is
+positive and unital, $\omega_0\circ\alpha=\omega_Y$ and $\omega_{\one}\circ\alpha=\omega_{XX^*+Y}$
+are states, whence $Y\ge0$ and $XX^*+Y\le\one$.
+
+\emph{Sufficiency.} Put $P:=\one-XX^*$; by hypothesis $0\le Y\le P$. If $Pg=0$ then
+$\ip g{Yg}\le\ip g{Pg}=0$, so $\Ker P\subset\Ker Y$ and $\Ran Y\subset\Ran P$. Let
+$\mathfrak k_E:=\mathfrak k_2$, let $P^{-1/2}$ denote the inverse of $P^{1/2}$ on $\Ran P$
+(extended by $0$ on $\Ker P$), and put $Q_E:=P^{-1/2}YP^{-1/2}$. Then $P^{1/2}Q_EP^{1/2}=Y$, and
+$\ip h{Q_Eh}=\ip k{Yk}\le\ip k{Pk}\le\norm h^2$ for $k=P^{-1/2}h$, so $0\le Q_E\le\one$. The map
+$\mathsf W^*g:=X^*g\oplus P^{1/2}g$ from $\mathfrak k_2$ to $\mathfrak k_1\oplus\mathfrak k_E$ is isometric,
+because $\norm{X^*g}^2+\norm{P^{1/2}g}^2=\ip g{(XX^*+P)g}=\norm g^2$. Hence $a(g)\mapsto a(\mathsf W^*g)$
+satisfies the canonical anticommutation relations and extends to a unital even $*$-homomorphism
+$\iota:\mathrm{CAR}(\mathfrak k_2)\to\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)$. In finite
+dimensions $\mathrm{CAR}(\mathfrak k_1\oplus\mathfrak k_E)=B(\Fock(\mathfrak k_1)\otimes
+\Fock(\mathfrak k_E))$ through $a(f\oplus e)\mapsto a(f)\otimes\one+\Upsilon_1\otimes a(e)$,
+$\Upsilon_1$ the grading unitary of $\Fock(\mathfrak k_1)$. Let $\rho_E$ be the density matrix of
+$\omega_{Q_E}$, which commutes with the grading of $\Fock(\mathfrak k_E)$, and let
+$\mathcal E(w):=\Tr_{E}[(\one\otimes\rho_E)w]$, a unital completely positive map onto
+$B(\Fock(\mathfrak k_1))=\mathrm{CAR}(\mathfrak k_1)$ which commutes with the gradings. Put
+$\alpha:=\mathcal E\circ\iota$; it is linear, unital, completely positive and even. For a monomial
+$w=x(\Upsilon_1^k\otimes y)$ with $x\in\mathrm{CAR}(\mathfrak k_1)\otimes\one$ and $y$ homogeneous,
+$(\omega_Q\otimes\omega_{Q_E})(w)$ vanishes for odd $y$ and equals $\omega_Q(x\Upsilon_1^k)
+\omega_{Q_E}(y)$ otherwise; by the Wick formula of \cref{def:fermion} for the block-diagonal
+symbol $Q\oplus Q_E$ (whose determinants factorise), $\omega_Q\otimes\omega_{Q_E}=\omega_{Q\oplus
+Q_E}$ on monomials in the $a(f\oplus e)$, hence everywhere. Since $\iota$ maps a monomial in the
+$a^\#(g)$ to the same monomial in the $a^\#(\mathsf W^*g)$, $\omega_{Q\oplus Q_E}\circ\iota$ is the
+gauge-invariant quasi-free state with symbol $\mathsf W(Q\oplus Q_E)\mathsf W^*=XQX^*+P^{1/2}Q_EP^{1/2}=XQX^*+Y$. As
+$\omega_Q\circ\mathcal E=\omega_Q\otimes\omega_{Q_E}$, this is $\omega_Q\circ\alpha=\omega_{XQX^*+Y}$.
+
+(2) Put $Y:=Z-XRX^*$. Then $Y\ge0$ is $Z\ge XRX^*$, and $XX^*+Y\le\one$ is
+$Z\le\one-XX^*+XRX^*=\one-X(\one-R)X^*$. For $X_t=(1-t)X_0+tX_1$, $t\in[0,1]$, and $R'\ge0$,
+\[
+(1-t)X_0R'X_0^*+tX_1R'X_1^*-X_tR'X_t^*=t(1-t)(X_0-X_1)R'(X_0-X_1)^*\ge0 ,
+\]
+so $X\mapsto XR'X^*$ is operator convex for $R'\in\{R,\one-R\}$. If $(X_j,Z_j)\in\Cqf(R)$ and
+$Z_t=(1-t)Z_0+tZ_1$, then $X_tRX_t^*\le(1-t)X_0RX_0^*+tX_1RX_1^*\le Z_t$, and in the same way
+$Z_t\le\one-X_t(\one-R)X_t^*$.
+
+(3) Affinity is read off from \eqref{eq:opt-Qrec}. With $Y=Z-X\QK BX^*$ and
+$T:=\one_{\hh_A}\oplus X$, block multiplication gives $Q_{\rm rec}(X,Z)=T\QK{AB}T^*+(0\oplus Y)$,
+where $\QK{AB}=\bigl(\begin{smallmatrix}Q_{AA}&Q_{AB}\\Q_{BA}&Q_{BB}\end{smallmatrix}\bigr)$, and
+$\one-Q_{\rm rec}(X,Z)=T(\one-\QK{AB})T^*+(0\oplus(\one-XX^*-Y))$ because
+$TT^*=\one\oplus XX^*$. Both right sides are $\ge0$ by (2) and $0\le\QK{AB}\le\one$.
+\end{proof}
+
+
+For a recovery channel $\alpha$ the \emph{recovered symbol} $Q^\alpha$ is the operator on
+$\hh_I=\hh_A\oplus\hh_{BC}$ with $\ip{h'}{Q^\alpha h}=\omega^\alpha(a^*(h)a(h'))$; by the argument
+in the proof of \cref{prop:qf-channels}(1), $0\le Q^\alpha\le\one$. We write $Q^\alpha_{\mathcal X\mathcal Y}$, $\mathcal X,\mathcal Y\in\{A,BC\}$, for its
+blocks. The recovered state need not be quasi-free; $Q^\alpha$ is its two-point function. In the
+self-dual form with $P=\Pp$ and $\mathfrak k=\hh_B$, let $S_B$, $\Delta_B$, $J_B$ be the modular
+objects of $(\cF_1(B),\Omega)$, $P_1$ the projection onto the one-particle space $\mathfrak p$, and
+$\Pi_{\rm a}$ the projection onto the closed subspace $\{a(f)\Omega:f\in\hh\}^-\subset\mathfrak p$.
+
+\begin{lemma}\label{lem:opt-gram}
+Let $\alpha$ be a recovery channel, and for $g\in\hh_{BC}$ put $\xi_g:=\Pi_{\rm a}\,\alpha(a(g))\Omega$.
+Then $\xi_g\in D(S_B)$, and for $f\in\hh_A$ and all finite families $g_1,\dots,g_n\in\hh_{BC}$:
+\begin{equation}\label{eq:opt-gram}
+\begin{gathered}
+\ip g{Q^\alpha f}=\ip{a(f)\Omega}{\xi_g},\qquad
+\bigl[\ip{g_b}{Q^\alpha g_a}-\ip{\xi_{g_a}}{\xi_{g_b}}\bigr]_{ab}\ge0,\\
+\bigl[\ip{g_a}{(\one-Q^\alpha)g_b}-\ip{S_B\xi_{g_a}}{S_B\xi_{g_b}}\bigr]_{ab}\ge0 .
+\end{gathered}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: Schwarz inequality.} Let $\Psi$ be a unital completely positive map between unital
+$C^*$-algebras and $y$ an element of its domain. The matrix
+$\bigl(\begin{smallmatrix}y^*y&y^*\\y&\one\end{smallmatrix}\bigr)=R^*R$, $R=(y\ \ \one)$, is positive,
+so $\bigl(\begin{smallmatrix}\Psi(y^*y)&\Psi(y)^*\\\Psi(y)&\one\end{smallmatrix}\bigr)\ge0$; testing
+on $\eta\oplus(-\Psi(y)\eta)$ gives $\ip\eta{\Psi(y^*y)\eta}-\norm{\Psi(y)\eta}^2\ge0$, i.e.
+$\Psi(y^*y)\ge\Psi(y)^*\Psi(y)$. Apply this to $\Psi=\alpha\otimes\id_{M_n}$ and
+$y=\sum_ay_a\otimes e_{1a}$: $[\alpha(y_a^*y_b)]_{ab}\ge[\alpha(y_a)^*\alpha(y_b)]_{ab}$ for all
+$y_a\in\cF_1(BC)$. Taking $\Omega$-expectations entrywise preserves positivity of operator matrices.
+
+\emph{Step 2: the unprojected inequalities.} Put $\xi^0_g:=\alpha(a(g))\Omega$. By
+\eqref{eq:opt-recovered} with $x=a^*(f)$, $y=a(g)$,
+$\ip g{Q^\alpha f}=\omega(a^*(f)\alpha(a(g)))=\ip{a(f)\Omega}{\xi^0_g}$. Step~1 with $y_a=a(g_a)$
+and \eqref{eq:opt-recovered} with $x=\one$ gives
+$[\omega^\alpha(a^*(g_a)a(g_b))-\ip{\xi^0_{g_a}}{\xi^0_{g_b}}]_{ab}\ge0$, and
+$\omega^\alpha(a^*(g_a)a(g_b))=\ip{g_b}{Q^\alpha g_a}$. With $y_a=a^*(g_a)$ and the canonical
+anticommutation relations, $\omega(\alpha(a(g_a)a^*(g_b)))=\ip{g_a}{g_b}-\ip{g_a}{Q^\alpha g_b}$,
+while $\omega(\alpha(a(g_a))\alpha(a(g_b))^*)=\ip{S_B\xi^0_{g_a}}{S_B\xi^0_{g_b}}$ because
+$\alpha(a(g))\in\cF_1(B)$ and $S_B(b\Omega)=b^*\Omega$ for $b\in\cF_1(B)$.
+
+\emph{Step 3: projection.} The gauge automorphisms $a(f)\mapsto a(e^{i\varphi}f)=e^{-i\varphi}a(f)$
+preserve $\omega$, so $U_\varphi x\Omega:=\gamma_\varphi(x)\Omega$ defines a strongly continuous
+unitary group with $U_\varphi\Omega=\Omega$ and $U_\varphi\cF_1(B)U_\varphi^*=\cF_1(B)$; hence
+$U_\varphi S_BU_\varphi^*$ has the graph of $S_B$, and by uniqueness of the polar decomposition
+$U_\varphi$ commutes with $\Delta_B$. Since $\gamma_\varphi(\mathsf B(F))=\mathsf B(\mathsf u_\varphi F)$ with
+$\mathsf u_\varphi=e^{i\varphi}\oplus e^{-i\varphi}$ commuting with $P_{\rm sd}$, $U_\varphi$ preserves every
+$n$-particle subspace; on $\mathfrak p$ it acts by $e^{-i\varphi}$ on the vectors
+$a(f)\Omega$ and by $e^{i\varphi}$ on the vectors $a^*(f)\Omega$. Therefore
+$\Pi_{\rm a}=P_1\Pi_{\rm c}$ with $\Pi_{\rm c}:=(2\pi)^{-1}\int_0^{2\pi}e^{i\varphi}U_\varphi\,d\varphi$, the
+spectral projection of the charge onto $-1$. The projection $P_1$ reduces $\Delta_B$ by the quoted
+results of \cite[Prop.~5.3]{BJL}, and $\Pi_{\rm c}$ commutes with $\Delta_B^{1/2}$ because $\Delta_B^{1/2}$
+is closed and commutes with each $U_\varphi$ (Bochner integral). So
+$D(S_B)=D(\Delta_B^{1/2})$ is $\Pi_{\rm a}$-invariant and $\Delta_B^{1/2}\Pi_{\rm a}\subset\Pi_{\rm a}\Delta_B^{1/2}$, whence
+$\xi_g=\Pi_{\rm a}\xi^0_g\in D(S_B)$. Since $a(f)\Omega\in\Ran\Pi_{\rm a}$, the first identity of
+\eqref{eq:opt-gram} persists. For any vectors $\eta_a$ the Gram matrix satisfies
+$[\ip{\eta_a}{\eta_b}]-[\ip{\Pi_{\rm a}\eta_a}{\Pi_{\rm a}\eta_b}]=[\ip{(\one-\Pi_{\rm a})\eta_a}{(\one-\Pi_{\rm a})\eta_b}]\ge0$.
+Applied to $\eta_a=\xi^0_{g_a}$, and, using
+$\ip{S_B\eta}{S_B\eta'}=\ip{\Delta_B^{1/2}\eta'}{\Delta_B^{1/2}\eta}$ (antiunitarity of $J_B$), to
+$\eta_a=\Delta_B^{1/2}\xi^0_{g_a}$, this turns Step~2 into the two inequalities of
+\eqref{eq:opt-gram}.
+\end{proof}
+
+\begin{theorem}\label{thm:symbol-feasible}
+For every recovery channel $\alpha$ there is $X\in B(\hh_B,\hh_{BC})$ with $\norm X\le1$ such that,
+with $Z:=Q^\alpha_{BC,BC}$, $(X,Z)\in\Cqf$ and $Q^\alpha=Q_{\rm rec}(X,Z)$.
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1: the localised one-particle vectors.} In the self-dual form with $\mathfrak k=\hh_B$,
+$\mathfrak q=\hh_B\oplus\hh_B$ and $\mathsf K\hh_B=\hh_B$, so the quoted identity
+$D(S_B)\cap\mathfrak p=P_{\rm sd}\mathfrak q$ reads
+$D(S_B)\cap\mathfrak p=\{a(\chi)\Omega+a^*(\chi')\Omega:\chi,\chi'\in\hh_B\}$, since
+$P_{\rm sd}\Gamma_{\rm sd}(f\oplus g)=\mathsf B(f\oplus g)\Omega=a(f)\Omega+a^*(Cg)\Omega$ and
+$\Gamma_{\rm sd}\mathfrak q=\mathfrak q$. Let $g\in\hh_{BC}$. By \cref{lem:opt-gram},
+$\xi_g\in D(S_B)\cap\Ran\Pi_{\rm a}\subset D(S_B)\cap\mathfrak p$, so $\xi_g=a(\chi)\Omega+a^*(\chi')\Omega$ with
+$\chi,\chi'\in\hh_B$; applying $\Pi_{\rm a}$, which fixes $a(\chi)\Omega$ and annihilates $a^*(\chi')\Omega$ (Step~3 of
+the proof of \cref{lem:opt-gram}), gives $\xi_g=a(\chi)\Omega$.
+
+\emph{Step 2: uniqueness and linearity.} For $\chi\in\hh_B$,
+$\norm{a(\chi)\Omega}^2=\ip \chi{\Pp \chi}=\norm{\Pp \chi}^2$; if this vanishes, then
+$\chi\in\hh_B\cap\Pm\hh=\{0\}$ by \cref{lem:opt-generic}. Hence $\chi=:\chi_g$ in Step~1 is unique. The maps
+$g\mapsto\xi_g$ and $\chi\mapsto a(\chi)\Omega$ are both antilinear and the latter is injective, so
+$g\mapsto \chi_g$ is linear. Define $X:\hh_B\to\hh_{BC}$ through $X^*g:=\chi_g$ (as a linear map
+$\hh_{BC}\to\hh_B$, bounded by Step~3).
+
+\emph{Step 3: boundedness.} By \eqref{eq:opt-gram} with $n=1$,
+$\ip{\chi_g}{\QK B\chi_g}=\norm{a(\chi_g)\Omega}^2\le\ip g{Q^\alpha g}$. Since
+$S_Ba(\chi)\Omega=a^*(\chi)\Omega$ for $a(\chi)\in\cF_1(B)$, also
+$\ip{\chi_g}{(\one-\QK B)\chi_g}=\norm{a^*(\chi_g)\Omega}^2\le\ip g{(\one-Q^\alpha)g}$. Adding,
+$\norm{X^*g}^2\le\norm g^2$, so $\norm X\le1$.
+
+\emph{Step 4: evaluation.} For $\chi,\chi'\in\hh_B$ and $f\in\hh_A$ the vacuum gives
+\begin{gather*}
+\ip{a(\chi)\Omega}{a(\chi')\Omega}=\ip{\chi'}{\QK B\chi},\qquad
+\ip{a^*(\chi)\Omega}{a^*(\chi')\Omega}=\ip \chi{(\one-\QK B)\chi'},\\
+\ip{a(f)\Omega}{a(\chi)\Omega}=\ip \chi{Q_{BA}f}.
+\end{gather*} Insert $\xi_g=a(X^*g)\Omega$ and
+$S_B\xi_g=a^*(X^*g)\Omega$ into \eqref{eq:opt-gram}. The first identity becomes
+$\ip g{Q^\alpha f}=\ip g{XQ_{BA}f}$, i.e.\ $Q^\alpha_{BC,A}=XQ_{BA}$ and, taking adjoints,
+$Q^\alpha_{A,BC}=Q_{AB}X^*$. The second becomes
+$[\ip{g_b}{(Z-X\QK BX^*)g_a}]_{ab}\ge0$ for all families; with coefficients $c_a$ the quadratic form
+of this matrix is $\ip h{(Z-X\QK BX^*)h}$, $h=\sum_a\bar c_ag_a$, so $Z\ge X\QK BX^*$. The third
+becomes in the same way $\one-Z\ge X(\one-\QK B)X^*$. Finally $Q^\alpha_{AA}=Q_{AA}$, since
+\eqref{eq:opt-recovered} with $y=\one$ and $\alpha(\one)=\one$ shows that $\omega^\alpha$ restricts to
+$\omega$ on $\cF_1(A)$. Thus $(X,Z)\in\Cqf$ and $Q^\alpha=Q_{\rm rec}(X,Z)$ by \eqref{eq:opt-Qrec}.
+\end{proof}
+
+For the compression ($\alpha=\alpha_{\sstar}|_{\cF_1(BC)}$) one has $\alpha(a(g))=a(\Wpush{k_{\sstar}}g)$,
+so $X^*=\Wpush{k_{\sstar}}|_{\hh_{BC}}$ and $Z=X\QK BX^*$: the lower constraint of $\Cqf$ is active.
+
+\begin{lemma}\label{lem:single-observable}
+Let $\varphi,\psi$ be normal states of a von Neumann algebra $\cM$, $O=O^*\in\cM$, $m:=\varphi(O)$,
+$\mathsf d:=\varphi(O)-\psi(O)$ and $R_O:=\norm{O-m}$.
+\begin{enumerate}
+\item For every $V'\ge\psi((O-m)^2)$ and every $\mathsf d'$ with $0<\mathsf d'\le\mathsf d$ and
+$0<\mathsf d'R_O<2V'$,
+\[
+-\log\Fid(\varphi,\psi)\ \ge\ 1-\Fid(\varphi,\psi)\ \ge\ \frac{\mathsf d'^2}{8V'}\Bigl(1-\frac{\mathsf d' R_O}{V'}\Bigr).
+\]
+In particular this holds with $\mathsf d'=\mathsf d$ when $0<\mathsf d R_O<2V'$.
+\item $\psi((O-m)^2)\le\varphi((O-m)^2)+2R_O^2\sqrt{1-\Fid(\varphi,\psi)^2}$. In particular, if
+$-\log\Fid(\varphi,\psi)\le \mathsf e$, then $\psi((O-m)^2)\le\Var_\varphi(O)+2\sqrt{2\mathsf e}\,R_O^2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Replacing $O$ by $O-m$ changes neither $\mathsf d$ nor $R_O$ nor $\psi((O-m)^2)$, so let $m=0$ and
+write $V_\psi:=\psi(O^2)\le V'$. For $0<\epsilon<1/R_O$ put $x_\epsilon:=\one-\epsilon O$; then
+$x_\epsilon\ge(1-\epsilon R_O)\one$ is positive and invertible. For real $u$ with
+$\abs u\le\epsilon R_O<1$, $(1-u)^{-1}=1+u+u^2(1-u)^{-1}\le1+u+u^2(1-\epsilon R_O)^{-1}$; by the
+spectral theorem with $u=\epsilon O$,
+$x_\epsilon^{-1}\le\one+\epsilon O+\epsilon^2(1-\epsilon R_O)^{-1}O^2$. By
+\cite[Thm.~2(1), p.~6]{AU} and $\sqrt{ab}\le\frac12(a+b)$,
+\[
+\begin{split}
+\Fid(\varphi,\psi)&\le\tfrac12\bigl(\varphi(x_\epsilon)+\psi(x_\epsilon^{-1})\bigr)
+\le\tfrac12\Bigl(1+1+\epsilon\psi(O)+\frac{\epsilon^2V_\psi}{1-\epsilon R_O}\Bigr)\\
+&=1-\frac{\epsilon\mathsf d}2+\frac{\epsilon^2V_\psi}{2(1-\epsilon R_O)},
+\end{split}
+\]
+using $\varphi(O)=0$ and $\psi(O)=-\mathsf d$. Put $\epsilon:=\mathsf d'/(2V')$; then $\epsilon R_O=a$ with
+$a:=\mathsf d' R_O/(2V')\in(0,1)$. With $V_\psi\le V'$ and $\epsilon\mathsf d\ge\epsilon\mathsf d'$,
+\[
+1-\Fid(\varphi,\psi)\ge\frac{\mathsf d'^2}{4V'}-\frac{\mathsf d'^2}{8V'(1-a)}
+=\frac{\mathsf d'^2}{8V'}\cdot\frac{1-2a}{1-a}.
+\]
+If $1-2a\ge0$ the last factor is $\ge1-2a=1-\mathsf d' R_O/V'$; if $1-2a<0$ the asserted bound is
+negative and holds because $\Fid\le1$. Finally $-\log\Fid\ge1-\Fid$.
+
+(2) Let $\pi$ be the direct sum of the GNS representations of $\varphi$ and $\psi$; both states
+have vector representatives in $\pi$. Fix a unit vector $\xi$ representing $\varphi$. For a unit
+vector $\eta$ representing $\psi$, the operator $\varrho:=\ip\xi\cdot\,\xi-\ip\eta\cdot\,\eta$ has trace $0$
+and rank at most $2$, and $\Tr\varrho^2=2-2\abs{\ip\xi\eta}^2$; so its eigenvalues are
+$\pm(1-\abs{\ip\xi\eta}^2)^{1/2}$ and, for $y=(O-m)^2$,
+$\abs{\psi(y)-\varphi(y)}=\abs{\Tr(\varrho\pi(y))}\le\norm\varrho_1\norm y=2R_O^2(1-\abs{\ip\xi\eta}^2)^{1/2}$.
+By \cite[Thm.~2(3), p.~6]{AU}, $\sup_\eta\abs{\ip\xi\eta}=\Fid(\varphi,\psi)$; taking the infimum
+of the right side over $\eta$ gives the first claim. For the second, $\varphi((O-m)^2)=\Var_\varphi(O)$
+and $1-\Fid^2\le2(1-\Fid)\le-2\log\Fid\le2\mathsf e$.
+\end{proof}
+
+Let $Q:=\QK I$, let $\mathcal T$ be the real vector space of finite-rank self-adjoint operators on
+$\hh_I$, and for $\tau\in\mathcal T$ put
+\begin{equation}\label{eq:opt-gap}
+V(\tau):=\Tr\bigl(\tau Q\tau(\one-Q)\bigr),\qquad
+\mathsf d(\tau):=\inf_{(X,Z)\in\Cqf}\Tr\bigl(\tau\,(Q-Q_{\rm rec}(X,Z))\bigr),
+\end{equation}
+and, for a bounded self-adjoint $\delta$ on $\hh_I$, $\gQ(\delta):=\sup_{0\ne\tau\in\mathcal T}
+(\Tr\tau\delta)^2/(8V(\tau))\in[0,\infty]$. Since $Q_{\rm rec}$ is bounded on $\Cqf$ (see the proof
+of (3) below) and $\tau$ has finite rank, $\mathsf d(\tau)$ is finite. By \cref{lem:opt-generic},
+$\Ker Q=\hh_I\cap\Pm\hh=\{0\}$ and $\Ker(\one-Q)=\hh_I\cap\Pp\hh=\{0\}$, so $Q^{1/2}$ and
+$(\one-Q)^{1/2}$ have dense range, and $V(\tau)=\norm{Q^{1/2}\tau(\one-Q)^{1/2}}_2^2>0$ for
+$\tau\ne0$. In the half-line chart, if $\delta$ is Hilbert--Schmidt and its modular kernel satisfies
+$\iint\abs\delta^2/\nu<\infty$, this $\gQ(\delta)$ is \eqref{eq:net-gQ} with $r=1$: for $\tau\ne0$ the
+maximum of $2t\Tr(\delta\tau)-t^2V(\tau)$ over $t\in\RR$ is $(\Tr\tau\delta)^2/V(\tau)$, so
+$\sup_{\tau\ne0}(\Tr\tau\delta)^2/V(\tau)=\sup_\tau[2\Tr(\delta\tau)-V(\tau)]$, and since
+$V(\tau)=\Tr(Q\tau(\one-Q)\tau)$, this supremum is $8\gQ(\delta)$ in the sense of \eqref{eq:net-gQ}
+by \cref{lem:net-legendre} with $A=\delta$. For $\tau=\sum_j\tau_j\ip{f_j}\cdot f_j$ ($f_j$ orthonormal) put
+$\mathsf T(\tau):=\sum_j\tau_ja^*(f_j)a(f_j)\in\cF_1(I)$.
+
+\begin{theorem}\label{thm:all-channel}
+Let $r=1$ and $\zcr$ be the cross ratio of $A,B,C$.
+\begin{enumerate}
+\item Let $0\ne\tau\in\mathcal T$ with $\mathsf d(\tau)>0$ and $\mathsf d(\tau)\norm\tau_1<V(\tau)$, and put
+\[
+\mathcal R(\tau):=\frac{\mathsf d(\tau)^2}{8\bigl(V(\tau)+2\sqrt{2\Phi(\zcr)}\,\norm\tau_1^2\bigr)}
+\Bigl(1-\frac{\mathsf d(\tau)\norm\tau_1}{V(\tau)}\Bigr).
+\]
+Then $-\log\Fid(\omega,\omega^\alpha)\ge\mathcal R(\tau)$ for every recovery channel $\alpha$; in
+particular $\Phiopt\ge\mathcal R(\tau)$, and $\mathcal R(\tau)\le\Phi(\zcr)$.
+\item Let $\zcr\mapsto\tau_\zcr\in\mathcal T\setminus\{0\}$ be a family, defined for small $\zcr>0$,
+with $\mathsf d(\tau_\zcr)>0$, $\sup_\zcr\norm{\tau_\zcr}_1^2/V(\tau_\zcr)<\infty$ and
+$\mathsf d(\tau_\zcr)\norm{\tau_\zcr}_1/V(\tau_\zcr)\to0$ as $\zcr\to0$. Then
+$\Phiopt\ge\frac{\mathsf d(\tau_\zcr)^2}{8V(\tau_\zcr)}(1-o(1))$ as $\zcr\to0$.
+\item (Duality.) The minimum below is attained, and
+\[
+\sup_{0\ne\tau\in\mathcal T}\frac{\mathsf d(\tau)_+^2}{8V(\tau)}=\min_{(X,Z)\in\Cqf}\gQ\bigl(Q-Q_{\rm rec}(X,Z)\bigr).
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) \emph{Step 1: the observable.} The operators $n_j:=a^*(f_j)a(f_j)$ are commuting projections
+(by the canonical anticommutation relations, $n_j^2=a^*(f_j)(\one-a^*(f_j)a(f_j))a(f_j)=n_j$), so
+the spectrum of $\mathsf T:=\mathsf T(\tau)$ lies in $[\sum_j\min(\tau_j,0),\sum_j\max(\tau_j,0)]$,
+an interval of length $\norm\tau_1$ that contains every expectation value of $\mathsf T$. Hence
+$R_O:=\norm{\mathsf T-\omega(\mathsf T)}\le\norm\tau_1$. By the definition of the recovered symbol,
+$\omega(\mathsf T)-\omega^\alpha(\mathsf T)=\sum_j\tau_j\ip{f_j}{(Q-Q^\alpha)f_j}
+=\Tr(\tau(Q-Q^\alpha))$, and by \cref{thm:symbol-feasible} this is $\ge\mathsf d(\tau)$. The Wick
+formula of \cref{def:fermion} for the gauge-invariant quasi-free state $\omega$,
+\begin{multline*}
+\omega(a^*(f)a(g)a^*(h)a(k))\\=\omega(a^*(f)a(g))\,\omega(a^*(h)a(k))+\omega(a^*(f)a(k))\,\omega(a(g)a^*(h)),
+\end{multline*}
+gives $\Var_\omega(\mathsf T)=\sum_{j,q}\tau_j\tau_q\ip{f_q}{Qf_j}\ip{f_j}{(\one-Q)f_q}=V(\tau)$.
+
+\emph{Step 2: channels with error at most $\Phi(\zcr)$.} Let $\alpha$ satisfy
+$-\log\Fid(\omega,\omega^\alpha)\le\Phi(\zcr)$. By \cref{lem:single-observable}(2) with
+$\mathsf e=\Phi(\zcr)$, $\omega^\alpha((\mathsf T-\omega(\mathsf T))^2)\le V':=V(\tau)+2\sqrt{2\Phi(\zcr)}\,
+\norm\tau_1^2$. Apply \cref{lem:single-observable}(1) with $\varphi=\omega$, $\psi=\omega^\alpha$,
+$O=\mathsf T$ and $\mathsf d'=\mathsf d(\tau)$: here $R_O>0$ since $\omega(\mathsf T)\ne\omega^\alpha(\mathsf
+T)$, and $\mathsf d'R_O\le\mathsf d(\tau)\norm\tau_1<V(\tau)\le V'$. Since $R_O/V'\le\norm\tau_1/V(\tau)$, we
+get $-\log\Fid(\omega,\omega^\alpha)\ge\mathcal R(\tau)$.
+
+\emph{Step 3: all channels.} The compression has error exactly $\Phi(\zcr)$
+(\cref{prop:petz-not-optimal}(1)), so Step~2 applies to it and gives $\mathcal
+R(\tau)\le\Phi(\zcr)$. A channel with error $>\Phi(\zcr)$ therefore also has error
+$\ge\mathcal R(\tau)$.
+
+(2) By (1), $\Phiopt\ge\mathcal R(\tau_\zcr)=\frac{\mathsf d(\tau_\zcr)^2}{8V(\tau_\zcr)}\bigl(1+
+2\sqrt{2\Phi(\zcr)}\norm{\tau_\zcr}_1^2/V(\tau_\zcr)\bigr)^{-1}\bigl(1-\mathsf d(\tau_\zcr)\norm{\tau_\zcr}_1
+/V(\tau_\zcr)\bigr)$, valid once $\mathsf d(\tau_\zcr)\norm{\tau_\zcr}_1<V(\tau_\zcr)$. By
+\cref{prop:petz-not-optimal}(2), $\Phi(\zcr)\to0$; with the boundedness of
+$\norm{\tau_\zcr}_1^2/V(\tau_\zcr)$ the first correction factor tends to $1$, and the second does by
+hypothesis.
+
+(3) \emph{Step 1: compactness.} Equip $B(\hh_B,\hh_{BC})\times B(\hh_{BC})$ with the product of
+the weak operator topologies, a locally convex topology. If $(X,Z)\in\Cqf$, then
+$0\le X\QK BX^*\le Z\le\one-X(\one-\QK B)X^*\le\one$ and $XX^*=X\QK BX^*+X(\one-\QK B)X^*\le
+Z+(\one-Z)=\one$; so $\Cqf$ lies in the product of the closed unit balls. Each closed unit ball is
+compact: the map $X\mapsto(\ip\eta{X\xi})_{\xi,\eta}$ embeds it homeomorphically into
+$\prod_{\xi,\eta}\{c\in\CC:\abs c\le\norm\xi\norm\eta\}$, compact by Tychonoff's theorem, with image
+the closed set of sesquilinear forms bounded by $\norm\xi\norm\eta$, each of which is given by an
+operator of norm $\le1$ (Riesz). For $R\ge0$, $Z\ge XRX^*$ holds if and only if the block operator
+$\bigl(\begin{smallmatrix}Z&XR^{1/2}\\R^{1/2}X^*&\one\end{smallmatrix}\bigr)$ is positive: its
+quadratic form at $g\oplus h$ is $\ip gZg+2\operatorname{Re}\ip g{XR^{1/2}h}+\norm h^2$, whose
+infimum over $h$ (attained at $h=-R^{1/2}X^*g$) is $\ip gZg-\norm{R^{1/2}X^*g}^2$. Writing the two
+constraints of \eqref{eq:opt-Cqf} in this way (with $R=\QK B$ for $Z$ and $R=\one-\QK B$ for
+$\one-Z$), each is the positivity of an operator whose matrix elements are weakly continuous
+affine functions of $(X,Z)$; positivity is therefore a closed condition, and $\Cqf$ is compact.
+It is convex by \cref{prop:qf-channels}(2).
+
+\emph{Step 2: the Lagrangian.} Put $\delta(X,Z):=Q-Q_{\rm rec}(X,Z)$ and, on $\mathcal T\times\Cqf$,
+$L(\tau;X,Z):=\frac18(2\Tr\tau\delta(X,Z)-V(\tau))$. For fixed $\tau$, $(X,Z)\mapsto
+\Tr\tau\delta(X,Z)$ is a finite sum of terms $\ip{f}{\delta(X,Z)f'}$, which by
+\eqref{eq:opt-Qrec} are affine combinations of $\ip{g}{Xf''}$ and $\ip{g}{Zg'}$; so $L(\tau;\cdot)$
+is affine and continuous on $\Cqf$, in particular quasi-convex and lower semicontinuous. Equip
+$\mathcal T$ with the trace norm. For fixed $(X,Z)$, $\tau\mapsto\Tr\tau\delta$ is linear with
+$\abs{\Tr\tau\delta}\le\norm\tau_1\norm\delta$, and
+$V(\tau)=\norm{Q^{1/2}\tau(\one-Q)^{1/2}}_2^2$ is the square of a seminorm, hence convex, with
+$\abs{V(\tau)-V(\tau')}\le\norm{\tau-\tau'}_1(\norm\tau_1+\norm{\tau'}_1)$; so $L(\cdot;X,Z)$ is
+concave and continuous, in particular quasi-concave and upper semicontinuous.
+
+\emph{Step 3: minimax.} By \cite[Cor.~3.3, p.~174]{Sion}, applied with the convex space $\mathcal T$
+in the first and the compact convex space $\Cqf$ in the second variable,
+$\sup_{\tau}\inf_{\Cqf}L=\inf_{\Cqf}\sup_\tau L$. On the right, for $\tau\ne0$ and $\lambda\in\RR$,
+$L(\lambda\tau;X,Z)=\frac18(2\lambda\Tr\tau\delta-\lambda^2V(\tau))$ has maximum
+$(\Tr\tau\delta)^2/(8V(\tau))$ over $\lambda$, and $L(0;X,Z)=0$; so
+$\sup_\tau L(\tau;X,Z)=\gQ(\delta(X,Z))$. On the left, $\inf_{\Cqf}L(\tau;\cdot)=
+\frac18(2\mathsf d(\tau)-V(\tau))$, and since $\mathsf d(\lambda\tau)=\lambda\mathsf d(\tau)$ for
+$\lambda\ge0$, the supremum over the rays $\{\lambda\tau:\lambda\ge0\}$ is
+$\mathsf d(\tau)_+^2/(8V(\tau))$; every element of $\mathcal T$ lies on such a ray. Finally,
+$\gQ\circ\delta$ is a supremum of continuous functions on the compact set $\Cqf$, hence lower
+semicontinuous, and attains its infimum.
+\end{proof}
+
+By \cref{thm:symbol-feasible} the recovered symbol of the compression is a point of $\Cqf$, so the
+right side of (3) is at most $\gQ$ of the compression defect. Whether it is smaller is not decided
+here. The next subsection proves, for the exact fidelity rather than for $\gQ$, an upper bound
+on $\Phiopt$ at second order; that this bound is strictly below the error of the compression is
+supported only numerically.
+
+\subsection{An upper bound in exact fidelity}\label{ss:opt-exact}
+
+In this subsection $r=1$ and we work in the half-line chart with $\lBC=1$: $A=(-\infty,0)$,
+$BC=(0,1)$, $I=(-\infty,1)$, and for $\zcr>0$ the configuration of cross ratio $\zcr$ has
+$B=(0,1/(1+\zcr))$. We write $P:=\Pp$, $P^\perp:=\Pm$, $E:=E_{BC}$, $E^c:=E_{I^c}$ with
+$I^c=(1,\infty)$, and $\widetilde W_s$ for the unitary group of \cref{lem:implementer}. By
+\cref{lem:fer-Gamma}, which is stated in this chart, $s^{-1}(P-\widetilde W_s^*P\widetilde W_s)\to\mathfrak G$
+in Hilbert--Schmidt norm as $s\to0$; we put $C_0:=-\mathfrak G\in\Stwo$.
+Let $\mathfrak H:=\Stwo(P\hh,P^\perp\hh)$, the Hilbert--Schmidt operators $\mathfrak b$ on $\hh$ with
+$\mathfrak b=P^\perp\mathfrak bP$, as a real Hilbert space with inner product $\operatorname{Re}\Tr(\mathfrak b_1^*\mathfrak b_2)$; angles
+and orthogonality refer to it. Put
+\begin{gather*}
+\Nvis:=\{P^\perp\ell P:\ \ell=\ell^*=E_I\ell E_I\ \text{of finite rank}\},\\
+\Ext:=\{P^\perp ZP:\ Z^*=-Z=-E^cZE^c\ \text{of finite rank}\},
+\end{gather*}
+and let $\Pi$ be the orthogonal projection of $\mathfrak H$ onto $\overline{\Nvis}$.
+
+\begin{lemma}\label{lem:opt-duhamel}
+\begin{enumerate}
+\item $\ip x{(\widetilde W_t^*P\widetilde W_t-P)y}=\int_0^t\ip x{\widetilde W_\sigma^*C_0\widetilde
+W_\sigma y}\,d\sigma$ for all $x,y\in\hh$ and $t\in\RR$.
+\item $\norm{t^{-1}(\widetilde W_t^*P\widetilde W_t-P)-C_0}_2\to0$ as $t\to0$.
+\item $C_0=C_0^*$, $PC_0P=P^\perp C_0P^\perp=0$, and $EC_0E=0$.
+\item With $M:=-P^\perp C_0P\in\mathfrak H$: $t^{-1}P^\perp\widetilde W_tP\to M$ and
+$t^{-1}P\widetilde W_tP^\perp\to-M^*$ in $\Stwo$ as $t\to0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) By \cref{lem:fer-Gamma}, the group $(\widetilde W_s)$ satisfies the hypothesis of
+\cref{thm:index-zero} with $C=\mathfrak G=-C_0$, so $P-\widetilde W_t^*P\widetilde W_t=\int_0^t\widetilde
+W_\sigma^*\mathfrak G\widetilde W_\sigma\,d\sigma$ as a Bochner integral in $\Stwo$. The map $X\mapsto\ip x{Xy}$
+is a bounded linear functional on $\Stwo$ and therefore commutes with the Bochner integral; this gives (1).
+
+(2) For $C\in\Stwo$ and an orthonormal basis $(e_k)$,
+$\norm{(\widetilde W_\sigma-\one)C}_2^2=\sum_k\norm{(\widetilde W_\sigma-\one)Ce_k}^2\to0$ as
+$\sigma\to0$ by dominated convergence (each term is $\le4\norm{Ce_k}^2$); applied to $C_0$ and
+$C_0^*$ this gives $\norm{F(\sigma)-C_0}_2\to0$ for
+$F(\sigma):=\widetilde W_\sigma^*C_0\widetilde W_\sigma$, since
+$F(\sigma)-C_0=\widetilde W_\sigma^*C_0(\widetilde W_\sigma-\one)+(\widetilde W_\sigma^*-\one)C_0$.
+For a finite-rank $T$, (1) gives $\Tr(T^*\mathsf Y_t)=\int_0^t\Tr(T^*(F(\sigma)-C_0))\,d\sigma$ with
+$\mathsf Y_t:=\widetilde W_t^*P\widetilde W_t-P-tC_0$, so $\abs{\Tr(T^*\mathsf Y_t)}\le\norm T_2\abs t\,
+\sup_{\abs\sigma\le\abs t}\norm{F(\sigma)-C_0}_2$. Hence $\mathsf Y_t\in\Stwo$ with
+$\norm{\mathsf Y_t}_2\le\abs t\sup_{\abs\sigma\le\abs t}\norm{F(\sigma)-C_0}_2=o(t)$.
+
+(3) $p_t:=\widetilde W_t^*P\widetilde W_t$ is a self-adjoint projection and, by (2),
+$p_t=P+tC_0+o(t)$ in norm. Comparing $p_t^2=p_t$ and $p_t^*=p_t$ at first order gives
+$PC_0+C_0P=C_0=C_0^*$; multiplying by $P$, resp.\ $P^\perp$, on both sides gives $PC_0P=0$ and
+$P^\perp C_0P^\perp=0$. For $s\ge0$ and $f\in\hh_{BC}$ we have $\widetilde W_sf=\widehat W_sf$
+(\cref{lem:implementer} and \eqref{eq:fer-What}), and $\widehat W_s$ commutes with $P$
+(\cref{lem:fer-J}); so $E(p_s-P)E=E(\widehat W_s^*P\widehat W_s-P)E=0$ for $s>0$, and (2) gives
+$EC_0E=0$.
+
+(4) $[P,\widetilde W_t]=\widetilde W_t(p_t-P)$. Multiplying by $P^\perp$ on the left and $P$ on the
+right gives $-P^\perp\widetilde W_tP=P^\perp\widetilde W_t(p_t-P)P$; multiplying by $P$ on the
+left and $P^\perp$ on the right gives $P\widetilde W_tP^\perp=P\widetilde W_t(p_t-P)P^\perp$. By (2),
+$t^{-1}(p_t-P)\to C_0$ in $\Stwo$, and $\widetilde W_t\to\one$ strongly; for uniformly bounded
+$A_t\to A$ strongly and $B_t\to B$ in $\Stwo$ one has $A_tB_t\to AB$ in $\Stwo$ (approximate $B$ by
+finite-rank operators). Hence the limits are $-P^\perp C_0P=M$ and $PC_0P^\perp=-M^*$ (by (3)).
+\end{proof}
+
+\begin{lemma}\label{lem:opt-Q}
+Let $\mathfrak b\in\mathfrak H$, regarded as an operator on $\hh$.
+\begin{enumerate}
+\item $\mathfrak b\perp\Nvis$ if and only if $E_I(\mathfrak b+\mathfrak b^*)E_I=0$; and $\mathfrak b\perp\Ext$ if and only if
+$E^c(\mathfrak b-\mathfrak b^*)E^c=0$.
+\item $\Ext\perp\Nvis$, and $\overline{\Ext}=\Nvis^\perp$, i.e.\ $\overline{\Nvis}=\Ext^\perp$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) For finite-rank $\ell=\ell^*=E_I\ell E_I$,
+$\operatorname{Re}\Tr((P^\perp\ell P)^*\mathfrak b)=\operatorname{Re}\Tr(\ell \mathfrak b)=\frac12\Tr(\ell(\mathfrak b+\mathfrak b^*))=
+\frac12\Tr(\ell E_I(\mathfrak b+\mathfrak b^*)E_I)$, using $\mathfrak b=P^\perp\mathfrak bP$. This vanishes for all such $\ell$ if and only
+if the self-adjoint operator $E_I(\mathfrak b+\mathfrak b^*)E_I$ has vanishing quadratic form on $\hh_I$, i.e.\ vanishes.
+For finite-rank $Z^*=-Z=-E^cZE^c$, $\overline{\Tr(Z^*\mathfrak b)}=\Tr(\mathfrak b^*Z)$ gives
+$\operatorname{Re}\Tr((P^\perp ZP)^*\mathfrak b)=\operatorname{Re}\Tr(Z^*\mathfrak b)=-\frac12\Tr(Z(\mathfrak b-\mathfrak b^*))
+=-\frac12\Tr(ZE^c(\mathfrak b-\mathfrak b^*)E^c)$. With $Z=iH$, $H$ self-adjoint of finite rank on $\hh_{I^c}$, this
+vanishes for all $Z$ if and only if the self-adjoint operator $iE^c(\mathfrak b-\mathfrak b^*)E^c$ vanishes.
+
+(2) For $\mathfrak b=P^\perp ZP\in\Ext$, $\mathfrak b+\mathfrak b^*=P^\perp ZP-PZP^\perp=ZP-PZ$, and $E_IZ=ZE_I=0$, so
+$E_I(\mathfrak b+\mathfrak b^*)E_I=0$ and $\mathfrak b\perp\Nvis$ by (1). Since $\overline\Ext\subseteq\Nvis^\perp$ are closed
+subspaces, it suffices to show that $\mathfrak b\perp\Nvis$ and $\mathfrak b\perp\Ext$ imply $\mathfrak b=0$. Put
+$\Xi:=\mathfrak b+\mathfrak b^*\in\Stwo$, $\Sigma:=2P-\one$, $\Sigma':=E^c\Sigma E^c$ and $\pi:=E^c\Xi E^c$. Since
+$\Sigma \mathfrak b=-\mathfrak b=-\mathfrak b\Sigma$ and $\Sigma \mathfrak b^*=\mathfrak b^*=-\mathfrak b^*\Sigma$, we have (i) $\Sigma\Xi\Sigma=-\Xi$ and
+$\Sigma\Xi=-(\mathfrak b-\mathfrak b^*)$; by (1), (ii) $E_I\Xi E_I=0$ and (iii) $E^c\Sigma\Xi E^c=0$.
+
+Inserting $\one=E_I+E^c$ between $\Sigma$ and $\Xi$ in (iii) gives $E^c\Sigma E_I\Xi E^c=-\Sigma'\pi$,
+and, taking adjoints, $E^c\Xi E_I\Sigma E^c=-\pi\Sigma'$. Inserting $\one=E_I+E^c$ on both sides of
+$\Xi$ in $E^c\Sigma\Xi\Sigma E^c$, the term with $E_I\Xi E_I$ vanishes by (ii), and the other three
+are $-\Sigma'\pi\Sigma'$, $-\Sigma'\pi\Sigma'$ and $\Sigma'\pi\Sigma'$. By (i) the left side is $-\pi$, so
+$\pi=\Sigma'\pi\Sigma'$, and by iteration $\pi=\Sigma'^n\pi\Sigma'^n$ for all $n$.
+
+On $\hh_{I^c}$, $\Sigma'=2A'-\one$ with $A':=E^cPE^c$, $0\le A'\le\one$. If $A'\xi=0$ then
+$P\xi=0$, and if $A'\xi=\xi$ then $\norm{P\xi}=\norm\xi$, i.e.\ $P\xi=\xi$; so $\Ker A'$ and
+$\Ker(\one-A')$ lie in $\hh_{I^c}\cap\Pm\hh$ and $\hh_{I^c}\cap\Pp\hh$, which are $\{0\}$ by
+\cref{lem:opt-generic}. By the spectral theorem and dominated convergence, $\Sigma'^n\to0$
+strongly, because $(2a-1)^n\to0$ for $a\in(0,1)$ and the spectral measure of $A'$ does not charge
+$\{0,1\}$. As $\pi$ is compact, $\norm{\Sigma'^n\pi}\to0$, and $\norm\pi\le\norm{\Sigma'^n\pi}$
+gives $\pi=0$.
+
+Then $E^c\Sigma E_I\Xi E^c=0$, and $E^c\Sigma E_I=2E^cPE_I$. If $\xi\in\hh_I$ and $E^cP\xi=0$, then
+$P\xi\in\hh_I\cap\Pp\hh=\{0\}$, so $\xi\in\hh_I\cap\Pm\hh=\{0\}$; thus $E^cPE_I$ is injective on
+$\hh_I$, and $E_I\Xi E^c=0$; by adjunction $E^c\Xi E_I=0$. With (ii) and $\pi=0$ this gives $\Xi=0$,
+and $\mathfrak b=P^\perp\Xi P=0$.
+\end{proof}
+
+\begin{theorem}\label{thm:UH}
+Let $G^*=-G=-EGE$ and $Z_{\rm e}^*=-Z_{\rm e}=-E^cZ_{\rm e}E^c$ be of finite rank and $\lambda\in\RR$.
+For $\zcr>0$ put $U_\zcr:=\widetilde W_\zcr\,e^{-\lambda\zcr G}e^{\zcr Z_{\rm e}}$ and
+$\alpha^{\rm U}_\zcr:=\Ad\Gamma(U_\zcr)|_{\cF_1(BC)}$, where $\Gamma(U_\zcr)$ implements $U_\zcr$.
+\begin{enumerate}
+\item $\alpha^{\rm U}_\zcr$ is a recovery channel for the configuration of cross ratio $\zcr$; its recovered
+state is the vector state of $\Gamma(U_\zcr)^*\Omega$ on $\cF_1(I)$ and does not depend on
+$Z_{\rm e}$.
+\item For all sufficiently small $\zcr>0$, $\mathsf V_\zcr:=P^\perp U_\zcr P$ and $PU_\zcr P^\perp$ are
+Hilbert--Schmidt of norm $<1$, $PU_\zcr P$ has index zero on $P\hh$, and
+\[
+-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})\le-\tfrac12\log\det(\one-\mathsf V_\zcr^*\mathsf V_\zcr)
+\le-\tfrac12\log\bigl(1-\norm{\mathsf V_\zcr}_2^2\bigr).
+\]
+\item $\limsup_{\zcr\to0}\zcr^{-2}\bigl(-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})\bigr)\le
+\frac12\norm{M-\lambda P^\perp GP+P^\perp Z_{\rm e}P}_2^2$.
+\item The infimum of the right side of (3) over all admissible $Z_{\rm e}$ equals
+$\frac12\norm{\Pi(M-\lambda P^\perp GP)}_2^2$; hence, with $Z_{\rm e}=0$,
+\[
+\limsup_{\zcr\to0}\zcr^{-2}(-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr}))\le\tfrac12\norm{\Pi(M-\lambda
+P^\perp GP)}_2^2.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Write $\mathsf R_\zcr:=e^{-\lambda\zcr G}e^{\zcr Z_{\rm e}}$, a unitary with $\mathsf R_\zcr-\one$ of finite
+rank. For $f\in\hh_A$, $\mathsf R_\zcr f=f$ and $\widetilde W_\zcr f=f$; for $g\in\hh_{BC}$,
+$e^{\zcr Z_{\rm e}}g=g$, $e^{-\lambda\zcr G}g\in\hh_{BC}$, and $\widetilde W_\zcr$ maps $\hh_{BC}$ onto
+$\hh_{(0,1/(1+\zcr))}=\hh_B$ (\cref{lem:fer-flow,lem:implementer}). Since $P^\perp \mathsf R_\zcr P$ and
+$P\mathsf R_\zcr P^\perp$ have finite rank, the off-diagonal blocks of $U_\zcr$ are Hilbert--Schmidt
+(\cref{lem:implementer}), so $\Gamma(U_\zcr)$ exists by the implementability criterion of
+\cref{ss:pre-fermion}, item (i), with $\Gamma(U_\zcr)a(h)\Gamma(U_\zcr)^*=a(U_\zcr h)$. Hence
+$\Ad\Gamma(U_\zcr)$ fixes $\cF_1(A)$ pointwise, maps $\cF_1(BC)$ into $\cF_1(B)$, and is a normal
+unital even $*$-homomorphism there. For $x\in\cF_1(A)$, $y\in\cF_1(BC)$,
+$\omega(x\alpha^{\rm U}_\zcr(y))=\ip{\Omega}{\Gamma(U_\zcr)xy\Gamma(U_\zcr)^*\Omega}$, which is the vector
+state of $\Gamma(U_\zcr)^*\Omega$; it is normal. It is determined by \eqref{eq:opt-recovered}, whose
+right side does not involve $Z_{\rm e}$, because $\alpha^{\rm U}_\zcr$ does not.
+
+(2) Put $Y:=-\lambda G+Z_{\rm e}$. Since $e^{\zcr\mathsf A}-\one=\zcr\mathsf A\int_0^1e^{\nu\zcr\mathsf A}d\nu$ for every bounded $\mathsf A$,
+$\mathsf R_\zcr-\one$ has range in $\Ran G+\Ran Z_{\rm e}$ and $\mathsf R_\zcr=\one+\zcr Y+O(\zcr^2)$ in norm,
+hence in $\Stwo$. Write
+\[
+P^\perp U_\zcr P=P^\perp\widetilde W_\zcr P\cdot P\mathsf R_\zcr P+P^\perp\widetilde W_\zcr P^\perp\cdot
+P^\perp \mathsf R_\zcr P .
+\]
+By \cref{lem:opt-duhamel}(4), $\zcr^{-1}P^\perp\widetilde W_\zcr P\to M$ in $\Stwo$, while
+$P\mathsf R_\zcr P\to P$ in norm, $P^\perp\widetilde W_\zcr P^\perp\to P^\perp$ strongly and
+$\zcr^{-1}P^\perp \mathsf R_\zcr P\to P^\perp YP$ in $\Stwo$. As in the proof of \cref{lem:opt-duhamel}(4),
+$\zcr^{-1}\mathsf V_\zcr\to M+P^\perp YP$ in $\Stwo$; in the same way $\zcr^{-1}PU_\zcr P^\perp\to
+-M^*+PYP^\perp$. So both blocks are $O(\zcr)$ in $\Stwo$, hence of norm $<1$ for small $\zcr$. Then
+$(PU_\zcr P)^*(PU_\zcr P)=P-PU_\zcr^*P^\perp U_\zcr P\ge(1-\norm{\mathsf V_\zcr}^2)P$ and
+$(PU_\zcr P)(PU_\zcr P)^*\ge(1-\norm{PU_\zcr P^\perp}^2)P$, so $PU_\zcr P$ is invertible on $P\hh$
+and has index zero. By \cref{thm:overlap}, $\abs{\ip\Omega{\Gamma(U_\zcr)\Omega}}
+=\det(\one-\mathsf V_\zcr^*\mathsf V_\zcr)^{1/2}$. The vectors $\Omega$ and $\Gamma(U_\zcr)^*\Omega$ represent
+$\omega$ and $\omega^{\alpha^{\rm U}_\zcr}$ on $\cF_1(I)$, so \cite[Thm.~2(3), p.~6]{AU} gives
+$\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})\ge\abs{\ip\Omega{\Gamma(U_\zcr)^*\Omega}}$. The second inequality
+follows from $\prod_k(1-a_k)\ge1-\sum_ka_k$ for $a_k\in[0,1]$, applied to the squared singular
+values of $\mathsf V_\zcr$.
+
+(3) By (2), $\norm{\mathsf V_\zcr}_2^2=\zcr^2\norm{M+P^\perp YP}_2^2+o(\zcr^2)$, and $-\log(1-x)=x+O(x^2)$.
+
+(4) $\{P^\perp Z_{\rm e}P\}=\Ext$ is a real linear subspace, so the infimum of
+$\norm{M_\lambda+P^\perp Z_{\rm e}P}_2$ over it is the distance of $M_\lambda:=M-\lambda P^\perp GP$ from
+$\overline\Ext$, i.e.\ the norm of the projection of $M_\lambda$ onto $\overline\Ext^\perp$, which is
+$\overline\Nvis$ by \cref{lem:opt-Q}(2). By (1), the left side of (3) does not depend on
+$Z_{\rm e}$.
+\end{proof}
+
+Put $u:=\Pi M$ and, for $G$ as in \cref{thm:UH}, $v_G:=\Pi(P^\perp GP)$; let
+\[
+\thfr:=\sup\Bigl\{\frac{(\operatorname{Re}\Tr(u^*v_G))^2}{\norm u_2^2\norm{v_G}_2^2}:\
+G^*=-G=-EGE\text{ of finite rank, } v_G\ne0\Bigr\},
+\]
+a number in $[0,1]$: the squared cosine of the smallest angle between $u$ and the directions $v_G$ ($\thfr:=0$ if no $G$
+has $v_G\ne0$).
+
+\begin{theorem}\label{thm:exact-upper}
+Let $r=1$, so that $\ftwo=1/(12\pi^2)$.
+\begin{enumerate}
+\item $\frac12\norm u_2^2=\ftwo$, and $E(u+u^*)E=0$.
+\item $\limsup_{\zcr\to0}\zcr^{-2}\Phiopt(\zcr)\le(1-\thfr)\,\ftwo$.
+\item $\thfr\ge\norm{EuE}_2^2/\norm u_2^2$; in particular $\thfr>0$ if and only if $EuE\ne0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) \emph{Upper half.} With $G=0$ the channel of \cref{thm:UH} is the compression, whose error is
+$\Phi(\zcr)$ (\cref{prop:petz-not-optimal}(1)). By \cref{thm:UH}(4) and \cref{thm:A},
+$\ftwo=\lim\zcr^{-2}\Phi(\zcr)\le\frac12\norm{\Pi M}_2^2$.
+
+\emph{Lower half.} Let $\ell=\ell^*=E_I\ell E_I$ have finite rank and $N:=P^\perp\ell P$. The symbol
+of $\omega\circ\alpha_\zeta$ on $\hh_I$ is $\widetilde Q_\zeta=E_I\widetilde W_\zeta^*P\widetilde
+W_\zeta E_I$ (\cref{lem:implementer}), so by \cref{lem:opt-duhamel}(2)
+$\zeta^{-1}(\QK I-\widetilde Q_\zeta)\to\Dd:=-E_IC_0E_I$ in $\Stwo$. By \cref{lem:opt-duhamel}(3),
+$C_0=P^\perp C_0P+PC_0P^\perp=-M-M^*$, so $\Tr(\Dd\ell)=\Tr((M+M^*)\ell)=2\operatorname{Re}\Tr(N^*M)$,
+using $\ell=E_I\ell E_I$ and $M=P^\perp MP$. Also $\Tr(\QK I\ell(\one-\QK I)\ell)=\Tr(P\ell P^\perp\ell)
+=\norm N_2^2$. \Cref{prop:one-particle}, applied with $\varphi=\omega$, $\psi_\zeta=\omega\circ\alpha_\zeta$
+and the test operator $2\ell$, gives
+$\liminf\zeta^{-2}\Phi(\zeta)\ge\frac18(8\operatorname{Re}\Tr(N^*M)-4\norm N_2^2)
+=\operatorname{Re}\Tr(N^*M)-\frac12\norm N_2^2$. The supremum of the right side over $N\in\Nvis$ is
+$\frac12\norm{\Pi M}_2^2$ (complete the square and use density of $\Nvis$ in $\overline\Nvis$), and the
+left side is $\ftwo$ by \cref{thm:A}.
+
+\emph{The block.} $M-u=(\one-\Pi)M\perp\Nvis$, so $E_I((M-u)+(M-u)^*)E_I=0$ by
+\cref{lem:opt-Q}(1), i.e.\ $E_I(u+u^*)E_I=E_I(M+M^*)E_I=-E_IC_0E_I$. Compressing with $E=EE_I$ and
+using $EC_0E=0$ (\cref{lem:opt-duhamel}(3)) gives $E(u+u^*)E=0$.
+
+(2) For $G$ with $v_G\ne0$, \cref{thm:UH}(4) and $\Phiopt(\zcr)\le-\log\Fid(\omega,\omega^{\alpha^{\rm U}_\zcr})$
+give
+\[
+\limsup\zcr^{-2}\Phiopt(\zcr)\le\tfrac12\min_\lambda\norm{u-\lambda v_G}_2^2
+=\tfrac12\norm u_2^2\Bigl(1-\frac{(\operatorname{Re}\Tr(u^*v_G))^2}{\norm u_2^2\norm{v_G}_2^2}\Bigr).
+\]
+By (1) this is $\ftwo$ times $1$ minus the quantity in the definition of $\thfr$; take the infimum
+over $G$. If no $G$ has $v_G\ne0$, then $\thfr=0$ and (2) follows from $\Phiopt\le\Phi$ and \cref{thm:A}.
+
+(3) Since $u\in\overline\Nvis$ and $\Pi$ is an orthogonal projection,
+\[
+\operatorname{Re}\Tr(u^*v_G)=\operatorname{Re}\Tr(u^*P^\perp GP)=\operatorname{Re}\Tr(\mathsf L_uG)
+\]
+with $\mathsf L_u:=Eu^*E$, and $\operatorname{Re}\Tr(\mathsf L_uG)=\frac12\Tr((\mathsf L_u-\mathsf L_u^*)G)$ because $G^*=-G$. By (1),
+$\mathsf L_u-\mathsf L_u^*=-2EuE$. Choose finite-rank $G_n=EG_nE$ with $G_n^*=-G_n$ and $G_n\to EuE$ in $\Stwo$ (possible
+because $EuE$ is Hilbert--Schmidt and skew-adjoint by (1)). Then
+\[
+\operatorname{Re}\Tr(u^*v_{G_n})=-\Tr(EuE\,G_n)\to-\Tr((EuE)^2)=\norm{EuE}_2^2,
+\]
+and
+$\norm{v_{G_n}}_2\le\norm{G_n}_2\to\norm{EuE}_2$. If $EuE\ne0$, the quotients in the definition of
+$\thfr$ for $G_n$ have $\liminf\ge\norm{EuE}_2^4/(\norm u_2^2\norm{EuE}_2^2)$. If $EuE=0$, then
+$\operatorname{Re}\Tr(u^*v_G)=0$ for every $G$, and $\thfr=0$.
+\end{proof}
+
+The theorem bounds the exact quantity $\Phiopt$ from above. The configuration of cross ratio
+$\zcr$ in the half-line chart is the image of every finite configuration with the same cross ratio
+under the map $\mu_{\rm ch}$ of \cref{lem:moebius-ff}, and the unitary $\Gamma(\widehat W_{\mu_{\rm ch}})$ constructed
+there fixes $\Omega$, commutes with the grading and maps $\cF_1(K)$ onto $\cF_1(\mu_{\rm ch}(K))$ for every
+interval $K\subset(-\lA,\infty)$; conjugation by it is a bijection between the recovery channels of
+the two configurations which preserves the error. Hence $\Phiopt$ depends only on $\zcr$ and (2)
+holds for finite configurations.
+
+\begin{remark}[numerical]\label{rem:theta-numerics}
+The following values are numerical; none of them enters a statement above.
+\begin{enumerate}
+\item A single computation in a spectral discretisation of the half-line problem with an
+ultraviolet taper gives the value $0.0143$ for $\norm{EuE}_2^2/\norm u_2^2$, with no uncertainty
+estimate and no proved direction; through \cref{thm:exact-upper}(3) it suggests $\thfr\ge0.0143$,
+in particular $\thfr>0$, i.e.\ that the compression is not optimal in exact fidelity at second
+order. This positivity is not proved.
+\item Discretisations of the supremum defining $\thfr$ on meshes of width $h$ (five families: two
+cell discretisations in the modular coordinate $y=-\log(1-x)$, two Galerkin discretisations, and
+the Galerkin functional on a circle mesh), extrapolated to $h\to0$, give the
+estimate $\thfr\approx0.384\pm0.003$, hence $1-\thfr\approx0.616\pm0.003$. This is an extrapolation by a single method,
+not a bound, and it has no proved direction: every finite-mesh value without an ultraviolet taper
+is below $0.38$ (the largest is $0.3789$), and no direction is proved for the finite-mesh
+values. Of the fits in $h$, $\log(1/h)$ and $h^p$, only $h^p$ has residuals
+within $10^{-4}$ at the three finest meshes, a threshold fixed after the data had been inspected;
+it gives $0.3839$--$0.3845$ for the five families. A geometric extrapolation of the mesh increments gives
+$0.3835$--$0.3847$ over the families and fit windows, and $0.3831$--$0.3854$ when the assumed ratio of
+successive increments is varied over $[0.55,0.62]$; the stated uncertainty covers these values. It does
+not cover the choice of fit law: with the residual threshold $10^{-3}$ the linear fit in $h$ is also
+admissible for three of the five families and gives $0.3781$--$0.3810$, at or below the lower end of the
+stated interval. A value $0.300$
+obtained with an ultraviolet taper lies below these and has no proved direction either. No
+closed form is proposed for this number.
+\end{enumerate}
+If these values are accurate, \cref{thm:exact-upper}(2) gives
+$\limsup_{\zcr\to0}\zcr^{-2}\Phiopt(\zcr)\le(0.616\pm0.003)\,\ftwo$; this conclusion is numerical.
+\end{remark}

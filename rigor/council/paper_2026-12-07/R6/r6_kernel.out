@@ -1,0 +1,22 @@
+D1 (k,k')=(1.0,-0.5) direct FT of K vs eq:fer-kernel: -2.823958109185e-03 vs -2.823958109185e-03 |diff|=2.17e-18 tol=1e-06 OK
+D1 (k,k')=(1.0,-0.5) imaginary part vs 0: -6.850630798645e-16 vs 0.000000000000e+00 |diff|=6.85e-16 tol=1e-06 OK
+D1 (k,k')=(2.0,0.3) direct FT of K vs eq:fer-kernel: -9.782751488900e-03 vs -9.782751488900e-03 |diff|=2.08e-17 tol=1e-06 OK
+D1 (k,k')=(2.0,0.3) imaginary part vs 0: -2.080609142207e-16 vs 0.000000000000e+00 |diff|=2.08e-16 tol=1e-06 OK
+D1 (k,k')=(-1.5,2.5) direct FT of K vs eq:fer-kernel: -3.342364148983e-03 vs -3.342364148983e-03 |diff|=3.90e-18 tol=1e-06 OK
+D1 (k,k')=(-1.5,2.5) imaginary part vs 0: -1.955891935699e-18 vs 0.000000000000e+00 |diff|=1.96e-18 tol=1e-06 OK
+D1 (k,k')=(0.4,0.1) direct FT of K vs eq:fer-kernel: -3.104684539512e-03 vs -3.104684539512e-03 |diff|=2.17e-18 tol=1e-06 OK
+D1 (k,k')=(0.4,0.1) imaginary part vs 0: -1.362392533350e-16 vs 0.000000000000e+00 |diff|=1.36e-16 tol=1e-06 OK
+S1 (x,y)=(-0.7,0.3) Im zeta^-1*delta vs Im (i/2pi)(-xy)/(y-x)^2: 3.342253100798e-02 vs 3.342253804930e-02 |diff|=7.04e-09 tol=1e-05 OK
+S1 (x,y)=(-2.0,0.9) Im zeta^-1*delta vs Im (i/2pi)(-xy)/(y-x)^2: 3.406405705949e-02 vs 3.406407818852e-02 |diff|=2.11e-08 tol=1e-05 OK
+S1 (x,y)=(-0.1,0.05) Im zeta^-1*delta vs Im (i/2pi)(-xy)/(y-x)^2: 3.536776381713e-02 vs 3.536776513153e-02 |diff|=1.31e-09 tol=1e-05 OK
+M1 lA=1.0 lBC=1.0 s=0.3 y=0.100: 9.852216748768e-02 vs 9.852216748768e-02 |diff|=1.39e-17 tol=1e-12 OK
+M1 lA=1.0 lBC=1.0 s=0.3 y=0.500: 4.651162790698e-01 vs 4.651162790698e-01 |diff|=5.55e-17 tol=1e-12 OK
+M1 lA=1.0 lBC=1.0 s=0.3 y=0.900: 7.929515418502e-01 vs 7.929515418502e-01 |diff|=0.00e+00 tol=1e-12 OK
+M1 lA=2.5 lBC=0.7 s=-0.4 y=0.100: 1.046728971963e-01 vs 1.046728971963e-01 |diff|=0.00e+00 tol=1e-12 OK
+M1 lA=2.5 lBC=0.7 s=-0.4 y=0.350: 4.148148148148e-01 vs 4.148148148148e-01 |diff|=5.55e-17 tol=1e-12 OK
+M1 lA=2.5 lBC=0.7 s=-0.4 y=0.630: 8.765217391304e-01 vs 8.765217391304e-01 |diff|=1.11e-16 tol=1e-12 OK
+M1 lA=0.2 lBC=3.0 s=5.0 y=0.100: 9.896907216495e-02 vs 9.896907216495e-02 |diff|=1.39e-17 tol=1e-12 OK
+M1 lA=0.2 lBC=3.0 s=5.0 y=1.500: 1.297297297297e+00 vs 1.297297297297e+00 |diff|=2.22e-16 tol=1e-12 OK
+M1 lA=0.2 lBC=3.0 s=5.0 y=2.700: 2.107317073171e+00 vs 2.107317073171e+00 |diff|=4.44e-16 tol=1e-12 OK
+H1 sample gamma: max|varkappa|=1.5560e-01 <= eta_2/lambda_0=9.7993e-01 OK
+ALL PART-2 CHECKS PASS

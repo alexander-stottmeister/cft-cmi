@@ -1,0 +1,162 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background}\label{ss:intro-background}
+
+Let $\cA$ be a chiral conformal net with vacuum state $\omega$, and let $A=(-\lA,0)$, $B=(0,\lB)$ and
+$C=(\lB,\lBC)$ be adjacent intervals of the light ray with union $I=ABC$; the configuration has one conformal
+invariant, the cross ratio $\zcr$ of \cref{def:geometry}. A \emph{recovery} of the vacuum on $I$ from its
+restriction to $AB$ is a map $\alpha$ from the algebra of $BC$ to the algebra of $B$, glued with the identity on
+$A$; it defines a recovered state $\omega^\alpha$ on the algebra of $I$, and its error is
+$-\log\Fid(\omega,\omega^\alpha)$, $\Fid$ the fidelity. In finite dimensions the conditional mutual information $I(A:C\,|\,B)$ is the defect of
+the quantum Markov property: its vanishing is the sufficiency of $B(\cH_A)\otimes B(\cH_B)$ for the pair $\rho_{ABC}$,
+$\rho_A\otimes\rho_{BC}$, and
+sufficiency is equivalent to invariance under the Petz map \cite[Thm.~1, p.~7, and Sec.~6, p.~24]{JP}. Fawzi
+and Renner proved that some channel from $B$ to $BC$ recovers with fidelity at least $2^{-I(A:C|B)/2}$, the
+conditional mutual information taken in bits \cite[Thm.~5.1, p.~15]{FR}; Junge, Renner, Sutter, Wilde and Winter showed that the
+channel may be taken to be an explicit average of rotated Petz maps \cite[Cor.~4.1, p.~16]{JRSWW}. For the
+$r$-component free chiral fermion the conditional mutual information of the vacuum, defined through Araki's
+relative entropy as by Longo and Xu \cite{LX}, is $\frac r6\log(1+\zcr)$
+\cite[Theorem~\ref{I-thm:LX}]{PartI}, which is strictly positive, and we ask how small the error of a recovery
+can be made.
+
+Part~I \cite{PartI} answers this for one recovery map, the compression. For the free fermion the Petz maps of the
+inclusion of the algebra of $B$ in that of $BC$ are implemented by M\"obius transformations, the compression of
+$BC$ onto $B$ extends to a normal $*$-isomorphism $\alpha_s$, and its error $\Phi(\zeta)$ satisfies
+$\Phi(\zeta)=\ftwo\zeta^2(1+o(1))$ with $\ftwo=c/(12\pi^2)$ (Theorem~A, \cref{thm:A}); in every conformal net
+with central charge $c$ the compression is implemented by the stress tensor, with the same coefficient
+(Theorem~B, \cref{thm:B}). This paper asks two questions that Part~I leaves open: what happens when the vacuum is
+recovered on a chain of intervals by a sequence of such compressions, and whether the compression is the best
+recovery.
+
+The first question comes from the sequential recovery protocols of Vardhan, Wei and Zou \cite[Sec.~5,
+pp.~43--47]{VWZ}: a chain of adjacent intervals is recovered step by step by rotated Petz maps, each acting on
+part of the block recovered so far; they bound the fidelities of such protocols from below by sums of conditional
+mutual informations \cite[eqs.~(5.3)--(5.5), p.~44]{VWZ} and compare one-step and two-step protocols numerically, for the free fermion with Petz maps
+($\lambda=0$) on small lattice sizes, finding that the errors of the two-step protocols are again quadratic in
+their cross ratio \cite[eq.~(5.10) and Fig.~25, pp.~46--47]{VWZ}. The second asks whether recovery
+channels other than the Petz map and its rotations, for which the general bounds above are proved, do better:
+the comparison is with all channels, not only with the maps of the form used in \cite{FR,JRSWW}.
+
+\subsection{Networks of compressions}\label{ss:intro-networks}
+
+The vacuum on a chain of adjacent intervals can be recovered by a sequence of compressions, each of which
+adjoins a block and conditions on part of the block recovered so far (one-sided protocols,
+\cref{def:protocol}). For the free fermion the composite of the step maps is piecewise M\"obius, and its
+Schwarzian derivative is a sum of point masses (\cref{thm:general-rule}); under an ordering condition on the steps
+it is $-2\sum_jm_j\delta_{x_j}$, with one mass at each corner $x_j$ at which steps compress and $m_j$ the sum of
+their parameters (\cref{thm:corner-calculus}). The recovered state depends on the protocol only through this
+Schwarzian derivative (\cref{thm:state-schwarzian}); it equals the vacuum only if the measure vanishes, so every
+protocol whose last step keeps a non-empty part of the block has strictly positive error (\cref{thm:rigidity}).
+
+The second-order error is a quadratic form in the corner strengths. In the half-line chart, corner data are
+points $x_1<\dots<x_M$ of $I$ with masses $m_j>0$, strengths $\zeta_j=m_j\betaI(x_j)$, $\betaI(x)=\lBC-x$, and
+modular positions $y_j=-\log(1-x_j/\lBC)$; $\Phinet(s)$ is the error of the composite of the parabolic
+compressions with corners $x_j$ and parameters $sm_j$ (\cref{ss:net-law}). For a general conformal net the
+corresponding unitary is the product, in the order of the corners, of the implementers $e^{is\zeta_jT(\fc)}$ of
+Part~I transported to the corners by the modular group of $\cA(I)$ (the canonical-order product).
+
+\begin{introthm}[Network law; \Cref{thm:kernel,thm:network-ff,thm:network-c}]
+Let
+\[
+\Ker(y)=\frac1{12\pi^2}\Bigl[\cosh\frac y2-\sinh^2\frac y2\,\log\coth\frac{\abs y}4\Bigr]\quad(y\ne0),\qquad
+\Ker(0)=\frac1{12\pi^2}.
+\]
+$\Ker$ is even, strictly decreasing in $\abs y$ and strictly positive definite. For the $r$-component free fermion
+and fixed corner data,
+\[
+\Phinet(s)=s^2\,c\sum_{j,k=1}^M\zeta_j\zeta_k\,\Ker(y_j-y_k)+o(s^2)\qquad(s\downarrow0),\qquad c=r,
+\]
+and the same expansion holds for the canonical-order product of implementers in every conformal net with central
+charge $c$.
+\end{introthm}
+
+For one corner the law reduces to Theorem~A, since $c\Ker(0)=\ftwo$. The kernel is
+$\Ker(y)=\int_\RR\widehat\Ker(p)\cos(py)\,\mathrm dp$ with $\widehat\Ker(p)=\tanh(\pi p)/(48\pi^2p(1+p^2))>0$, and
+$\varpi(4-\varpi^2)/(36\pi^2)\le\Ker(y)\le\varpi/(9\pi^2)$ with $\varpi=e^{-\abs y/2}$ (\cref{thm:kernel}): corners
+interact with a strength that decays exponentially in their modular distance. For two corners the upper half of
+the law holds uniformly in the corner positions and in strengths from a compact set
+(\cref{thm:two-corner-uniform}). Two of the sequential protocols of \cite[Sec.~5]{VWZ} adjoin two intervals of
+lengths $\ell_b$ and $\ell_a$ to a block in one step and in two steps; for their errors $\Phinet^{[1]}$ and $\Phinet^{[2]}$
+this gives $1\le\liminf\Phinet^{[2]}/\Phinet^{[1]}\le\limsup\Phinet^{[2]}/\Phinet^{[1]}\le2$ as $\ell_a/\ell_b\to0$
+(\cref{cor:vwz}); that the ratio tends to $2$ is \cref{conj:vwz}.
+
+\subsection{Optimality of the compression}\label{ss:intro-optimality}
+
+For the free fermion a recovery channel is a normal, unital, completely positive and even map
+$\alpha\colon\cF_r(BC)\to\cF_r(B)$ for which the recovered state exists, and $\Phiopt$ denotes the infimum of
+$-\log\Fid(\omega,\omega^\alpha)$ over all recovery channels (\cref{def:channel}). For $s\ge\sstar$ the
+restriction of the map $\alpha_s$ of Part~I to $\cF_r(BC)$ is a recovery channel with error $\Phi(\zeta)$, and the
+Petz map and its rotations are among these channels.
+
+\begin{introthm}[\Cref{prop:petz-not-optimal,thm:two-chirality}]
+For the $r$-component free fermion and every $t\in\RR$,
+\[
+\Phiopt\le\Phi(\zcr)\le\Phi\bigl(\zcr(1+e^{2\pi t})\bigr),
+\]
+the last term being the error of the rotated Petz map; the Petz map has error $\Phi(2\zcr)$, and
+$\Phi(2\zcr)/\Phi(\zcr)\to4$ as $\zcr\to0$. For the massless Dirac fermion, with $\Phi$ taken for $r=1$, the rotated
+Petz map of the double-cone algebras of $B$ in $BC$ has error
+$\Phi(\zcr(1+e^{2\pi t}))+\Phi(\zcr(1+e^{-2\pi t}))$, an even function of $t$ equal to $2\Phi(2\zcr)$ at $t=0$.
+\end{introthm}
+
+Thus the Petz map is not optimal: at second order its error is four times that of the compression. Whether the
+compression is optimal is a question about all recovery channels. For $r=1$, the two-point function of the
+recovered state of an arbitrary recovery channel, which need not be quasi-free, has a symbol of the form
+$Q_{\rm rec}(X,Z)$, where $(X,Z)$ ranges over a convex set $\Cqf$ defined by operator inequalities
+(\cref{prop:qf-channels,thm:symbol-feasible}). Test operators therefore give lower bounds on $\Phiopt$, valid for
+all recovery channels (\cref{thm:all-channel}(1),(2)). The supremum over test operators of the second-order
+quantity that governs these bounds equals the minimum over $\Cqf$ of a convex functional of the symbol defect, and
+the minimum is attained (\cref{thm:all-channel}(3)); this is a duality between two second-order functionals, not a
+bound on $\Phiopt$ itself. In the other direction, perturbing the compression by one-particle unitaries localised
+in $BC$ and in the complement of $I$ gives the following upper bound in exact fidelity.
+
+\begin{introthm}[\Cref{thm:exact-upper}]
+Let $r=1$. There are a Hilbert--Schmidt operator $u$ and a number $\thfr\in[0,1]$, the squared cosine of the
+smallest angle between $u$ and a set of directions defined in \cref{ss:opt-exact}, such that
+\[
+\limsup_{\zcr\to0}\zcr^{-2}\,\Phiopt(\zcr)\le(1-\thfr)\,\ftwo ,
+\]
+and $\thfr\ge\norm{EuE}_2^2/\norm u_2^2$, $E$ the projection onto $\hh_{BC}$; in particular $\thfr>0$ if and only if
+$EuE\ne0$.
+\end{introthm}
+
+So the compression is not optimal at second order in exact fidelity if $EuE\ne0$. That $EuE\ne0$, and hence this
+strict inequality, is supported only numerically: a single computation in a spectral discretisation with an
+ultraviolet taper gives $\norm{EuE}_2^2/\norm u_2^2=0.0143$, a single value with no uncertainty estimate and no
+proved direction, and discretisations of the supremum defining $\thfr$ extrapolate to $\thfr\approx0.384\pm0.003$
+(single method, no proved direction; the uncertainty does not cover the choice of fit law, and linear fits give
+$0.3781$--$0.3810$); these values enter no statement (\cref{rem:theta-numerics}).
+
+\subsection{Relation to the literature}\label{ss:intro-literature}
+
+Vardhan, Wei and Zou \cite{VWZ} studied the twirled Petz map for three adjacent intervals in the vacuum of a
+$(1+1)$-dimensional conformal field theory. They argue, using the replica method, that fidelity, relative entropy
+and trace distance of the recovered state depend only on the central charge and the cross ratio
+$\mathsf x=\zcr/(1+\zcr)$ \cite[Abstract, and eq.~(1.8), p.~4]{VWZ}, and from lattice simulations they find that
+$-\log\Fid$ of the Petz map is quadratic in $\mathsf x$ for small $\mathsf x$, with the coefficient $0.070\,c$ determined
+numerically, and power laws for the rotated maps \cite[eq.~(2.13) and Fig.~5, p.~12]{VWZ}. For the massless Dirac
+fermion ($c=1$), \cref{thm:two-chirality} and Theorem~A give for the Petz map
+$-\log\Fid=2\Phi(2\zcr)=\frac2{3\pi^2}\zcr^2(1+o(1))$, with $2/(3\pi^2)\approx0.0675$, and
+$\zcr^2=\mathsf x^2+O(\mathsf x^3)$. For the tensor product of two chiral conformal nets, one for each light ray, the
+corresponding law, with a sign fixed by the orientation conventions, is \cref{conj:2d}. The lattice exponents of
+\cite{VWZ} are discussed in \cref{rem:numerics}, and their sequential protocols in \cref{cor:vwz}.
+
+The recovery bounds of Fawzi--Renner \cite{FR} and of Junge, Renner, Sutter, Wilde and Winter \cite{JRSWW} are
+proved for states of tripartite systems of type~I, and Faulkner, Hollands, Swingle and Wang \cite[Thm.~1,
+p.~6]{FHSW} establish the strengthened monotonicity of relative entropy, with rotated Petz maps, for inclusions
+of general von Neumann algebras. These results bound the error of a recovery map in terms of an entropy
+difference. The present paper evaluates the fidelity of networks of compressions and of the Petz maps directly,
+and compares the compression with every recovery channel. The comparison with the Markov defect of Longo and Xu
+\cite{LX} is a comparison of orders: for the free fermion the conditional mutual information is
+$\frac c6\zcr+O(\zcr^2)$, $c=r$, while the error of the compression is $\ftwo\zcr^2(1+o(1))$ and that of the
+Petz map $4\ftwo\zcr^2(1+o(1))$.
+
+\subsection{Organisation}\label{ss:intro-organisation}
+
+\Cref{sec:prelim} restates, without proofs, the definitions and results of Part~I used here, each with its
+reference: the geometry and the cross ratio, conformal nets and the implementation of the compression, the fidelity
+and the Bures form, the free fermion with its Petz maps, its compression and its conformal structure, and the
+second-order results, among them Theorems~A and~B. \Cref{sec:networks} develops the corner calculus, proves
+rigidity, computes the corner kernel and proves the network law. \Cref{sec:optimality} compares the compression
+with the Petz maps and with arbitrary recovery channels. \Cref{sec:outlook} contains the conjectures and the
+numerical evidence. Page numbers in citations of works listed with an arXiv number refer to the arXiv version.

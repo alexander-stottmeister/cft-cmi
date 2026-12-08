@@ -1,0 +1,7 @@
+lA=0.7 lBC=1.9 s=0.8 zeta=0.215384615385: max|mu k mu^-1 - k'| = 1.03e-48, inverse check 1.03e-48
+   mu(-lA+1e-40) = -9.5789e+39 (-> -inf); mu(0) = 0.0; mu(lBC) = 1.0; sup = 1.36842105263
+lA=3.0 lBC=0.5 s=2.5 zeta=2.14285714286: max|mu k mu^-1 - k'| = 8.55e-50, inverse check 8.55e-50
+   mu(-lA+1e-40) = -2.1e+41 (-> -inf); mu(0) = 0.0; mu(lBC) = 1.0; sup = 7.0
+lA=inf lBC=2.2 s=0.6 zeta=0.6: max|mu k mu^-1 - k'| = 1.34e-51, inverse check 1.34e-51
+ALL OK
+(a) max |Wbreve f + W_mu f| over 41 points of (-inf,(lA+lBC)/lBC) = 2.14e-50 OK

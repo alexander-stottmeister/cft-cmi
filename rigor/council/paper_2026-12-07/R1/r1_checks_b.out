@@ -1,0 +1,23 @@
+PASS W_S g_w = g_(-1/w)/w, w=(0.3+1.1j): dev=1.110e-16 tol=1.0e-10
+PASS W_S g_w = g_(-1/w)/w, w=(-2+0.4j): dev=2.112e-15 tol=1.0e-10
+PASS W_S g_w = g_(-1/w)/w, w=(0.7-0.9j): dev=5.551e-17 tol=1.0e-10
+PASS W_Mtheta e_0^+ = e^(+i(n+1/2)th) e_0^+: dev=6.206e-17 tol=1.0e-10
+PASS W_Mtheta e_0^- = e^(-i(n+1/2)th) e_0^-: dev=6.206e-17 tol=1.0e-10
+PASS W_Mtheta e_1^+ = e^(+i(n+1/2)th) e_1^+: dev=1.144e-16 tol=1.0e-10
+PASS W_Mtheta e_1^- = e^(-i(n+1/2)th) e_1^-: dev=1.144e-16 tol=1.0e-10
+PASS W_Mtheta e_2^+ = e^(+i(n+1/2)th) e_2^+: dev=7.850e-17 tol=1.0e-10
+PASS W_Mtheta e_2^- = e^(-i(n+1/2)th) e_2^-: dev=7.850e-17 tol=1.0e-10
+PASS W_M W_N = W_MN: dev=9.813e-18 tol=1.0e-10
+  |hat h(p)| at p=0.5,1,2 (p>0 part of W_mu f): ['1.84582', '1.19269', '0.722657']
+PASS counterexample: P_- W_mu f != 0 (1/|hat h(1)| small): dev=8.384e-01 tol=1.0e+03
+PASS signed W_S f = 1/(1+iy) has hat=0 at p=1 (real part check): dev=0.000e+00 tol=1.0e-08
+PASS Borchers conjugation: dev=1.110e-16 tol=1.0e-10
+PASS thm:three-faces dist^2 = 1/2||(1-J)(1+Delta)^-1/2 xi||^2: dev=0.000e+00 tol=1.0e-10
+PASS thm:three-faces sup face: dev=5.329e-15 tol=1.0e-08
+PASS thm:second-variation -logF/s^2 -> gB/8 (Richardson): dev=2.153e-05 tol=5.0e-03
+PASS S_{Phi,Psi} = J Delta^{1/2}: dev=1.251e-15 tol=1.0e-10
+PASS relent order (Araki 1.2): dev=1.554e-15 tol=1.0e-10
+PASS alpha(x^-1) - alpha(x)^-1 >= 0 (min eig >= -tol): dev=0.000e+00 tol=1.0e-10
+ALL PASS 19 checks
+diag dist2, rhs, supv, gB/8, extr: 5.581252916932563 (1.0618882945518084+2.220446049250313e-16j) 5.5812529169325575 7.6631814247004435 7.663346427367243
+diag three-faces: dist2 = np.float64(5.581252916932563)  half-norm form = np.float64(5.581252916932563)

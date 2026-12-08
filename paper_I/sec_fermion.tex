@@ -1,0 +1,1143 @@
+\section{The free fermion: geometric compression and the quadratic law}\label{sec:fermion}
+
+Throughout this section the model is the $r$-component free chiral fermion of \cref{def:fermion}, with
+central charge $c=r$ (that of $\cF_r^\rho$, \cref{prop:fermion-net}(d)), in the geometry of \cref{def:geometry}: $A=(-\lA,0)$, $B=(0,\lB)$,
+$C=(\lB,\lBC)$, $I=ABC$, $\sstar=\lC/\lB$, and the compression maps $k_s$. For $\sigma\in\RR$ let
+\begin{equation}\label{eq:fer-mu}
+ \mu_\sigma(x):=\frac{\lBC\,x}{\lBC+\sigma x},\qquad
+ \mu_\sigma\circ\mu_\tau=\mu_{\sigma+\tau},\qquad \mu_\sigma(BC)=\Bigl(0,\frac{\lBC}{1+\sigma}\Bigr)\ (\sigma\ge0),
+\end{equation}
+so that $k_s=\mu_s$ on $BC$ and $\mu_{\sstar}(BC)=B$, since $\lBC/(1+\sstar)=\lB$. Let $(\mathcal Jf)(x):=x^{-1}f(-1/x)$ and $T_af(x):=f(x-a)$; both are unitaries of $\hh$, and
+$\mathcal J^*=-\mathcal J$. For $\sigma\in\RR$ put $\breve W_\sigma:=\mathcal J^*T_{-\sigma/\lBC}\mathcal J$. A
+direct computation gives
+\begin{equation}\label{eq:fer-What}
+ (\breve W_\sigma f)(x)=\Bigl(1-\frac{\sigma x}{\lBC}\Bigr)^{-1}f\bigl(\mu_{-\sigma}(x)\bigr),
+\end{equation}
+so $(\breve W_\sigma)$ is a strongly continuous one-parameter unitary group. Since $\mu_\sigma$ maps
+$(0,\infty)$ onto $(0,\lBC/\sigma)$ for $\sigma>0$, on which $1-\sigma x/\lBC>0$, the operator
+$\breve W_\sigma$ coincides on $L^2((0,\infty);\CC^r)$ with the half-density push-forward
+$\Wpush{\mu_\sigma}$ for $\sigma\ge0$; on the whole line the factor in \eqref{eq:fer-What} carries the sign of
+$1-\sigma x/\lBC$, and the following lemma uses this sign.
+
+\begin{lemma}\label{lem:fer-J}
+$\mathcal J$ and $T_a$, $a\in\RR$, commute with $\Pp$. Hence so does $\breve W_\sigma$, $\sigma\in\RR$.
+\end{lemma}
+
+\begin{proof}
+$T_a$ acts in the Fourier picture as multiplication by $e^{-ipa}$. For $w\in\CC\setminus\RR$ let
+$f_w(x):=(x-w)^{-1}\in L^2(\RR)$. Closing the contour in the half-plane where $e^{-ipx}$ decays gives
+$\widehat{f_w}(p)=2\pi i\,e^{-ipw}\one_{(-\infty,0)}(p)$ if $\operatorname{Im}w>0$, and
+$\widehat{f_w}(p)=-2\pi i\,e^{-ipw}\one_{(0,\infty)}(p)$ if $\operatorname{Im}w<0$. So $f_w\in\Ran\Pp$ for
+$\operatorname{Im}w>0$, and these functions are total in $\Ran\Pp$: if $\widehat g$ is supported in
+$(-\infty,0)$ and $\ip{f_w}g=0$ for all $w=x_0+iy_0$, $y_0>0$, then the Fourier transform of the
+integrable function $q\mapsto\overline{\widehat g(-q)}e^{-qy_0}\one_{(0,\infty)}(q)$ vanishes, so $g=0$.
+Likewise $\{f_w:\operatorname{Im}w<0\}$ is total in $\Ran\Pm$. Now
+$(\mathcal Jf_w)(x)=x^{-1}(-1/x-w)^{-1}=-w^{-1}f_{-1/w}(x)$, and $-1/w$ lies in the same half-plane as $w$.
+Hence $\mathcal J\Ran\Pp\subset\Ran\Pp$ and $\mathcal J\Ran\Pm\subset\Ran\Pm$, which for a unitary means
+$\mathcal J\Pp=\Pp\mathcal J$. All operators act componentwise on $\CC^r$, and the statement for $\breve W_\sigma$ follows by composition.
+\end{proof}
+
+We put $\Bor{\sigma}:=\Gamma(\breve W_\sigma)$, the unique unitary with $\Bor{\sigma}\Omega=\Omega$ and
+$\Bor{\sigma}a(f)\Bor{\sigma}^*=a(\breve W_\sigma f)$; it exists because $\breve W_\sigma$ commutes with
+$\Pp$, so that the Bogoliubov automorphism preserves the quasi-free state $\omega$. Uniqueness holds
+because $\Omega$ is cyclic for the CAR algebra; it gives $\Gamma(W)\Gamma(W')=\Gamma(WW')$ for unitaries
+commuting with $\Pp$, hence $\Bor{\sigma}\Bor{\tau}=\Bor{\sigma+\tau}$ and
+$\Bor\sigma=\Gamma(\mathcal J)^*\Gamma(T_{-\sigma/\lBC})\Gamma(\mathcal J)$. For an open interval
+$K\subset(0,\infty)$ and $\sigma\ge0$, $\breve W_\sigma=\Wpush{\mu_\sigma}$ maps $L^2(K;\CC^r)$ onto
+$L^2(\mu_\sigma(K);\CC^r)$, so $\Ad\Bor{\sigma}$ maps $\cF_r(K)$ onto $\cF_r(\mu_\sigma(K))$.
+
+\subsection{Petz maps of the half-sided modular inclusion}\label{ss:fer-petz}
+
+Let $\cN\subset\cM$ be von Neumann algebras on a Hilbert space with a common cyclic and separating unit
+vector $\Omega$, and write $\Delta_\cM,J_\cM$ and $\Delta_\cN,J_\cN$ for the modular objects. In this
+situation the standard-form isometry of \cite[eq.~(16), p.~5]{FHSW} is the identity, and the Petz map
+of $\cN\subset\cM$ with respect to the vector state of $\Omega$ is
+$\alpha^{\mathrm P}(x)=J_\cN J_\cM\,x\,J_\cM J_\cN$ \cite[eq.~(21), p.~5]{FHSW}; the rotated Petz maps
+are $\alpha^{\mathrm P}_t:=\varsigma^\cN_{-t}\circ\alpha^{\mathrm P}\circ\varsigma^\cM_t$, $t\in\RR$, with
+$\varsigma^\cM_t=\Ad\Delta_\cM^{it}$ \cite[eq.~(8), p.~4, and eq.~(25), p.~6]{FHSW}. Thus
+$\alpha^{\mathrm P}=\alpha^{\mathrm P}_0$.
+
+The sign of the Borchers relation below is fixed by the energy positivity of the vacuum, which we
+first make explicit in the conventions of \cref{def:fermion}, with the translations $T_a$ defined
+at the beginning of this section.
+
+\begin{lemma}\label{lem:fer-positive}
+The unitary group $a\mapsto\Gamma(T_{-a})$ is strongly continuous and has a nonnegative generator.
+\end{lemma}
+
+\begin{proof}
+$T_{-a}$ is multiplication by $e^{ipa}$ in the Fourier picture, so it commutes with $\Pp$ and
+$\Gamma(T_{-a})$ is defined; strong continuity follows from that of $a\mapsto T_{-a}$, since
+$\norm{a(f)}=\norm f$ and the vectors $b_1\cdots b_n\Omega$ with $b_j\in\{a(f),a^*(f)\}$ span a dense
+subspace. Call $a^*(g)$ with $\widehat g\in C_c^\infty((0,\infty);\CC^r)$ and $a(f)$ with
+$\widehat f\in C_c^\infty((-\infty,0);\CC^r)$ \emph{creators}, and $a(g)$, $a^*(f)$ with $g,f$ of the
+same kind \emph{annihilators}. From $\omega(a^*(g)a(g))=\ip g{\Pp g}=0$ for $g\in\Ran\Pm$ and
+$\omega(a(f)a^*(f))=\ip f{\Pm f}=0$ for $f\in\Ran\Pp$ we get $a(\Pm h)\Omega=0=a^*(\Pp h)\Omega$ for all
+$h\in\hh$. Splitting every $a^\#(h)=a^\#(\Pp h)+a^\#(\Pm h)$, moving the annihilators of $\Omega$ to the
+right with the CAR, and approximating $\Pm h$ and $\Pp h$ in norm by functions with Fourier transforms
+in $C_c^\infty((0,\infty))$ and $C_c^\infty((-\infty,0))$, we see that the products of creators applied
+to $\Omega$ span a dense subspace $\mathcal D$.
+
+Let $\Psi=c_1\cdots c_n\Omega$ and $\Psi'=c'_1\cdots c'_m\Omega$ be products of creators. Then
+$\ip\Psi{\Gamma(T_{-a})\Psi'}=\ip\Omega{c_n^*\cdots c_1^*\,\tau_a(c'_1)\cdots\tau_a(c'_m)\Omega}$, where
+$\tau_a(c')$ is $c'$ with its test function replaced by its image under $T_{-a}$. Each $c_j^*$ is an
+annihilator; anticommuting it to the right through the $\tau_a(c'_k)$ and using $c_j^*\Omega=0$
+expresses the matrix element as a finite sum of signed products of the anticommutators
+\begin{align*}
+ \{a(g),a^*(T_{-a}g')\}&=\ip g{T_{-a}g'}=\frac1{2\pi}\int_0^\infty e^{ipa}\,
+ \overline{\widehat g(p)}\cdot\widehat{g'}(p)\,dp,\\
+ \{a^*(f),a(T_{-a}f')\}&=\ip{T_{-a}f'}f=\frac1{2\pi}\int_0^\infty e^{iqa}\,
+ \overline{\widehat{f'}(-q)}\cdot\widehat f(-q)\,dq,
+\end{align*}
+all other anticommutators of an annihilator with a translated creator being zero. Every factor is
+thus the Fourier transform of a function in $C_c^\infty((0,\infty))$, and so is every product of such
+factors (convolution preserves support in $(0,\infty)$). Hence $a\mapsto\ip\Psi{\Gamma(T_{-a})\Psi'}$ is
+the Fourier transform of a finite measure supported in $[0,\infty)$ for all $\Psi,\Psi'\in\mathcal D$.
+If $E$ is the spectral measure of the generator, $\ip\Psi{E(\cdot)\Psi}$ is therefore supported in
+$[0,\infty)$ for $\Psi\in\mathcal D$ (uniqueness of Fourier--Stieltjes transforms), so
+$E((-\infty,0))\Psi=0$ on the dense set $\mathcal D$ and $E((-\infty,0))=0$.
+\end{proof}
+
+\begin{proposition}\label{prop:petz-borchers}
+Let $\cM:=\cF_r(BC)$ and $\cN:=\cF_r(B)$.
+\begin{enumerate}
+\item $\sigma\mapsto\Bor\sigma$ is a strongly continuous unitary group with nonnegative generator and
+ $\Bor\sigma\Omega=\Omega$; for $\sigma\ge0$, $\Bor\sigma\cM\Bor\sigma^*=\cF_r(\mu_\sigma(BC))\subset\cM$, and
+ $\cN=\Bor{\sstar}\cM\Bor{\sstar}^*$.
+\item For all $t,\sigma\in\RR$,
+ $\Delta_\cM^{it}\Bor\sigma\Delta_\cM^{-it}=\Bor{e^{-2\pi t}\sigma}$ and $J_\cM\Bor\sigma J_\cM=\Bor{-\sigma}$.
+ In particular $\Delta_\cM^{it}\cN\Delta_\cM^{-it}\subset\cN$ for $t\le0$.
+\item The Petz map of $\cN\subset\cM$ is $\alpha^{\mathrm P}=\Ad\Bor{2\sstar}|_\cM$, and for every $t\in\RR$
+ \begin{equation}\label{eq:fer-st}
+  \alpha^{\mathrm P}_t=\Ad\Bor{s_t}|_\cM,\qquad s_t:=\sstar\bigl(1+e^{2\pi t}\bigr),
+ \end{equation}
+ so that $\alpha^{\mathrm P}_t(\cM)=\cF_r(\mu_{s_t}(BC))\subset\cN$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) By construction $\Bor\sigma=\Gamma(\mathcal J)^*\,\Gamma(T_{-\sigma/\lBC})\,\Gamma(\mathcal J)$. By \cref{lem:fer-positive} this is
+a strongly continuous unitary group whose generator is unitarily equivalent to $\lBC^{-1}$ times a
+nonnegative operator. The remaining assertions follow from \eqref{eq:fer-mu} and the paragraph
+preceding this subsection, since $\mu_\sigma(BC)\subset BC$ for $\sigma\ge0$ and $\mu_{\sstar}(BC)=B$.
+
+(2) $\Omega$ is cyclic and separating for $\cM$ by the Reeh--Schlieder paragraph of \cref{ss:pre-fermion}. By
+(1), the hypotheses of case (A) of \cite[Thm.~II.9, pp.~322--323]{Borchers} hold: $\cM$ is a von
+Neumann algebra with cyclic and separating vector $\Omega$, $\sigma\mapsto\Bor\sigma$ is a continuous
+unitary group with positive generator leaving $\Omega$ invariant, and $\Ad\Bor\sigma\cM\subset\cM$ for
+$\sigma\ge0$. That theorem gives the two identities, in the convention $\Ad\Delta_\cM^{it}$ for the modular
+automorphisms used there and above. Consequently
+$\Delta_\cM^{it}\cN\Delta_\cM^{-it}=\cF_r(\mu_{e^{-2\pi t}\sstar}(BC))$, which lies in
+$\cF_r(\mu_{\sstar}(BC))=\cN$ when $e^{-2\pi t}\sstar\ge\sstar$, i.e.\ when $t\le0$, because
+$\sigma\mapsto\mu_\sigma(BC)$ is decreasing.
+
+(3) Write $U:=\Bor{\sstar}$. If $S_\cM$ is the Tomita operator of $(\cM,\Omega)$, then
+$US_\cM U^*(UxU^*)\Omega=Ux^*\Omega=(UxU^*)^*\Omega$ for $x\in\cM$, so $US_\cM U^*$ is the Tomita
+operator of $(\cN,\Omega)$; by uniqueness of the polar decomposition, $J_\cN=UJ_\cM U^*$ and
+$\Delta_\cN^{it}=U\Delta_\cM^{it}U^*$. By (2), $J_\cM U^*=J_\cM\Bor{-\sstar}=\Bor{\sstar}J_\cM$, hence
+$J_\cN=\Bor{2\sstar}J_\cM$, $J_\cN J_\cM=\Bor{2\sstar}$ and
+$J_\cM J_\cN=J_\cM\Bor{2\sstar}J_\cM=\Bor{-2\sstar}=\Bor{2\sstar}^*$. This gives
+$\alpha^{\mathrm P}=\Ad\Bor{2\sstar}$. For the rotated maps, $\alpha^{\mathrm P}_t=\Ad Y_t$ with
+\begin{align*}
+ Y_t&=\Delta_\cN^{-it}\Bor{2\sstar}\Delta_\cM^{it}
+ =U\Delta_\cM^{-it}\Bor{-\sstar}\Bor{2\sstar}\Delta_\cM^{it}\\
+ &=\Bor{\sstar}\,\Delta_\cM^{-it}\Bor{\sstar}\Delta_\cM^{it}
+ =\Bor{\sstar}\Bor{e^{2\pi t}\sstar}=\Bor{s_t},
+\end{align*}
+by (2) with $t$ replaced by $-t$ and the group law. Finally $s_t>\sstar$, so
+$\mu_{s_t}(BC)\subset\mu_{\sstar}(BC)=B$.
+\end{proof}
+
+\begin{remark}\label{rem:fer-st}
+The sign of the exponent in \eqref{eq:fer-st} is tied to the direction of positive energy in
+\cref{lem:fer-positive}: for the opposite orientation of the light ray the same computation, with case
+(B) of \cite[Thm.~II.9]{Borchers}, gives $\sstar(1+e^{-2\pi t})$. The compression $s=\sstar$ and the Petz
+map $s=2\sstar$ do not depend on this sign. For $s=s_t$ the recovery variable of \cref{def:geometry} is
+$\zeta=\zcr(1+e^{2\pi t})$, by \cref{lem:cross-ratio}.
+\end{remark}
+
+\subsection{The zero-collar compression}\label{ss:fer-compression}
+
+For $s\ge0$ the compression map $k_s$ of \cref{def:geometry} is the identity on $A$ and equals
+$\mu_s$ on $BC$; it is an increasing bijection of $I$ onto $I_s=(-\lA,\lBC/(1+s))$, of class $C^1$
+with $k_s'(0)=1$, and $I_s\subset AB$ if and only if $s\ge\sstar$. Its half-density push-forward
+$\Wpush{k_s}=\one_{\hh_A}\oplus\breve W_s|_{\hh_{BC}}$ is a unitary of $\hh_I=\hh_A\oplus\hh_{BC}$ onto
+$\hh_{I_s}$ (we identify $\hh_{I_s}=\hh_A\oplus\hh_{\mu_s(BC)}$, the point $0$ being a null set). The
+\emph{pulled-back symbol} is $\widetilde Q_s:=\Wpush{k_s}^*\QK{I_s}\Wpush{k_s}$, an operator on $\hh_I$ with
+$0\le\widetilde Q_s\le\one$.
+
+\begin{theorem}\label{thm:trace-norm}
+For every $s\ge0$, with $\zeta=\lA s/(\lA+\lBC)$, the operator $\QK I-\widetilde Q_s$ is trace class and
+\[
+ \norm{\QK I-\widetilde Q_s}_1=\frac r{2\pi}\log(1+\zeta).
+\]
+More precisely, in the decomposition $\hh_I=\hh_A\oplus\hh_{BC}$ the diagonal blocks of
+$\QK I-\widetilde Q_s$ vanish, and its off-diagonal block is unitarily equivalent to
+$\frac i{2\pi}R_s\otimes\one_{\CC^r}$, where $R_s:L^2(0,\lBC)\to L^2(0,\lA)$ has the nonnegative kernel
+\begin{equation}\label{eq:fer-Rs}
+ R_s(u,v)=\frac1{u+v}-\frac{\lBC}{\lBC(u+v)+suv}=\frac{suv}{(u+v)\bigl(\lBC(u+v)+suv\bigr)}
+\end{equation}
+and $\norm{R_s}_1=\frac12\log(1+\zeta)$.
+\end{theorem}
+
+\begin{proof}
+\emph{Diagonal blocks.} On $\hh_A$ the map $\Wpush{k_s}$ is the identity and $A\subset I_s$, so the
+$A\times A$ blocks of $\QK I$ and $\widetilde Q_s$ are both $E_A\Pp E_A$. On $\hh_{BC}$ the map
+$\Wpush{k_s}$ agrees with the unitary $\breve W_s$ of $\hh$, which maps $\hh_{BC}$ into $\hh_{I_s}$ and
+commutes with $\Pp$ (\cref{lem:fer-J}); hence the $BC\times BC$ block of $\widetilde Q_s$ is
+$E_{BC}\breve W_s^*\Pp\breve W_sE_{BC}=E_{BC}\Pp E_{BC}$, that of $\QK I$.
+
+\emph{Off-diagonal block.} For $f\in\hh$ and $g\in\hh$ supported in compact subsets of disjoint open
+sets, $\ip f{\Pp g}=\iint\overline{f(x)}\,(2\pi i)^{-1}(x-y)^{-1}g(y)\,dx\,dy$, the kernel of $\Pp$ being
+$(2\pi i)^{-1}(x-y-i0)^{-1}$ (\cref{def:fermion}). Let $f$ be supported in a compact subset of $A$ and
+$g$ in a compact subset of $BC$, and write $x=-u$, $y=v$ with $u\in(0,\lA)$, $v\in(0,\lBC)$. For $\QK I$
+the kernel is $(2\pi i)^{-1}(-u-v)^{-1}=\frac i{2\pi}(u+v)^{-1}$. For $\widetilde Q_s$ we have
+$\ip f{\widetilde Q_sg}=\ip f{\Pp\Wpush{\mu_s}g}$, and the substitution $y'=\mu_s(v)$, with
+$(\Wpush{\mu_s}g)(\mu_s(v))=g(v)\mu_s'(v)^{-1/2}$, $dy'=\mu_s'(v)\,dv$ and
+\[
+ \mu_s'(v)^{1/2}=\frac{\lBC}{\lBC+sv},\qquad -u-\mu_s(v)=-\frac{\lBC(u+v)+suv}{\lBC+sv},
+\]
+gives the kernel $\frac i{2\pi}\lBC/(\lBC(u+v)+suv)$. The difference is $\frac i{2\pi}R_s(u,v)$ with $R_s$ as in \eqref{eq:fer-Rs}, acting diagonally on
+$\CC^r$. Below we show that the operator defined by the kernel \eqref{eq:fer-Rs} is unitarily
+equivalent to a trace-class operator $H$ and that its form on compactly supported functions is given
+by the absolutely convergent kernel integral. Since the off-diagonal block of $\QK I-\widetilde Q_s$ is
+bounded and the two bounded forms agree on a dense set, that block equals
+$\frac i{2\pi}\,\mathcal R\,(R_s\otimes\one_{\CC^r})$, where $(\mathcal Rh)(x)=h(-x)$ is the unitary
+reflection of $L^2(0,\lA)$ onto $L^2(A)$.
+
+\emph{Hankel form.} For $d>0$ the map $(\mathcal J_dh)(p)=p^{-1}h(1/p)$ is a unitary of $L^2(0,d)$ onto
+$L^2(1/d,\infty)$ (substitute $u=1/p$). The kernel of
+$\mathcal J_{\lA}R_s\mathcal J_{\lBC}^*$ is $(pq)^{-1}R_s(1/p,1/q)=s/\bigl((p+q)(\lBC(p+q)+s)\bigr)$, and
+after the translations $p=\lA^{-1}+x$, $q=\lBC^{-1}+y$ onto $L^2(0,\infty)$ it becomes
+\begin{gather*}
+ H(x,y)=\frac1{x+y+m_0}-\frac1{x+y+m_0+m_1},\\
+ m_1=\frac s{\lBC},\qquad m_0=\frac1{\lA}+\frac1{\lBC},\qquad \frac{m_1}{m_0}=\zeta .
+\end{gather*}
+So $R_s=\mathcal J_{\lA}^*\mathcal T_{\lA}^*H\,\mathcal T_{\lBC}\mathcal J_{\lBC}$ with the unitary translations $\mathcal T_d h(x)=h(d^{-1}+x)$, and $R_s$, $H$ have the same singular values. With $e_\rho(x)=e^{-\rho x}$, $\norm{e_\rho}^2=(2\rho)^{-1}$,
+\[
+ H=\int_0^\infty e^{-m_0\rho}\bigl(1-e^{-m_1\rho}\bigr)\,\lvert e_\rho\rangle\langle e_\rho\rvert\,d\rho ,
+\]
+a Bochner integral in $\Sone$: the integrand is $\Sone$-continuous in $\rho$, its trace norm
+$e^{-m_0\rho}(1-e^{-m_1\rho})/(2\rho)$ is integrable (bounded by $m_1/2$ near $0$ and by
+$e^{-m_0\rho}$ for $\rho\ge1$), and the kernel of the integral is $H(x,y)$ by
+$\int_0^\infty e^{-u\rho}d\rho=u^{-1}$, $u>0$. Each term is positive, so $H\ge0$ and
+\begin{align*}
+ \norm{R_s}_1=\Tr H&=\frac12\int_0^\infty\frac{e^{-m_0\rho}-e^{-(m_0+m_1)\rho}}\rho\,d\rho\\
+ &=\frac12\int_0^{m_1}\!\!\int_0^\infty e^{-(m_0+t)\rho}\,d\rho\,dt=\frac12\log\frac{m_0+m_1}{m_0},
+\end{align*}
+where we wrote $e^{-m_0\rho}-e^{-(m_0+m_1)\rho}=\rho\int_0^{m_1} e^{-(m_0+t)\rho}dt$ and used
+Tonelli's theorem for the nonnegative integrand.
+
+\emph{Conclusion.} A self-adjoint operator $\bigl(\begin{smallmatrix}0&X\\X^*&0\end{smallmatrix}\bigr)$
+has absolute value $\abs{X^*}\oplus\abs X$, hence trace norm $2\norm X_1$. With
+$\norm X_1=\frac1{2\pi}\,r\,\norm{R_s}_1$ this gives $\norm{\QK I-\widetilde Q_s}_1=\frac r{2\pi}\log(1+\zeta)$.
+\end{proof}
+
+Since $\Wpush{k_s}$ is a unitary of $\hh_I$ onto $\hh_{I_s}$, the relations $a(f)\mapsto a(\Wpush{k_s}f)$
+define a parity-preserving $*$-isomorphism $\beta_s$ of the CAR algebra over $\hh_I$ onto the CAR algebra
+over $\hh_{I_s}$ (the CAR algebra over a Hilbert space is generated by the $a(f)$ subject only to the
+anticommutation relations, which $\Wpush{k_s}$ preserves, and it is simple). We call a positive map between
+von Neumann algebras normal if it maps the supremum of every bounded increasing net of positive elements
+to the supremum of the image net.
+
+\begin{theorem}\label{thm:normal}
+For every $s\ge0$ the isomorphism $\beta_s$ extends uniquely to a normal parity-preserving
+$*$-isomorphism
+\[
+ \alpha_s:\cF_r(I)\longrightarrow\cF_r(I_s)
+\]
+onto $\cF_r(I_s)$. Moreover $\alpha_s|_{\cF_r(A)}=\id$ and $\alpha_s|_{\cF_r(BC)}=\Ad\Bor s|_{\cF_r(BC)}$. For
+$s\ge\sstar$ the range lies in $\cF_r(AB)$; in particular $\alpha_{2\sstar}$ and $\alpha_{s_t}$ restrict on
+$\cF_r(BC)$ to the Petz map $\alpha^{\mathrm P}$ and to the rotated Petz map $\alpha^{\mathrm P}_t$ of
+\cref{prop:petz-borchers}, and $\alpha_{\sstar}$ maps $\cF_r(I)$ onto $\cF_r(AB)$.
+\end{theorem}
+
+We call $\alpha_{\sstar}$ the \emph{zero-collar compression}, and $\alpha_s$, $s\ge0$, the compressions.
+
+\begin{proof}
+Let $\pi_I$ and $\pi_{I_s}$ be the identity representations of the CAR algebras $\mathrm{CAR}(\hh_I)$ and
+$\mathrm{CAR}(\hh_{I_s})$ on the Fock space. By \cref{def:fermion},
+\[
+\pi_I(\mathrm{CAR}(\hh_I))''=\cF_r(I),\qquad\pi_{I_s}(\mathrm{CAR}(\hh_{I_s}))''=\cF_r(I_s).
+\]
+As $\Omega$ is cyclic for $\cF_r(I)$ (Reeh--Schlieder) and $\pi_I$ of the
+CAR algebra is strongly dense in $\cF_r(I)$, $\Omega$ is cyclic for $\pi_I$, which is therefore unitarily
+equivalent to the GNS representation of the restricted vacuum $\omega_I$, the gauge-invariant
+quasi-free state with symbol $\QK I$. In the same way, $\Omega$ is cyclic for $\pi_{I_s}\circ\beta_s$,
+because $\beta_s$ is onto, and $\Omega$ induces on the CAR algebra over $\hh_I$ the state
+$\widetilde\omega_s:=\omega\circ\beta_s$, which is gauge-invariant quasi-free with symbol $\widetilde Q_s$: indeed
+$\widetilde\omega_s(a^*(f)a(g))=\ip{\Wpush{k_s}g}{\QK{I_s}\Wpush{k_s}f}=\ip g{\widetilde Q_sf}$, and the higher
+correlation functions of $\widetilde\omega_s$ are those of $\omega$ evaluated on the images
+$\Wpush{k_s}f_j$, hence the determinants of the two-point functions required in
+\cite[Def.~1.2, p.~4]{PS}.
+
+By \cref{thm:trace-norm}, $\QK I-\widetilde Q_s\in\Sone$, and so is
+$(\one-\QK I)-(\one-\widetilde Q_s)$. Since $\QK I,\widetilde Q_s,\one-\QK I,\one-\widetilde Q_s$ are positive,
+\cite[Lemma~4.1, p.~21]{PS} gives
+\begin{gather*}
+ \norm{\QK I^{1/2}-\widetilde Q_s^{1/2}}_2^2\le\frac r{2\pi}\log(1+\zeta),\\
+ \norm{(\one-\QK I)^{1/2}-(\one-\widetilde Q_s)^{1/2}}_2^2\le\frac r{2\pi}\log(1+\zeta).
+\end{gather*}
+The space $\hh_I$ is separable, so \cite[Thm.~5.1, p.~25]{PS} shows that $\omega_I$ and $\widetilde\omega_s$
+are quasi-equivalent. (Powers and St{\o}rmer take $f\mapsto a(f)$ linear; replacing $\hh_I$ by its
+complex conjugate space turns our $a$ into theirs, leaves the symbols unchanged as maps, and does not
+change Hilbert--Schmidt norms. The criterion is moreover symmetric under $Q\mapsto\one-Q$.) By
+definition \cite[Def.~1.1, pp.~3--4]{PS}, and after transporting by the unitary equivalences of the first
+paragraph, there is a $*$-isomorphism $\alpha_s$ of $\pi_I(\mathrm{CAR}(\hh_I))''=\cF_r(I)$ onto
+$(\pi_{I_s}\circ\beta_s)(\mathrm{CAR}(\hh_I))''=\pi_{I_s}(\mathrm{CAR}(\hh_{I_s}))''=\cF_r(I_s)$ with $\alpha_s\circ\pi_I=\pi_{I_s}\circ\beta_s$.
+
+A $*$-isomorphism of von Neumann algebras and its inverse are positive, so $\alpha_s$ is an order
+isomorphism and preserves suprema of bounded increasing nets: it is normal. Two normal maps that agree
+on the ultraweakly dense $*$-algebra $\pi_I(\mathrm{CAR}(\hh_I))$ agree on $\cF_r(I)$, which gives uniqueness. The
+parity automorphism $\Ad\Gamma(-\one)$ commutes with $\beta_s$; hence $\alpha_s\circ\Ad\Gamma(-\one)$ and
+$\Ad\Gamma(-\one)\circ\alpha_s$ are normal maps that agree on $\pi_I(\mathrm{CAR}(\hh_I))$, so they are equal. For
+$f\in\hh_A$, $\alpha_s(a(f))=a(f)$, and for $f\in\hh_{BC}$, $\alpha_s(a(f))=a(\Wpush{\mu_s}f)=a(\breve W_sf)=\Ad\Bor s(a(f))$;
+as $\cF_r(A)$ and $\cF_r(BC)$ are generated by these elements and all maps involved are normal, the two
+restriction identities follow. For $s\ge\sstar$ we have $I_s\subset AB$, hence
+$\cF_r(I_s)\subset\cF_r(AB)$ by isotony, with equality for $s=\sstar$ since $I_{\sstar}=AB$ up to the point
+$0$. The statements on the Petz maps are \cref{prop:petz-borchers}(3).
+\end{proof}
+
+\subsubsection*{The extension field}
+In the half-line chart ($\lA=\infty$, so $A=(-\infty,0)$, $I=(-\infty,\lBC)$ and $\zeta=s$) the
+compression extends to a one-parameter group of diffeomorphisms of $\RR$. Fix
+$b_{\rm cut}\in C^\infty(\RR;[0,1])$ with $b_{\rm cut}=1$ on $(-\infty,0]$ and $b_{\rm cut}=0$ on $[1,\infty)$, and put
+\begin{equation}\label{eq:fer-fc}
+ \fc(x):=0\quad(x\le0),\qquad \fc(x):=-\frac{x^2}{\lBC}\,b_{\rm cut}\Bigl(\frac x{\lBC}-1\Bigr)\quad(x>0).
+\end{equation}
+Then $\fc=-x^2/\lBC$ on $[0,\lBC]$, $\supp\fc\subset[0,2\lBC]$, $\fc$ is smooth on $\RR\setminus\{0\}$,
+$\fc(0)=\fc'(0)=0$, and $\fc''$ is bounded with a single jump, at $0$; so $\fc'$ is Lipschitz. Let
+$(\widetilde k_s)_{s\in\RR}$ be the flow of $\fc$, $\partial_s\widetilde k_s=\fc\circ\widetilde k_s$,
+$\widetilde k_0=\id$.
+
+\begin{lemma}\label{lem:fer-flow}
+The flow exists for all $s\in\RR$ and is a one-parameter group of increasing bijections of $\RR$ with
+$\widetilde k_s=\id$ outside $(0,2\lBC)$. Each $\widetilde k_s$ is $C^1$ with Lipschitz derivative and
+$e^{-\abs s\norm{\fc'}_\infty}\le\widetilde k_s'\le e^{\abs s\norm{\fc'}_\infty}$. For $s\ge0$,
+$\widetilde k_s=\mu_s$ on $[0,\lBC]$, hence $\widetilde k_s|_I=k_s$ and $\widetilde k_s(I)=I_s$.
+\end{lemma}
+
+\begin{proof}
+$\fc$ is bounded and globally Lipschitz, so the Picard--Lindel\"of theorem gives a unique global flow;
+integral curves of an autonomous scalar equation do not cross, so each $\widetilde k_s$ is increasing,
+and zeros of $\fc$ are fixed points. By differentiable dependence on initial data ($\fc\in C^1$),
+$\partial_s\widetilde k_s'=\fc'(\widetilde k_s)\widetilde k_s'$, i.e.\
+$\widetilde k_s'(x)=\exp\int_0^s\fc'(\widetilde k_\sigma(x))\,d\sigma$, which gives the two-sided bound and,
+$\fc'$ and $\widetilde k_\sigma$ being Lipschitz, the Lipschitz property of $\widetilde k_s'$. Since $\fc\le0$
+on $[0,\infty)$ and $\fc(0)=0$, the interval $[0,\lBC]$ is invariant under $\widetilde k_s$ for $s\ge0$;
+on it the equation reads $\partial_sy=-y^2/\lBC$, whose solution with $y(0)=x\ge0$ is
+$y(s)=\lBC x/(\lBC+sx)=\mu_s(x)$.
+\end{proof}
+
+For $s<0$ the flow moves $[0,\lBC]$ to the right and $\widetilde k_s|_I$ is not $k_s$; only $s\ge0$ is
+used together with the compression.
+
+\begin{lemma}\label{lem:fer-HS}
+Let $\gamma$ be an increasing bijection of $\RR$ of class $C^1$ with Lipschitz derivative, $\inf\gamma'>0$,
+and $\gamma=\id$ outside a compact interval $K$. Then $\Pp-\Wpush\gamma^*\Pp\Wpush\gamma$ is a
+Hilbert--Schmidt operator, and so are $\Pm\Wpush\gamma\Pp$ and $\Pp\Wpush\gamma\Pm$.
+\end{lemma}
+
+\begin{proof}
+Write $\eta_2:=\operatorname{ess\,sup}\abs{\gamma''}$, $\lambda_0:=\inf\gamma'$,
+$\eta_0:=\norm{\gamma-\id}_\infty$, $\eta_1:=\norm{(\gamma')^{1/2}-1}_\infty$, and
+$\varkappa(x,y):=(\gamma'(x)\gamma'(y))^{1/2}/(\gamma(x)-\gamma(y))-(x-y)^{-1}$ for $x\ne y$. With $d:=x-y$ and
+$\bar m:=\int_0^1\gamma'(y+td)\,dt\ge\lambda_0$ we have $\gamma(x)-\gamma(y)=\bar md$ and
+$\varkappa(x,y)=\bigl((\gamma'(x)\gamma'(y))^{1/2}-\bar m\bigr)/(\bar md)$. The geometric mean $(\gamma'(x)\gamma'(y))^{1/2}$ and the
+mean $\bar m$ both lie between the minimum and the maximum of $\gamma'$ on the segment from $y$ to $x$, whose difference
+is at most $\eta_2\abs d$. Hence $\abs{\varkappa}\le\eta_2/\lambda_0$ off the diagonal, so $\varkappa$ is bounded.
+For $f,g\in C_c^\infty$, the substitution $u=\gamma(x)$, $v=\gamma(y)$ in the form
+$\ip{\Wpush\gamma f}{\Pp\Wpush\gamma g}$ turns the $\delta$-function part of the kernel \eqref{eq:pre-Pplus-kernel} of $\Pp$ into
+$\frac12\ip fg$ and the principal-value part, excised on $\{\abs{\gamma(x)-\gamma(y)}>\varepsilon\}$, into
+the integral of $\overline{f(x)}g(y)[\varkappa(x,y)+(x-y)^{-1}]$ over the same set. The $\varkappa$-term converges
+absolutely; for the other, the deformed excision and the symmetric excision
+$\{\abs{x-y}>\varepsilon/\gamma'(x)\}$ differ, for fixed $x$, by a set of measure $O(\varepsilon^2)$ at distance at least a
+multiple of $\varepsilon$ from $x$, since $\gamma(x)-\gamma(y)=\gamma'(x)(x-y)+O((x-y)^2)$, so the two limits agree; and a
+symmetric excision of continuous positive radius yields the same limit as a constant one, the principal-value
+kernel being odd. Hence $\Pp-\Wpush\gamma^*\Pp\Wpush\gamma$ has the bounded kernel $\frac i{2\pi}\varkappa$.
+
+The kernel vanishes when $x,y\notin K$. Let $K_1$ be the set of points at distance less than
+$2\eta_0+1$ from $K$. On $K\times K_1$ and $K_1\times K$, which have finite measure, $\varkappa$ is bounded.
+For $x\in K$ and $y\notin K_1$ we have $\gamma(y)=y$, $\gamma'(y)=1$, $\abs{x-y}\ge1$ and
+$\abs{\gamma(x)-y}\ge\abs{x-y}-\eta_0\ge\frac12\abs{x-y}$, so
+\[
+ \abs{\varkappa(x,y)}=\frac{\abs{((\gamma'(x))^{1/2}-1)(x-y)+(x-\gamma(x))}}{\abs{\gamma(x)-y}\,\abs{x-y}}
+ \le\frac{2\eta_1}{\abs{x-y}}+\frac{2\eta_0}{\abs{x-y}^2},
+\]
+which is square integrable over $\abs{x-y}\ge1$ uniformly in $x$; by symmetry the same holds with $x,y$
+exchanged. Thus $\varkappa\in L^2(\RR^2)$. Finally
+$\Pm\Wpush\gamma\Pp=\Wpush\gamma(\Pp-\Wpush\gamma^*\Pp\Wpush\gamma)\Pp$ and
+$\Pp\Wpush\gamma\Pm=-\Wpush\gamma(\Pp-\Wpush\gamma^*\Pp\Wpush\gamma)\Pm$.
+\end{proof}
+
+\begin{lemma}\label{lem:implementer}
+In the half-line chart let $\widetilde W_s:=\Wpush{\widetilde k_s}$, $s\in\RR$. Then $(\widetilde W_s)$ is a
+strongly continuous one-parameter unitary group of $\hh$, and $\Pm\widetilde W_s\Pp$, $\Pp\widetilde W_s\Pm$ are
+Hilbert--Schmidt for every $s$; so $\widetilde W_s$ has an implementer $\Gamma(\widetilde W_s)$, a unitary
+of the Fock space, unique up to a phase, with $\Gamma(\widetilde W_s)a(f)\Gamma(\widetilde W_s)^*=a(\widetilde W_sf)$.
+For $s\ge0$, $\Ad\Gamma(\widetilde W_s)$ maps $\cF_r(I)$ onto $\cF_r(I_s)$ and extends $\beta_s$; we write
+$\alpha_s:=\Ad\Gamma(\widetilde W_s)|_{\cF_r(I)}$. The unit vector $\xi_s:=\Gamma(\widetilde W_s)^*\Omega$ is a
+vector representative of the normal state $\omega\circ\alpha_s$ on $\cF_r(I)$:
+$\ip{\xi_s}{x\,\xi_s}=\omega(\alpha_s(x))$ for $x\in\cF_r(I)$.
+\end{lemma}
+
+\begin{proof}
+The group law $\widetilde W_s\widetilde W_{s'}=\widetilde W_{s+s'}$ follows from the multiplicativity of the
+push-forward; strong continuity follows from dominated convergence on $C_c(\RR;\CC^r)$, using the
+bounds of \cref{lem:fer-flow} and the continuity of $(s,x)\mapsto\widetilde k_s(x),\widetilde k_s'(x)$. By
+\cref{lem:fer-flow}, $\widetilde k_s$ satisfies the hypotheses of \cref{lem:fer-HS} with $K=[0,2\lBC]$, so both
+off-diagonal blocks are Hilbert--Schmidt and by \cref{prop:pre-implementability}(i),(ii) the implementer
+exists and is unique up to a phase. For $s\ge0$ and $f\in\hh_I$ we have
+$\widetilde W_sf=\Wpush{k_s}f$, because $\widetilde k_s|_I=k_s$, $\widetilde k_s(I)=I_s$, and
+$(\Wpush\gamma f)(y)$ depends only on $f(\gamma^{-1}(y))$ and $\gamma'(\gamma^{-1}(y))$. Hence
+$\Ad\Gamma(\widetilde W_s)(a(f))=\beta_s(a(f))$ for $f\in\hh_I$. Since $\Ad\Gamma(\widetilde W_s)$ is a normal
+$*$-automorphism of the algebra of all bounded operators, it maps $\cF_r(I)=\{a(f):f\in\hh_I\}''$ onto
+$\{a(g):g\in\Wpush{k_s}\hh_I\}''=\cF_r(I_s)$. Finally
+$\ip{\xi_s}{x\xi_s}=\ip\Omega{\Gamma(\widetilde W_s)x\Gamma(\widetilde W_s)^*\Omega}=\omega(\alpha_s(x))$, and a
+vector state is normal.
+\end{proof}
+
+\begin{remark}\label{rem:fer-halfline}
+\Cref{thm:trace-norm,thm:normal} and their proofs hold verbatim in the half-line chart, with $\zeta=s$:
+the inversion $\mathcal J_\infty$ is a unitary of $L^2(0,\infty)$, the translation on the $A$-side is
+trivial, and $m_0=\lBC^{-1}$, $m_1/m_0=s$. By uniqueness of normal extensions the map $\alpha_s$ of
+\cref{lem:implementer} is the map of \cref{thm:normal}. Since $\fc$ vanishes on $(-\infty,0]$, the flow $\widetilde k_s$ restricts to $k_s$ on
+$I=(-\lA,\lBC)$ for every $\lA\in(0,\infty]$ and $s\ge0$, and the proof of \cref{lem:implementer} applies
+verbatim to finite configurations.
+\end{remark}
+
+\begin{lemma}\label{lem:moebius-chart}
+Let $\lA\in(0,\infty]$, $\lBC>0$ and $s\ge0$, let $A$, $BC$, $I$, $k_s$ and $\zeta$ be those of this configuration
+(\cref{def:geometry}), $\alpha_s$ its compression on $\cF_r(I)$, and $k'$, $\alpha'_\zeta$ the compression map and the
+compression of the half-line configuration $(\infty,1,\zeta)$. Let $D_\lambda f(x):=\lambda^{-1/2}f(x/\lambda)$,
+$\lambda>0$. If $\lA<\infty$, put
+\[
+ \mu_{\rm ch}(x):=\frac{(\lA+\lBC)\,x}{\lBC(x+\lA)},\qquad
+ \breve W_{\mu_{\rm ch}}:=D_{(\lA+\lBC)/\lBC}\,T_{1}\,D_{\lA}\,\mathcal J\,T_{\lA};
+\]
+if $\lA=\infty$, put $\mu_{\rm ch}(x):=x/\lBC$ and $\breve W_{\mu_{\rm ch}}:=D_{1/\lBC}$. Then:
+\begin{enumerate}
+\item[(a)] $\breve W_{\mu_{\rm ch}}$ is a unitary commuting with $\Pp$; $\mu_{\rm ch}$ is an increasing bijection of
+$(-\lA,\infty)$ onto $(-\infty,(\lA+\lBC)/\lBC)$ (onto $\RR$ if $\lA=\infty$) which fixes $0$ and maps $A$ onto
+$(-\infty,0)$, $BC$ onto $(0,1)$ and $I$ onto $(-\infty,1)$; and $\breve W_{\mu_{\rm ch}}f=\epsilon\Wpush{\mu_{\rm ch}}f$ for
+$f\in\hh_{(-\lA,\infty)}$, with $\epsilon=-1$ if $\lA<\infty$ and $\epsilon=1$ if $\lA=\infty$.
+\item[(b)] $\mu_{\rm ch}\circ k_s\circ\mu_{\rm ch}^{-1}=k'$ on $(-\infty,1)$.
+\item[(c)] $\breve W_{\mu_{\rm ch}}$ has a second quantisation $U_{\rm ch}:=\Gamma(\breve W_{\mu_{\rm ch}})$ with
+$U_{\rm ch}\Omega=\Omega$; $\Gamma(-\one)U_{\rm ch}\Gamma(-\one)=U_{\rm ch}$; and $\Ad U_{\rm ch}$ maps $\cF_r(K)$ onto
+$\cF_r(\mu_{\rm ch}(K))$ for every open interval $K\subset(-\lA,\infty)$, in particular $\cF_r(I)$ onto $\cF_r((-\infty,1))$.
+\item[(d)] $\Ad U_{\rm ch}\circ\alpha_s=\alpha'_\zeta\circ\Ad U_{\rm ch}$ on $\cF_r(I)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) The $D_\lambda$ are the half-density push-forwards along $x\mapsto\lambda x$; they are unitary and commute with $\Pp$,
+since $\widehat{D_\lambda f}(p)=\lambda^{1/2}\widehat f(\lambda p)$. If $\lA<\infty$, each factor of $\breve W_{\mu_{\rm ch}}$ is a
+unitary commuting with $\Pp$ (\cref{lem:fer-J}), and following $x\mapsto x+\lA\mapsto
+-1/(x+\lA)\mapsto-\lA/(x+\lA)\mapsto1-\lA/(x+\lA)$, followed by the dilation, shows that
+$\breve W_{\mu_{\rm ch}} f=-\Wpush{\mu_{\rm ch}} f$ for $f$ supported in $(-\lA,\infty)$, where $\Wpush{\mu_{\rm ch}}$ is the half-density
+push-forward of the increasing bijection $\mu_{\rm ch}$ of $(-\lA,\infty)$ onto $(-\infty,(\lA+\lBC)/\lBC)$; the
+sign comes from the factor $y^{-1}$, $y<0$, in $\mathcal J$. The map $\mu_{\rm ch}$ fixes $0$, maps $A$ onto
+$(-\infty,0)$, $BC$ onto $(0,1)$ and $I$ onto $(-\infty,1)$. If $\lA=\infty$, $\breve W_{\mu_{\rm ch}}=D_{1/\lBC}$ is the
+half-density push-forward along $\mu_{\rm ch}$, and the statements on $\mu_{\rm ch}$ are immediate.
+
+(b) On $(-\infty,0)$ both maps are the identity. On $[0,1]$, $\mu_{\rm ch}\circ\mu_s\circ\mu_{\rm ch}^{-1}$ is a
+M\"obius transformation fixing $0$ with derivative $1$ there, hence of the form $x\mapsto x/(1+\tau x)$,
+and $\tau$ is fixed by the image of $1=\mu_{\rm ch}(\lBC)$: since $\mu_s(\lBC)=\lBC/(1+s)$,
+\[
+ \mu_{\rm ch}\Bigl(\frac{\lBC}{1+s}\Bigr)=\frac{(\lA+\lBC)/(1+s)}{\lBC/(1+s)+\lA}=\frac{\lA+\lBC}{\lA+\lBC+\lA s}
+ =\frac1{1+\zeta},
+\]
+so $\tau=\zeta$ (for $\lA=\infty$, directly $\tau=s=\zeta$).
+
+(c) Since $\breve W_{\mu_{\rm ch}}$ commutes with $\Pp$, in \cref{prop:pre-implementability} $q=0$ and $p=\breve W_{\mu_{\rm ch}}$ is
+unitary, so a second quantisation exists and, by \eqref{eq:pre-overlap}, maps $\Omega$ to a multiple of modulus one of
+$\Omega$; we fix its phase so that $U_{\rm ch}\Omega=\Omega$. By \cref{prop:pre-implementability}(ii),
+$\Gamma(-\one)U_{\rm ch}\Gamma(-\one)$ is a second quantisation of $\breve W_{\mu_{\rm ch}}$, and it fixes $\Omega$, as $\Gamma(-\one)$ does
+(\cref{ss:pre-fermion}); so it equals
+$U_{\rm ch}$. Since $\breve W_{\mu_{\rm ch}}=\pm\Wpush{\mu_{\rm ch}}$ on $\hh_{(-\lA,\infty)}$, $\Ad U_{\rm ch}$ maps $\cF_r(K)$ onto
+$\cF_r(\mu_{\rm ch}(K))$ for every interval $K\subset(-\lA,\infty)$.
+
+(d) For $f\in\hh_I$,
+$\Wpush{\mu_{\rm ch}}\Wpush{k_s}f=\Wpush{\mu_{\rm ch}\circ k_s}f=\Wpush{k'\circ\mu_{\rm ch}}f=\Wpush{k'}\Wpush{\mu_{\rm ch}} f$ by (b), so
+$\Ad U_{\rm ch}\circ\alpha_s$ and $\alpha'_\zeta\circ\Ad U_{\rm ch}$ agree on the generators $a(f)$, $f\in\hh_I$; both are
+normal, so they agree on $\cF_r(I)$.
+\end{proof}
+
+\begin{lemma}\label{lem:moebius-ff}
+Let $(\lA,\lBC,s)$ and $(\lA',\lBC',s')$, where $\lA,\lA'\in(0,\infty]$ and $s,s'\ge0$, be two
+configurations with the same recovery variable $\zeta$, and let $\alpha_s$, $\alpha'_{s'}$ be the corresponding compressions on
+$\cF_r(I)$ and $\cF_r(I')$. Then
+$\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)=\Fid(\omega|_{\cF_r(I')},\omega\circ\alpha'_{s'})$ and
+$\relent{\omega|_{\cF_r(I)}}{\omega\circ\alpha_s}=\relent{\omega|_{\cF_r(I')}}{\omega\circ\alpha'_{s'}}$.
+\end{lemma}
+
+\begin{proof}
+It suffices to compare every configuration with the half-line configuration $(\infty,1,\zeta)$. Let $U_{\rm ch}$ be the
+unitary of \cref{lem:moebius-chart}. By \cref{lem:moebius-chart}(c),(d), $\omega\circ\Ad U_{\rm ch}=\omega$ (as
+$U_{\rm ch}\Omega=\Omega$), $\Ad U_{\rm ch}$ maps $\cF_r(I)$ onto $\cF_r((-\infty,1))$, and
+$\Ad U_{\rm ch}\circ\alpha_s=\alpha'_\zeta\circ\Ad U_{\rm ch}$ on $\cF_r(I)$. We obtain
+$\omega|_{\cF_r(I)}=\omega|_{\cF_r((-\infty,1))}\circ\Ad U_{\rm ch}$ and
+$\omega\circ\alpha_s=(\omega\circ\alpha'_\zeta)\circ\Ad U_{\rm ch}$. A spatial isomorphism $\Ad U_{\rm ch}$ carries vector
+representatives to vector representatives and relative modular operators to their unitary
+conjugates, so the fidelity and the relative entropy of \cref{def:fidelity,def:relent} are invariant
+under it.
+\end{proof}
+
+\begin{definition}\label{def:Phi}
+For $\zeta\in(0,\infty)$ let
+$\Phi(\zeta):=-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ for any configuration with recovery
+variable $\zeta$, finite or in the half-line chart (with $s=\zeta$ there); by \cref{lem:moebius-ff} this
+does not depend on the choice. We also put $\Phi(0):=0$. For the compression $s=\sstar$, the Petz map
+$s=2\sstar$ and the rotated Petz map $s=s_t$ the recovery variable is $\zcr$, $2\zcr$ and
+$\zcr(1+e^{2\pi t})$ respectively (\cref{lem:cross-ratio}).
+\end{definition}
+
+\begin{proposition}\label{prop:monotone}
+$\Phi$ and $\zeta\mapsto\relent{\omega|_{\cF_r(I)}}{\omega\circ\alpha_s}$ are nondecreasing on $(0,\infty)$.
+\end{proposition}
+
+\begin{proof}
+Let $0<\zeta_1<\zeta_2$. Choose $s>\zeta_2$, $\lBC=1$ and $\lA^{(i)}:=\zeta_i/(s-\zeta_i)$, so that
+$\lA^{(1)}<\lA^{(2)}$ and the configuration $(\lA^{(i)},1,s)$ has recovery variable $\zeta_i$. Then
+$I^{(1)}\subset I^{(2)}$, and the map $k_s$ is the same on $I^{(1)}$ for both configurations; hence
+$\alpha^{(2)}_s|_{\cF_r(I^{(1)})}=\alpha^{(1)}_s$, both being normal extensions of the same map on the
+generators. The states of the first configuration are the restrictions to $\cF_r(I^{(1)})$ of those of
+the second, and all these states are faithful (as in the proof of \cref{thm:linear-bound}). Monotonicity of
+the fidelity and of the relative entropy under restriction to a subalgebra (\cref{lem:pre-fid-props}(a) and
+\eqref{eq:pre-relent-mono}, which applies because $\cF_r(I^{(1)})$ is generated by the increasing finite-dimensional
+algebras $\mathrm{CAR}(\hh_n)$ of the proof of \cref{thm:qf-fidelity}(2)) gives $\Phi(\zeta_1)\le\Phi(\zeta_2)$ and the same for the
+relative entropy, by \cref{lem:moebius-ff}.
+\end{proof}
+
+\subsection{Fidelity of quasi-free states}\label{ss:fer-fidelity}
+
+We use two facts on the fidelity of \cref{def:fidelity}. First, for states with density matrices
+$\rho,\sigma$ on a full matrix algebra $M_N(\CC)$, $\Fid=\Tr\abs{\rho^{1/2}\sigma^{1/2}}$: in the
+representation $x\mapsto x\otimes\one$ on $\CC^N\otimes\CC^N$, with $\Omega_N:=\sum_je_j\otimes e_j$, the vector
+$(\rho^{1/2}\otimes\one)\Omega_N$ represents $\rho$ and $\{(\sigma^{1/2}\otimes u)\Omega_N:u\text{ unitary}\}$ consists of
+vector representatives of $\sigma$; together with the fact that every vector representative of $\sigma$ has
+the form $(\sigma^{1/2}\otimes v)\Omega_N$ with a contraction $v$, the supremum formula
+\eqref{eq:pre-AU-sup} gives $\Fid=\sup_v\abs{\Tr(\rho^{1/2}\sigma^{1/2}v^{\mathsf T})}=\Tr\abs{\rho^{1/2}\sigma^{1/2}}$.
+Second, the fidelity is continuous along increasing sequences of subalgebras.
+
+\begin{lemma}\label{lem:fer-below}
+Let $\cM_1\subset\cM_2\subset\cdots$ be von Neumann subalgebras of a von Neumann algebra $\cM$ with
+$\bigcup_n\cM_n$ strongly dense in $\cM$, and let $\varphi,\psi$ be normal states on $\cM$. Then
+$\Fid(\varphi|_{\cM_n},\psi|_{\cM_n})$ is nonincreasing in $n$ and converges to $\Fid(\varphi,\psi)$.
+\end{lemma}
+
+\begin{proof}
+Monotonicity under restriction (\cref{lem:pre-fid-props}(a)) gives that the sequence is nonincreasing and
+bounded below by $\Fid(\varphi,\psi)$. By the infimum formula \eqref{eq:pre-AU-inf}, for $\varepsilon>0$
+there is a positive invertible $x\in\cM$, $m\one\le x\le m'\one$ with $m>0$, such that
+$(\varphi(x)\psi(x^{-1}))^{1/2}\le\Fid(\varphi,\psi)+\varepsilon$. The union $\bigcup_n\cM_n$ is a unital
+$*$-algebra; by Kaplansky's density theorem there are self-adjoint $y_k$ in it with $\norm{y_k}\le\norm x$
+and $y_k\to x$ strongly. With the continuous function $\mathrm{cl}(\lambda):=\min(\max(\lambda,m),m')$, the
+elements $x_k:=\mathrm{cl}(y_k)$ lie in $\bigcup_n\cM_n$, satisfy $m\one\le x_k\le m'\one$, and, continuous
+functions being strongly continuous on norm-bounded sets of self-adjoint operators, $x_k\to\mathrm{cl}(x)=x$
+and $x_k^{-1}\to x^{-1}$ strongly. Each $x_k$ lies in some $\cM_{n_k}$, so
+$\Fid(\varphi|_{\cM_{n_k}},\psi|_{\cM_{n_k}})\le(\varphi(x_k)\psi(x_k^{-1}))^{1/2}$, and the right side
+tends to $(\varphi(x)\psi(x^{-1}))^{1/2}$ by normality (bounded strong convergence implies
+ultraweak convergence).
+\end{proof}
+
+Let $\hh_0$ be a Hilbert space of finite dimension, $\Fock(\hh_0)$ its antisymmetric Fock space, on which
+$\mathrm{CAR}(\hh_0)$ acts irreducibly, and $\Gamma(X):=\bigoplus_n X^{\wedge n}$ for an operator $X$ on $\hh_0$.
+Then $\Gamma(XY)=\Gamma(X)\Gamma(Y)$, $\Gamma(X)^*=\Gamma(X^*)$, $\Gamma(X)\ge0$ and $\Gamma(X)^{1/2}=\Gamma(X^{1/2})$ for
+$X\ge0$, and $\Tr\Gamma(X)=\det(\one+X)$, the last because $\Tr X^{\wedge n}$ is the $n$-th elementary symmetric
+function of the eigenvalues. For a symbol $0<Q<\one$ on $\hh_0$ put $G_Q:=Q(\one-Q)^{-1}$ and
+$\rho_Q:=\det(\one-Q)\,\Gamma(G_Q)$. In an orthonormal eigenbasis $(e_i)$ of $Q$, $Qe_i=q_ie_i$, the Fock space is
+$\bigotimes_i\CC^2$ and $\rho_Q=\bigotimes_i\operatorname{diag}(1-q_i,q_i)$; the state $\Tr(\rho_Q\,\cdot)$ is therefore
+the gauge-invariant quasi-free state with symbol $Q$, its $n$-point functions on the basis vectors being
+those of \cite[Def.~1.2, p.~4]{PS}.
+
+\begin{theorem}\label{thm:qf-fidelity}
+\textup{(1)} Let $\hh_0$ be finite-dimensional and $0<Q_1,Q_2<\one$, with $G_i:=Q_i(\one-Q_i)^{-1}$. Let
+$t_i$, $s_i$, $\tau_i$ be the eigenvalues of $G_1$, $G_2$ and $G_1^{1/2}G_2G_1^{1/2}$. Then
+\[
+ -\log\Fid(\omega_{Q_1},\omega_{Q_2})=\frac12\sum_i\log(1+t_i)+\frac12\sum_i\log(1+s_i)-\sum_i\log\bigl(1+\tau_i^{1/2}\bigr).
+\]
+\textup{(2)} Let $K$ be an open interval and $\varphi,\psi$ faithful normal states on $\cF_r(K)$ whose
+restrictions to $\mathrm{CAR}(\hh_K)$ are gauge-invariant quasi-free with symbols $Q_\varphi,Q_\psi$. Let
+$\hh_1\subset\hh_2\subset\cdots$ be finite-dimensional subspaces with dense union in $\hh_K$, and $E_n$ the
+orthogonal projection onto $\hh_n$. Then $0<E_nQ_\varphi E_n,E_nQ_\psi E_n<\one$ on $\hh_n$, and $-\log\Fid(\varphi,\psi)$
+is the limit, nondecreasing in $n$, of the expression in \textup{(1)} for $Q_1=E_nQ_\varphi E_n$, $Q_2=E_nQ_\psi E_n$.
+\end{theorem}
+
+\begin{proof}
+(1) With $c_i:=\det(\one-Q_i)$, $\rho_{Q_1}^{1/2}\rho_{Q_2}\rho_{Q_1}^{1/2}=c_1c_2\,\Gamma(G_1^{1/2}G_2G_1^{1/2})$, so
+$\Fid=\Tr(\rho_{Q_1}^{1/2}\rho_{Q_2}\rho_{Q_1}^{1/2})^{1/2}=(c_1c_2)^{1/2}\det(\one+(G_1^{1/2}G_2G_1^{1/2})^{1/2})$,
+and $c_i=\det(\one+G_i)^{-1}$.
+
+(2) The CAR algebra over $\hh_n$ is a finite-dimensional, hence von Neumann, subalgebra $\cM_n$ of
+$\cF_r(K)$, isomorphic to a full matrix algebra; the $\cM_n$ increase, and their union is norm dense in
+$\mathrm{CAR}(\hh_K)$ because $\norm{a(f)}=\norm f$, hence strongly dense in $\cF_r(K)$. The restriction of
+$\varphi$ to $\cM_n$ is quasi-free with symbol $Q_1=E_nQ_\varphi E_n$. If $Q_1f=0$ for a unit vector $f\in\hh_n$,
+then $\varphi(a(f)^*a(f))=\ip f{Q_\varphi f}=0$ with $a(f)\ne0$, contradicting faithfulness; likewise
+$(\one-Q_1)f=0$ would give $\varphi(a(f)a(f)^*)=0$. So $0<Q_1<\one$, and the same holds for $\psi$. Now (1)
+evaluates $-\log\Fid(\varphi|_{\cM_n},\psi|_{\cM_n})$, and \cref{lem:fer-below} gives the monotone convergence.
+\end{proof}
+
+\begin{theorem}\label{thm:linear-bound}
+Let $\zeta>0$ with $\varrho(\zeta):=\frac r{2\pi}\log(1+\zeta)<1$. Then
+\[
+ \Phi(\zeta)\le\frac{\varrho(\zeta)}{1-\varrho(\zeta)} .
+\]
+\end{theorem}
+
+\begin{proof}
+Take any configuration with recovery variable $\zeta$. The states $\omega|_{\cF_r(I)}$ and $\omega\circ\alpha_s$
+are faithful, because $\Omega$ is separating for $\cF_r(I)$ and $\cF_r(I_s)$ and $\alpha_s$ is a
+$*$-isomorphism onto $\cF_r(I_s)$ (\cref{thm:normal}); their symbols are $\QK I$ and $\widetilde Q_s$. Fix
+subspaces $\hh_n$ as in \cref{thm:qf-fidelity}(2) and write $Q_1=E_n\QK IE_n$, $Q_2=E_n\widetilde Q_sE_n$ on
+$\hh_n$, $S_i:=Q_i^{1/2}$, $C_i:=(\one-Q_i)^{1/2}$, $\rho_i:=\rho_{Q_i}$. By \cref{thm:qf-fidelity} it suffices to show
+$-\log\Fid(\omega_{Q_1},\omega_{Q_2})\le\varrho/(1-\varrho)$ for every $n$.
+
+With $G_i^{1/2}=S_iC_i^{-1}$ (commuting factors) and the identities for $\Gamma$ preceding
+\cref{thm:qf-fidelity},
+\begin{align*}
+ \Tr(\rho_1^{1/2}\rho_2^{1/2})&=\det(C_1C_2)\det(\one+G_1^{1/2}G_2^{1/2})\\
+ &=\det\bigl(C_1(\one+G_1^{1/2}G_2^{1/2})C_2\bigr)=\det(S_1S_2+C_1C_2)=:\det X .
+\end{align*}
+The eigenvalues of $G_1^{1/2}G_2^{1/2}$ are those of $G_2^{1/4}G_1^{1/2}G_2^{1/4}\ge0$, so $\det X>0$, and
+$\Fid(\omega_{Q_1},\omega_{Q_2})=\norm{\rho_1^{1/2}\rho_2^{1/2}}_1\ge\abs{\Tr(\rho_1^{1/2}\rho_2^{1/2})}=\det X$.
+Since $S_i^2+C_i^2=\one$,
+\[
+ \tfrac12(X+X^*)=\one-\tfrac12\Xi,\qquad \Xi:=(S_1-S_2)^2+(C_1-C_2)^2\ge0 .
+\]
+By \cite[Lemma~4.1, p.~21]{PS} applied to $(Q_1,Q_2)$ and to $(\one-Q_1,\one-Q_2)$, and since compression by
+$E_n$ does not increase the trace norm,
+$\Tr\Xi=\norm{S_1-S_2}_2^2+\norm{C_1-C_2}_2^2\le2\norm{E_n(\QK I-\widetilde Q_s)E_n}_1\le2\varrho$ by
+\cref{thm:trace-norm}. Hence every eigenvalue $t_j$ of $\Xi$ satisfies $0\le t_j\le\Tr\Xi\le2\varrho<2$,
+and $\frac12(X+X^*)$ is positive definite. The Ostrowski--Taussky inequality
+$\det\frac12(X+X^*)\le\abs{\det X}$ for matrices with positive definite real part, in the form stated in
+\cite[Lemma~3.1, p.~5]{NF}, gives
+\[
+ -\log\Fid(\omega_{Q_1},\omega_{Q_2})\le-\log\det X\le-\sum_j\log\bigl(1-\tfrac12t_j\bigr)
+ \le\sum_j\frac{t_j/2}{1-\varrho}\le\frac{\varrho}{1-\varrho},
+\]
+where we used $-\log(1-u)=\int_0^u(1-v)^{-1}dv\le u/(1-\varrho)$ for $0\le u\le\varrho<1$.
+\end{proof}
+
+\subsection{The lower bound}\label{ss:fer-lower}
+
+The lower bound tests the infimum formula \eqref{eq:pre-AU-inf} with exponentials of a fixed observable.
+
+\begin{lemma}\label{lem:legendre}
+Let $\varphi$ and $\psi_\zeta$, $0<\zeta<\zeta_0$, be normal states of a von Neumann algebra $\cM$, and let
+$Y=Y^*\in\cM$ and $d\in\RR$ satisfy $\psi_\zeta(Y)=\varphi(Y)+\zeta d+o(\zeta)$ and $\psi_\zeta(Y^2)\to\varphi(Y^2)$ as
+$\zeta\downarrow0$. Then, with $\Var_\varphi(Y):=\varphi(Y^2)-\varphi(Y)^2$,
+\[
+ \liminf_{\zeta\downarrow0}\frac{-\log\Fid(\varphi,\psi_\zeta)}{\zeta^2}\ \ge\ \frac18\bigl(2d-\Var_\varphi(Y)\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\chi$ be a state of $\cM$ and $\varepsilon\in\RR$ with $\abs\varepsilon\norm Y\le\frac1{8}$. The power series gives
+$e^{\varepsilon Y}=\one+\varepsilon Y+\frac12\varepsilon^2Y^2+R$ with $\norm R\le\sum_{n\ge3}(\abs\varepsilon\norm Y)^n/n!\le\abs\varepsilon^3\norm Y^3$,
+so $\chi(e^{\varepsilon Y})=1+u$ with $u=\varepsilon\chi(Y)+\frac12\varepsilon^2\chi(Y^2)+\chi(R)$ and $\abs u\le\frac14$. For
+$\abs u\le\frac14$ the series of $\log(1+u)$ gives $\log(1+u)\le u-\frac12u^2+\abs u^3$. Inserting $u$ and
+collecting the terms of order at least three,
+\[
+ \log\chi(e^{\varepsilon Y})\le\varepsilon\chi(Y)+\tfrac12\varepsilon^2\Var_\chi(Y)+C\abs\varepsilon^3,
+\]
+with a constant $C$ that depends on $\norm Y$ only. The element $x:=e^{\varepsilon Y}$ of $\cM$ is positive and
+invertible with $x^{-1}=e^{-\varepsilon Y}$, so \eqref{eq:pre-AU-inf} gives $\Fid(\varphi,\psi_\zeta)^2\le\varphi(e^{\varepsilon Y})\psi_\zeta(e^{-\varepsilon Y})$, and
+the bound above, applied to $(\chi,\varepsilon)=(\varphi,\varepsilon)$ and $(\psi_\zeta,-\varepsilon)$, yields
+\[
+ -2\log\Fid(\varphi,\psi_\zeta)\ge\varepsilon\bigl(\psi_\zeta(Y)-\varphi(Y)\bigr)
+ -\tfrac12\varepsilon^2\bigl(\Var_\varphi(Y)+\Var_{\psi_\zeta}(Y)\bigr)-2C\abs\varepsilon^3 .
+\]
+Take $\varepsilon=\zeta/2$. By hypothesis $\psi_\zeta(Y)-\varphi(Y)=\zeta d+o(\zeta)$, and $\Var_{\psi_\zeta}(Y)\to\Var_\varphi(Y)$ because
+$\psi_\zeta(Y)\to\varphi(Y)$ and $\psi_\zeta(Y^2)\to\varphi(Y^2)$. Dividing by $2\zeta^2$ gives
+$-\zeta^{-2}\log\Fid(\varphi,\psi_\zeta)\ge\frac d4-\frac18\Var_\varphi(Y)+o(1)$.
+\end{proof}
+
+For a finite-rank self-adjoint operator $\ell=\sum_k\lambda_k\lvert f_k\rangle\langle f_k\rvert$ on $\hh_K$, with orthonormal
+$f_k$, put $\mathrm d\Gamma(\ell):=\sum_k\lambda_ka^*(f_k)a(f_k)$, a self-adjoint element of $\mathrm{CAR}(\hh_K)\subset\cF_r(K)$.
+
+\begin{proposition}\label{prop:one-particle}
+Let $K$ be an open interval, $\varphi$ and $\psi_\zeta$, $0<\zeta<\zeta_0$, normal states of $\cF_r(K)$ whose
+restrictions to $\mathrm{CAR}(\hh_K)$ are gauge-invariant quasi-free with symbols $Q$ and $Q_\zeta$, and $\Dd$ a
+bounded operator on $\hh_K$ with $\zeta^{-1}\ip f{(Q-Q_\zeta)g}\to\ip f{\Dd g}$ for all $f,g\in\hh_K$. Then for every
+finite-rank self-adjoint $\ell$ on $\hh_K$
+\[
+ \liminf_{\zeta\downarrow0}\frac{-\log\Fid(\varphi,\psi_\zeta)}{\zeta^2}\ \ge\ \frac18\,\mathsf L(\ell),\qquad
+ \mathsf L(\ell):=2\Tr(\Dd\ell)-\Tr\bigl(Q\ell(\one-Q)\ell\bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+Apply \cref{lem:legendre} to $Y:=-\mathrm d\Gamma(\ell)$. For $\chi\in\{\varphi\}\cup\{\psi_\zeta:0<\zeta<\zeta_0\}$
+let $Q_\chi$ be its symbol ($Q_\varphi=Q$, $Q_{\psi_\zeta}=Q_\zeta$), so that $\chi(a^*(f)a(g))=\ip g{Q_\chi f}$ and,
+by the uniqueness in \cref{ss:pre-fermion}, the restriction of $\chi$ to $\mathrm{CAR}(\hh_K)$ is $\omega_{Q_\chi}$. Then
+$\psi_\zeta(Y)-\varphi(Y)=\sum_k\lambda_k\ip{f_k}{(Q-Q_\zeta)f_k}=\zeta\Tr(\Dd\ell)+o(\zeta)$, so $d=\Tr(\Dd\ell)$. By
+\eqref{eq:pre-wick4}, applied with the symbol $Q_\chi$ of $\chi$,
+\begin{align*}
+ \chi(Y^2)&=\chi(Y)^2+\sum_{k,m}\lambda_k\lambda_m\ip{f_m}{Q_\chi f_k}\ip{f_k}{(\one-Q_\chi)f_m}\\
+ &=\chi(Y)^2+\Tr\bigl(Q_\chi\ell(\one-Q_\chi)\ell\bigr).
+\end{align*}
+The right side is a polynomial in finitely many matrix elements of $Q_\chi$, and $Q_\zeta\to Q$ weakly, so
+$\psi_\zeta(Y^2)\to\varphi(Y^2)$, and $\Var_\varphi(Y)=\Tr(Q\ell(\one-Q)\ell)$.
+\end{proof}
+\subsubsection*{The modular frame}
+By \cref{lem:moebius-ff} we may work in the half-line chart with $\lBC=1$: $I=(-\infty,1)$, $A=(-\infty,0)$,
+$BC=(0,1)$, $\zeta=s$, and we write $\widetilde Q_\zeta$ for the symbol of $\omega\circ\alpha_\zeta$ and
+$\delta_\zeta:=\QK I-\widetilde Q_\zeta$. The coordinate $\tau:=-\log(1-x)$ maps $I$, $A$, $BC$ onto $\RR$,
+$(-\infty,0)$, $(0,\infty)$; $(Vf)(\tau):=e^{-\tau/2}f(1-e^{-\tau})$ is a unitary of $\hh_I$ onto $L^2(\RR,d\tau;\CC^r)$,
+and $(\mathfrak Fg)(\kappa):=(2\pi)^{-1}\int e^{-i\kappa\tau/2\pi}g(\tau)\,d\tau$ is a unitary onto $L^2(\RR,d\kappa;\CC^r)$
+by Plancherel's theorem. Put $q_\kappa:=(1+e^\kappa)^{-1}$ and
+$\mathsf w(a,b):=\sinh\frac a2\sinh\frac b2/\sinh^2\frac{a+b}2$ for $a,b>0$.
+
+\begin{lemma}\label{lem:fer-sinh}
+For $\lambda\in\RR$, $\int_0^\infty\sin(\lambda t)\,(\sinh t)^{-1}\,dt=\frac\pi2\tanh\frac{\pi\lambda}2$.
+\end{lemma}
+
+\begin{proof}
+For $t>0$, $(\sinh t)^{-1}=2\sum_{n\ge0}e^{-(2n+1)t}$ with positive terms, so the partial sums times
+$\abs{\sin\lambda t}$ are dominated by
+\[
+\abs{\sin\lambda t}/\sinh t\le\min(\abs\lambda t,1)/\sinh t\in L^1(0,\infty).
+\]
+Dominated
+convergence and $\int_0^\infty\sin(\lambda t)e^{-ut}dt=\lambda/(\lambda^2+u^2)$, $u>0$, give the value
+$2\sum_{n\ge0}\lambda/(\lambda^2+(2n+1)^2)$. The partial-fraction expansion
+$\tanh z=\sum_{n\ge0}2z/(z^2+(n+\frac12)^2\pi^2)$ \cite{Ahlfors} at $z=\pi\lambda/2$ reads
+$\tanh\frac{\pi\lambda}2=\frac4\pi\sum_{n\ge0}\lambda/(\lambda^2+(2n+1)^2)$.
+\end{proof}
+
+\begin{lemma}\label{lem:fer-modular}
+$\mathfrak FV\QK IV^*\mathfrak F^*$ is the operator of multiplication by $q_\kappa$.
+\end{lemma}
+
+\begin{proof}
+It suffices to compare the forms on $\xi=Vf$, $\eta=Vg$ with $f,g\in C_c^\infty(I;\CC^r)$. The kernel
+$(2\pi i)^{-1}(x-y-i0)^{-1}$ of $\Pp$ is $\frac12\delta(x-y)$ plus $(2\pi i)^{-1}$ times the principal value of $(x-y)^{-1}$.
+Since $x-y=e^{-\tau'}-e^{-\tau}$ and $(dx\,dy)^{1/2}=e^{-(\tau+\tau')/2}(d\tau\,d\tau')^{1/2}$, the principal-value part becomes the
+kernel $h(\tau-\tau')$, $h(t):=(2\pi i)^{-1}(2\sinh\frac t2)^{-1}$; the excised sets $\{\abs{x-y}>\varepsilon\}$ and
+$\{\abs{\tau-\tau'}>\varepsilon e^{\tau}\}$ differ, on the support, by a set of measure $O(\varepsilon^2)$ at distance at least a
+multiple of $\varepsilon$ from the diagonal, as in the proof of \cref{lem:fer-HS}, so the limits agree, and a
+symmetric excision of continuous positive radius yields the same limit as a constant one, $h$ being odd.
+For $\varepsilon>0$, $h_\varepsilon:=h\one_{\{\abs t>\varepsilon\}}\in L^1(\RR)$, so the convolution theorem gives
+$\ip \eta{h_\varepsilon*\xi}=\int\overline{(\mathfrak F\eta)(\kappa)}\,\widehat h_\varepsilon(\kappa)\,(\mathfrak F\xi)(\kappa)\,d\kappa$ with
+\[
+ \widehat h_\varepsilon(\kappa)=\int h_\varepsilon(t)e^{-i\kappa t/2\pi}dt=-\frac1\pi\int_{\varepsilon/2}^\infty\frac{\sin(\kappa t/\pi)}{\sinh t}\,dt
+ \ \xrightarrow[\varepsilon\to0]{}\ -\frac12\tanh\frac\kappa2
+\]
+by \cref{lem:fer-sinh}. The functions $\widehat h_\varepsilon$ are bounded uniformly in $\varepsilon$ and $\kappa$ (compare
+$(\sinh t)^{-1}$ with $t^{-1}$ on $(0,1)$ and use the boundedness of $\int_a^b\sin(t)t^{-1}dt$), so dominated
+convergence gives $\ip \eta{V\QK IV^*\xi}=\int\overline{\mathfrak F\eta}\,(\frac12-\frac12\tanh\frac\kappa2)\,\mathfrak F\xi\,d\kappa$, and
+$\frac12-\frac12\tanh\frac\kappa2=q_\kappa$.
+\end{proof}
+
+\begin{lemma}\label{lem:fer-D1}
+\textup{(1)} There is a bounded operator $\Dd^{(1)}$ on $\hh_I$ with $\zeta^{-1}\ip f{\delta_\zeta g}\to\ip f{\Dd^{(1)}g}$ for all
+$f,g\in\hh_I$. On each component, $V\Dd^{(1)}V^*$ has the kernel $K(\tau,\tau')=\frac i{2\pi}\mathsf w(-\tau,\tau')$ for
+$\tau<0<\tau'$, $K(\tau,\tau')=-\frac i{2\pi}\mathsf w(-\tau',\tau)$ for $\tau'<0<\tau$, and $0$ otherwise.\\
+\textup{(2)} $K\in L^1\cap L^2(\RR^2)$; $\Dd^{(1)}$ is Hilbert--Schmidt, and $\mathfrak FV\Dd^{(1)}V^*\mathfrak F^*$ has on each component
+the continuous kernel
+\begin{equation}\label{eq:fer-kernel}
+ \Dd^{(1)}(\kappa,\kappa')=\frac{(q_\kappa-q_{\kappa'})\,v}{u\,(u^2+4\pi^2)},\qquad u=\kappa-\kappa',\ v=\kappa+\kappa',\ \kappa\ne\kappa'.
+\end{equation}
+\end{lemma}
+\begin{proof}
+(1) By \cref{thm:trace-norm} the diagonal blocks of $\delta_\zeta$ vanish and its block $\hh_{BC}\to\hh_A$ has the
+kernel $\frac i{2\pi}R_\zeta(-x,y)$, $x<0<y<1$, with $R_\zeta(u,v)=\zeta uv/((u+v)(u+v+\zeta uv))$. Since
+$0\le\zeta^{-1}R_\zeta(u,v)\le uv/(u+v)^2\le\frac14$, dominated convergence gives
+$\zeta^{-1}\ip f{\delta_\zeta g}\to\frac i{2\pi}\iint\overline{f(x)}\,\frac{-xy}{(y-x)^2}\,g(y)\,dx\,dy$ (plus the adjoint block)
+for $f,g$ of bounded support. Moreover $\norm{\zeta^{-1}\delta_\zeta}\le\zeta^{-1}\norm{\delta_\zeta}_1=\frac r{2\pi\zeta}\log(1+\zeta)\le\frac r{2\pi}$, so the
+convergence extends to all $f,g$ by density, and the limit form defines a bounded operator $\Dd^{(1)}$. With
+$x=1-e^{a}$, $y=1-e^{-b}$ ($a,b>0$) one has $-x=2e^{a/2}\sinh\frac a2$, $y=2e^{-b/2}\sinh\frac b2$,
+$y-x=2e^{(a-b)/2}\sinh\frac{a+b}2$ and $(dx\,dy)^{1/2}=e^{(a-b)/2}(da\,db)^{1/2}$, so the kernel $-xy/(y-x)^2$ becomes
+$\mathsf w(a,b)$ at $(\tau,\tau')=(-a,b)$.
+
+(2) With $a_\pm:=\frac{a\pm b}2$, the identity $\sinh X\sinh Y=\frac12(\cosh(X+Y)-\cosh(X-Y))$ gives
+\[
+\mathsf w=\frac{\cosh a_+-\cosh a_-}{2\sinh^2a_+}\le\frac{\cosh a_+-1}{2\sinh^2a_+}=\Bigl(4\cosh^2\frac{a_+}2\Bigr)^{-1}\le\min\Bigl(\frac14,e^{-a_+}\Bigr),
+\]
+so
+$\mathsf w\in L^1\cap L^2((0,\infty)^2)$ and $K\in L^1\cap L^2(\RR^2)$. An operator with $L^2$ kernel is Hilbert--Schmidt,
+and $\mathfrak F\otimes\overline{\mathfrak F}$ carries its kernel to that of the conjugated operator; for $K\in L^1$ this is the
+absolutely convergent, continuous integral
+$(2\pi)^{-2}\iint e^{-i\kappa\tau/2\pi}K(\tau,\tau')e^{i\kappa'\tau'/2\pi}d\tau\,d\tau'$. Put $\lambda=\kappa/2\pi$, $\lambda'=\kappa'/2\pi$ and
+$\mathcal Y:=\iint_{(0,\infty)^2}e^{i(\lambda a+\lambda' b)}\mathsf w(a,b)\,da\,db$. The block $\tau<0<\tau'$ contributes
+$(2\pi)^{-2}\frac i{2\pi}\mathcal Y$; by the symmetry $\mathsf w(a,b)=\mathsf w(b,a)$ the other block contributes the complex conjugate, so
+$\Dd^{(1)}(\kappa,\kappa')=-(4\pi^3)^{-1}\operatorname{Im}\mathcal Y$.
+
+In the variables $(a_+,a_-)$, $da\,db=2\,da_+\,da_-$, $\lambda a+\lambda' b=\sigma a_++ka_-$ with $\sigma=\lambda+\lambda'$, $k=\lambda-\lambda'\ne0$, and
+Fubini's theorem applies since $\mathsf w\in L^1$. The part of $\sin(\sigma a_++ka_-)$ odd in $a_-$ integrates to zero, and
+\begin{align*}
+ &\int_{-a_+}^{a_+}\cos(ka_-)(\cosh a_+-\cosh a_-)\,da_-\\
+ &\qquad=\frac{2\bigl(\cosh a_+\sin ka_+-k\sinh a_+\cos ka_+\bigr)}{k(k^2+1)}\\
+ &\qquad=-\frac{2\sinh^2a_+}{k(k^2+1)}\,\frac{d}{da_+}\frac{\sin ka_+}{\sinh a_+},
+\end{align*}
+since $\cos(ka_-)\cosh a_-$ has the antiderivative
+\[
+(k\sin(ka_-)\cosh a_-+\cos(ka_-)\sinh a_-)/(k^2+1).
+\]
+Hence, integrating by parts
+(the boundary terms vanish at $0$ and $\infty$) and using \cref{lem:fer-sinh},
+\begin{align*}
+ \operatorname{Im}\mathcal Y&=\frac{2\sigma}{k(k^2+1)}\int_0^\infty\frac{\cos(\sigma a_+)\sin(ka_+)}{\sinh a_+}\,da_+\\
+ &=\frac{\pi\sigma}{2k(k^2+1)}\Bigl(\tanh\frac{\pi(k+\sigma)}2+\tanh\frac{\pi(k-\sigma)}2\Bigr).
+\end{align*}
+As $k+\sigma=2\lambda$, $k-\sigma=-2\lambda'$ and $\tanh\pi\lambda=\tanh\frac\kappa2=1-2q_\kappa$, the bracket is $-2(q_\kappa-q_{\kappa'})$, and
+$\Dd^{(1)}(\kappa,\kappa')=\sigma(q_\kappa-q_{\kappa'})/(4\pi^2k(k^2+1))$, which is \eqref{eq:fer-kernel} since $\sigma=v/2\pi$, $k=u/2\pi$.
+\end{proof}
+
+\begin{proposition}\label{prop:gB-fermion}
+For finite-rank self-adjoint $\ell$ on $\hh_I$ let
+\[
+\mathsf L(\ell):=2\Tr(\Dd^{(1)}\ell)-\Tr(\QK I\ell(\one-\QK I)\ell),
+\]
+and let
+$\nu(\kappa,\kappa'):=q_\kappa(1-q_{\kappa'})+q_{\kappa'}(1-q_\kappa)$. Then
+\[
+ \sup_\ell\mathsf L(\ell)=2r\iint_{\RR^2}\frac{\abs{\Dd^{(1)}(\kappa,\kappa')}^2}{\nu(\kappa,\kappa')}\,d\kappa\,d\kappa'=\frac{2r}{3\pi^2}.
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{Reduction to $r=1$.} $\QK I$ and $\Dd^{(1)}$ act as $X\otimes\one_{\CC^r}$. Writing $\ell=(\ell_{ij})$ in components,
+$\mathsf L(\ell)=\sum_i\mathsf L_1(\ell_{ii})-\sum_{i\ne j}\norm{Q_1^{1/2}\ell_{ij}(\one-Q_1)^{1/2}}_2^2$, with $\mathsf L_1$, $Q_1$ the
+one-component objects; so the supremum is attained on block-diagonal $\ell$ and equals $r$ times its value for $r=1$.
+Let $r=1$ from now on.
+
+\emph{The weighted form.} Operators are identified with their kernels in the $\kappa$-representation
+$\mathfrak FV\cdot V^*\mathfrak F^*$.
+By \eqref{eq:fer-kernel}, $\Dd^{(1)}(\kappa,\kappa')$ is real and symmetric. For finite-rank $\ell=\ell^*$ the kernel is in
+$L^2(\RR^2)$ with $\ell(\kappa',\kappa)=\overline{\ell(\kappa,\kappa')}$; the trace of a product of two Hilbert--Schmidt
+operators is the $L^2$ pairing of the kernels, and $\QK I$ is multiplication by $q_\kappa$ (\cref{lem:fer-modular}), so
+\[
+ \mathsf L(\ell)=2\iint\Dd^{(1)}\,\overline\ell-\iint q_\kappa(1-q_{\kappa'})\abs{\ell}^2=\ip\ell{\ell_*}_\nu-\tfrac12\norm\ell_\nu^2
+ =\tfrac12\norm{\ell_*}_\nu^2-\tfrac12\norm{\ell-\ell_*}_\nu^2,
+\]
+where $\ip ab_\nu:=\iint \nu\,\overline ab$, $\ell_*:=2\Dd^{(1)}/\nu$, and we symmetrised in $(\kappa,\kappa')$. Here
+$\norm{\ell_*}_\nu^2=4\iint\abs{\Dd^{(1)}}^2/\nu$, finite by the computation below. Hence $\sup_\ell\mathsf L(\ell)\le\frac12\norm{\ell_*}_\nu^2$.
+
+\emph{Density.} $\ell_*$ is continuous, hermitian, and bounded on compact sets (there $\nu$ has a positive minimum),
+so $\ell_M:=\ell_*\one_{[-M,M]^2}$ is a hermitian $L^2$ kernel and $\norm{\ell_*-\ell_M}_\nu\to0$ as $M\to\infty$ by dominated
+convergence. Truncating the spectral decomposition of the self-adjoint Hilbert--Schmidt operator $\ell_M$ gives
+finite-rank self-adjoint $\ell$ with $\norm{\ell-\ell_M}_2\to0$, and $\norm\cdot_\nu\le\norm\cdot_2$ since $0<\nu\le1$. So
+$\sup_\ell\mathsf L(\ell)=\frac12\norm{\ell_*}_\nu^2=2\iint\abs{\Dd^{(1)}}^2/\nu$.
+
+\emph{Evaluation.} From $(1+e^\kappa)(1+e^{\kappa'})=2e^{v/2}(\cosh\frac v2+\cosh\frac u2)$,
+\[
+ q_\kappa-q_{\kappa'}=\frac{-\sinh\frac u2}{\cosh\frac v2+\cosh\frac u2},\qquad \nu=\frac{\cosh\frac u2}{\cosh\frac v2+\cosh\frac u2}.
+\]
+Three integrals follow from the expansion of $\tanh$ quoted in \cref{lem:fer-sinh}. (i) Letting $\omega\to0$ in
+$\tanh\frac{\pi\omega}2/\omega=\frac4\pi\sum_n(\omega^2+(2n+1)^2)^{-1}$ (monotone convergence) gives $\sum_{n\ge0}(2n+1)^{-2}=\pi^2/8$, hence
+$\sum_{n\ge1}(-1)^{n-1}n^{-2}=\pi^2/12$ and $\int_0^\infty y\,(1+e^y)^{-1}dy=\sum_{n\ge1}(-1)^{n-1}\int_0^\infty ye^{-ny}dy=\pi^2/12$, the
+alternating series being dominated by $ye^{-y}/(1-e^{-y})$. (ii) For $a>0$, with $\varphi(x)=(1+e^{-x})^{-1}$, one has
+$(\cosh w+\cosh a)^{-1}=(\varphi(w+a)-\varphi(w-a))/\sinh a$, and $\varphi(x)=\one_{x>0}-\operatorname{sgn}(x)(1+e^{\abs x})^{-1}$; the step
+functions contribute $\int_{-a}^aw^2dw=\frac23a^3$ and the rest, after $y=w\pm a$, $\int4a\abs y(1+e^{\abs y})^{-1}dy=\frac23a\pi^2$ by (i).
+With $v=2w$, $a=\frac u2$:
+\[
+ \int_\RR\frac{v^2\,dv}{\cosh\frac v2+\cosh\frac u2}=\frac{2u(u^2+4\pi^2)}{3\sinh\frac u2}.
+\]
+(iii) With $u=2\pi k$, the expansion $\tanh\pi k=\frac2\pi\sum_n k/(k^2+(n+\frac12)^2)$, Tonelli's theorem and
+$\int_\RR\frac{dk}{(k^2+a^2)(k^2+1)}=\frac\pi{a(a+1)}$ give, by telescoping,
+\[
+\int_\RR\frac{\tanh(u/2)\,du}{u(u^2+4\pi^2)}=\frac1{4\pi^2}\sum_{n\ge0}\frac{8}{(2n+1)(2n+3)}=\frac1{\pi^2}.
+\]
+Now
+$d\kappa\,d\kappa'=\frac12du\,dv$ and Tonelli's theorem give
+\begin{align*}
+ \iint\frac{\abs{\Dd^{(1)}}^2}\nu&=\frac12\int_\RR\frac{\sinh^2\frac u2}{\cosh\frac u2\,u^2(u^2+4\pi^2)^2}\int_\RR\frac{v^2\,dv}{\cosh\frac v2+\cosh\frac u2}\,du\\
+ &=\frac13\int_\RR\frac{\tanh\frac u2\,du}{u(u^2+4\pi^2)}=\frac1{3\pi^2}. \qedhere
+\end{align*}
+\end{proof}
+
+\begin{theorem}\label{thm:lower-A}
+$\liminf_{\zeta\downarrow0}\Phi(\zeta)/\zeta^2\ge r/(12\pi^2)$.
+\end{theorem}
+
+\begin{proof}
+In the chart above, $\Phi(\zeta)=-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_\zeta)$, both states being normal with
+quasi-free restrictions to $\mathrm{CAR}(\hh_I)$ of symbols $\QK I$ and $\widetilde Q_\zeta$ (proof of \cref{thm:normal}).
+\Cref{lem:fer-D1}(1) is the hypothesis of \cref{prop:one-particle} with $\Dd=\Dd^{(1)}$, so
+$\liminf\Phi(\zeta)/\zeta^2\ge\mathsf L(\ell)/8$ for every finite-rank $\ell=\ell^*$; take the supremum, which is $2r/(3\pi^2)$ by \cref{prop:gB-fermion}.
+\end{proof}
+\subsection{The upper bound and Theorem A}\label{ss:fer-upper}
+
+We keep the half-line chart with $\lBC=1$. Since $(\widetilde W_sg)(y)=g(\widetilde k_{-s}(y))\widetilde k_{-s}'(y)^{1/2}$, the
+generator of $\widetilde W_s$ is $-\Lie{\fc}$ on $C_c^\infty$, with $\Lie f=f\frac d{dx}+\frac12f'$ as in \cref{rem:pre-fermion-c}.
+
+\begin{lemma}\label{lem:fer-Gamma}
+Let $\mathfrak G_s:=\Pp-\widetilde W_s^*\Pp\widetilde W_s$. There is $C$ with $\norm{\mathfrak G_s}_2\le C\abs s$ for $\abs s\le1$, and
+$s^{-1}\mathfrak G_s\to\mathfrak G$ in Hilbert--Schmidt norm as $s\to0$. The operator $\mathfrak G$ is self-adjoint, $\Pp\mathfrak G\Pp=\Pm\mathfrak G\Pm=0$,
+$\ip f{\mathfrak Gg}=\ip{\Lie{\fc}f}{\Pp g}+\ip{\Pp f}{\Lie{\fc}g}$ for $f,g\in C_c^\infty$, and $E_I\mathfrak GE_I=\Dd^{(1)}$. We write
+$\Pm\Lie{\fc}\Pp:=-\Pm\mathfrak G\Pp$.
+\end{lemma}
+
+\begin{proof}
+By the proof of \cref{lem:fer-HS}, $\mathfrak G_s$ has the kernel $\frac i{2\pi}\varkappa_s$, $\varkappa_s$ the function $\varkappa$ built from
+$\gamma=\widetilde k_s$. By \cref{lem:fer-flow} and its proof, for $\abs s\le1$ the quantities $\eta_2$, $\eta_0$, $\eta_1$ of that proof are
+at most $C\abs s$ (for $\eta_2$ differentiate $\widetilde k_s'(x)=\exp\int_0^s\fc'(\widetilde k_\sigma(x))d\sigma$ once more) and
+$\lambda_0\ge C^{-1}$; with $K=[0,2]$ and the fixed set $K_1$ of points at distance less than $2\norm{\fc}_\infty+1$ from $K$,
+the bounds of that proof give $\abs{\varkappa_s}\le C\abs s\,\vartheta$ with $\vartheta:=1$ on $(K\times K_1)\cup(K_1\times K)$,
+$\vartheta(x,y):=\abs{x-y}^{-1}+\abs{x-y}^{-2}$ if exactly one of $x,y$ lies in $K$ and the other outside $K_1$, and $\vartheta:=0$
+otherwise; $\vartheta\in L^2(\RR^2)$. As $s\mapsto\widetilde k_s(x)$ and $s\mapsto\widetilde k_s'(x)$ are differentiable, $s^{-1}\varkappa_s$ converges
+pointwise off the diagonal, and dominated convergence gives the convergence in $L^2(\RR^2)$, i.e.\ of $s^{-1}\mathfrak G_s$ in
+Hilbert--Schmidt norm. For $f,g\in C_c^\infty$, $\widetilde W_sf=f-s\Lie{\fc}f+o(s)$ in $\hh$, which gives the form of $\mathfrak G$;
+self-adjointness is inherited from $\mathfrak G_s$. Next, $\Pm\widetilde W_s\Pp=\widetilde W_s(\widetilde W_s^*\Pm\widetilde W_s)\Pp=\widetilde W_s\mathfrak G_s\Pp$, so
+$\Pp\mathfrak G_s\Pp=(\Pm\widetilde W_s\Pp)^*(\Pm\widetilde W_s\Pp)$ has trace norm at most $\norm{\mathfrak G_s}_2^2\le C^2s^2$; hence $\Pp\mathfrak G\Pp=0$,
+and $\Pm\mathfrak G\Pm=0$ in the same way. Finally, for $s\ge0$, $\widetilde W_s=\Wpush{k_s}$ on $\hh_I$ and $E_{I_s}\Wpush{k_s}=\Wpush{k_s}$, so
+$\widetilde Q_s=E_I\widetilde W_s^*\Pp\widetilde W_sE_I$ and $\delta_s=E_I\mathfrak G_sE_I$; compare with \cref{lem:fer-D1}(1).
+\end{proof}
+
+\begin{theorem}\label{thm:overlap}
+Let $U$ be a unitary on $\hh$ such that $V:=\Pm U\Pp$ and $A:=\Pp U\Pm$ are Hilbert--Schmidt with $\norm V<1$ and $\norm A<1$.
+Then $\Pp U\Pp$ is invertible on $\Pp\hh$, so its index is zero, and $\abs{\ip\Omega{\Gamma(U)\Omega}}=\det(\one-V^*V)^{1/2}$.
+\end{theorem}
+
+\begin{proof}
+With $p_U$, $q_U$ the operators $p$, $q$ of \cref{prop:pre-implementability}(iii), $p_U^*p_U=\one-q_U^*q_U$ and $\norm{q_U}=\max(\norm V,\norm A)<1$, so $p_U$ is injective
+and \eqref{eq:pre-overlap} applies. On $\Pm\hh\oplus\Pp\hh$, $p_Up_U^*=(\one-VV^*)\oplus(\one-AA^*)$, because
+$\Pm U\Pm U^*\Pm=\Pm-VV^*$ and $\Pp U\Pp U^*\Pp=\Pp-AA^*$. For $X:=\Pp U\Pp$ on $\Pp\hh$, $X^*X=\one-V^*V$ and
+$XX^*=\one-AA^*$ are invertible, so $X$ is invertible and $XX^*=X(X^*X)X^{-1}$. Fredholm determinants are invariant
+under similarity, and $VV^*$, $V^*V$ have the same nonzero eigenvalues with multiplicities, so
+$\det p_Up_U^*=\det(\one-VV^*)\det(\one-AA^*)=\det(\one-V^*V)^2$.
+\end{proof}
+
+\begin{proposition}\label{prop:uhlmann-ff}
+Let $s\ge0$ and let $U$ be a unitary on $\hh$ with $Uf=\widetilde W_sf$ for $f\in\hh_I$, such that $V:=\Pm U\Pp$ and
+$\Pp U\Pm$ are Hilbert--Schmidt and $\Pp U\Pp$ has index zero on $\Pp\hh$. Then
+\[
+ \Phi(s)\le-\tfrac12\log\det(\one-V^*V)\le-\tfrac12\log\bigl(1-\norm V_2^2\bigr),
+\]
+where the right-hand sides are $+\infty$ when $\norm V=1$, resp.\ $\norm V_2\ge1$.
+\end{proposition}
+
+\begin{proof}
+Let $\norm V<1$, otherwise there is nothing to prove. $X:=\Pp U\Pp$ satisfies $X^*X=\one-V^*V$ and $XX^*=\one-AA^*$ with
+$A:=\Pp U\Pm$, and is Fredholm because $V$ is compact. The polar decomposition of $X$ maps $(\ker X)^\perp$ unitarily onto
+$\overline{\Ran X}$ and intertwines $X^*X$ with $XX^*$ there; together with $\dim\ker X=\dim\ker X^*$, the multiplicities of the
+eigenvalue $1$ of $V^*V$ and of $AA^*$, this shows that $V$ and $A^*$ have the same singular values, so $\norm A=\norm V<1$.
+$\Gamma(U)$ exists by \cref{prop:pre-implementability}(i), and $\Ad\Gamma(U)$ agrees with $\alpha_s$ on the generators $a(f)$, $f\in\hh_I$; as in
+the proof of \cref{lem:implementer}, $\Gamma(U)^*\Omega$ is a vector representative of $\omega\circ\alpha_s$ on $\cF_r(I)$, and $\Omega$ one of
+$\omega|_{\cF_r(I)}$. By \cref{def:fidelity} and \cref{thm:overlap}, $\Fid\ge\abs{\ip\Omega{\Gamma(U)^*\Omega}}=\det(\one-V^*V)^{1/2}$. Finally
+$\det(\one-V^*V)=\prod_j(1-\sigma_j^2)\ge1-\sum_j\sigma_j^2$ for the singular values $\sigma_j\in[0,1)$ of $V$.
+\end{proof}
+\subsubsection*{The particle--hole sector}
+In the vacuum representation of \cref{def:fermion}, $\Pm\hh$ and $\Pp\hh$ are orthogonal in $Z$, so
+${\textstyle\bigwedge}^2Z={\textstyle\bigwedge}^2(\Pm\hh)\oplus(\Pm\hh\wedge\Pp\hh)\oplus{\textstyle\bigwedge}^2(\Pp\hh)$. The middle summand is the space $\cH^{(1,1)}$ defined
+before \cref{prop:fermion-stress}, and $E$ denotes the orthogonal projection onto it. We extend the $\mathrm d\Gamma$ defined before
+\cref{prop:one-particle} to finite-rank $m=\sum_{ij}c_{ij}\lvert f_i\rangle\langle g_j\rvert$ by
+$\mathrm d\Gamma(m):=\sum_{ij}c_{ij}a^*(f_i)a(g_j)$ (well defined, as $a^*(f)a(g)$ is linear in $f$ and conjugate linear
+in $g$); for self-adjoint $m$, written with an orthonormal eigenbasis, this is the earlier definition. Since
+$a^*(f)a(g)\Omega=b^*(\Pm f)b^*(\Pp g)\Omega+\ip g{\Pp f}\Omega$, the unitary $\iota$ defined there satisfies
+\[
+ \iota(\Pm m\Pp)=\bigl(\mathrm d\Gamma(m)-\omega(\mathrm d\Gamma(m))\bigr)\Omega=\sum_{ij}c_{ij}\,b^*(\Pm f_i)b^*(\Pp g_j)\Omega\in\cH^{(1,1)},
+\]
+since $\Pm m\Pp=\sum_{ij}c_{ij}\lvert\Pm f_i\rangle\langle\Pp g_j\rvert$. For an open
+$O\subset\RR$ let $\mathfrak V_O$ be the closure of $\{\Pm\ell\Pp:\ell=\ell^*\text{ finite rank on }\hh_O\}$, a real-linear subspace.
+
+\begin{lemma}\label{lem:fer-wick}
+Let $O\subset\RR$ be a finite union of open intervals and $X\in\cF_r(O)_\sa$. Then $EX\Omega\in\iota(\mathfrak V_O)$. If $X'\in\cF_r(I)'_\sa$,
+then $EX'\Omega\in\iota(\mathfrak V_{I'})$, $I':=(1,\infty)$; and $\iota(\mathfrak V_{I'})\subset\overline{\cF_r(I)'_\sa\Omega}$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathfrak A_O$ be the $*$-algebra generated by the $a(f)$, $f\in\hh_O$. Split each field into a creation and an
+annihilation part, $a(f)=b(\Pm f)+b^*(\Pp f)$ and $a^*(f)=b^*(\Pm f)+b(\Pp f)$. For a word $w$ in fields let ${:}w{:}$ be the
+sum over all choices of parts, each product reordered with annihilation parts to the right and multiplied by the sign of
+the reordering. Then: (a) ${:}w{:}\Omega\in{\textstyle\bigwedge}^nZ$ for a word of length $n$, since only the choice of creation parts
+survives on $\Omega$; (b) $({:}w{:})^*={:}w^*{:}$, since taking adjoints reverses products and exchanges the creation part of
+a field with the annihilation part of its adjoint; (c) every word is a linear combination of normally ordered words
+${:}w'{:}$ in the same fields, by induction on the length, since an annihilation part anticommutes with a creation part
+up to a scalar. Hence $X=\sum_wc_w{:}w{:}$, and for $X=X^*$ also $X=\frac12\sum_w(c_w{:}w{:}+\overline{c_w}{:}w^*{:})$. By (a) and the
+decomposition of ${\textstyle\bigwedge}^2Z$, $E$ annihilates the terms of length $\ne2$ and those of the form ${:}a^\#(f)a^\#(g){:}$ with two
+creators or two annihilators, while ${:}a^*(f)a(g){:}\Omega=-{:}a(g)a^*(f){:}\Omega=\iota(\Pm\lvert f\rangle\langle g\rvert\Pp)$. So
+$EX\Omega=\iota(\Pm\ell\Pp)$ with $\ell=\frac12(m+m^*)$ for a finite-rank $m$ on $\hh_O$. For $X\in\cF_r(O)_\sa$, Kaplansky's density
+theorem gives self-adjoint $X_k\in\mathfrak A_O$ with $X_k\to X$ strongly, so $EX_k\Omega\to EX\Omega$, and $\iota(\mathfrak V_O)$ is closed.
+
+The parity is $\Gamma(-\one)=(-1)^{N}$ with $N$ the number operator of $\Fock(Z)$, so $\Klein$ commutes with $E$, $\Klein\Omega=\Omega$, and
+$\Klein=\one$ on $\cH^{(1,1)}\subset{\textstyle\bigwedge}^2Z$. By \eqref{eq:pre-twisted-duality} with $K=I$, $X'=\Klein\widetilde X\Klein^*$ with $\widetilde X\in\cF_r(I')_\sa$, and
+$EX'\Omega=E\Klein\widetilde X\Omega=\Klein E\widetilde X\Omega=E\widetilde X\Omega\in\iota(\mathfrak V_{I'})$. Conversely, for $\ell=\ell^*$ of finite rank on $\hh_{I'}$, $\mathrm d\Gamma(\ell)$ is an even
+self-adjoint element of $\cF_r(I')$, so $\Klein\,\mathrm d\Gamma(\ell)\Klein^*=\mathrm d\Gamma(\ell)\in\cF_r(I)'$ and $\iota(\Pm\ell\Pp)\in\cF_r(I)'_\sa\Omega$.
+\end{proof}
+\begin{proposition}\label{prop:ff-infimum}
+\textup{(1)} In the half-line chart with $\lBC=1$,
+\[
+ \inf_h\tfrac12\bigl\|\Pm(\Lie{\fc}+ih)\Pp\bigr\|_2^2=\frac r{12\pi^2},
+\]
+the infimum over finite-rank self-adjoint $h$ on $\hh_{I'}$, $I'=(1,\infty)$.\\
+\textup{(2)} Let $\lBC>0$, $\fc$ as in \eqref{eq:fer-fc}, and let $T$ be a self-adjoint operator on $\cH$ or on $\cH^0$
+(\cref{ss:pre-fermion}) with $\Omega\in D(T)$ such that $e^{-isT}\Omega$ is a vector representative of $\omega\circ\alpha_s$ on $\cF_r(I)$ for
+$s\ge0$; for instance $T=T_\cF(\fc)$ of \cref{prop:fermion-stress}, by \cref{prop:fermion-stress}(b) and \cref{lem:fermion-first-order}. Then
+\[
+ \gB(T\Omega)=4\dist\bigl(T\Omega,\overline{\cF_r(I)'_\sa\Omega}\bigr)^2=\frac{2r}{3\pi^2}.
+\]
+\end{proposition}
+
+\begin{proof}
+(1) Put $\cM:=\cF_r(I)$, $b:=\Pm\mathfrak G\Pp=-\Pm\Lie{\fc}\Pp$ and $\xi:=-i\iota(b)\in\cH^{(1,1)}$. Since $\iota$ is a complex-linear isometry and
+$h\mapsto-h$ is a bijection, $\norm{\Pm(\Lie{\fc}+ih)\Pp}_2=\norm{\xi-\iota(\Pm h\Pp)}$, so the infimum of these norms is
+$\dist(\xi,\iota(\mathfrak V_{I'}))$. By \cref{lem:fer-wick}, $\iota(\mathfrak V_{I'})\subset\mathcal R_{\cM'}$, and for $\eta\in\mathcal R_{\cM'}$ we have
+$E\eta\in\iota(\mathfrak V_{I'})$ and $\norm{\xi-\eta}\ge\norm{\xi-E\eta}$ because $E\xi=\xi$; hence $\dist(\xi,\iota(\mathfrak V_{I'}))=\dist(\xi,\mathcal R_{\cM'})$.
+As $\xi\perp\Omega$, \cref{thm:three-faces} gives
+\[
+\dist(\xi,\mathcal R_{\cM'})^2=\sup_{X\in\cM_\sa}[-2\operatorname{Im}\ip\xi{X\Omega}-\Var_\omega(X)].
+\]
+For $X\in\cM_\sa$,
+$\ip\xi{X\Omega}=\ip\xi{EX\Omega}$, $\Var_\omega(X)=\norm{(X-\omega(X))\Omega}^2\ge\norm{EX\Omega}^2$ and $EX\Omega\in\iota(\mathfrak V_I)$ (\cref{lem:fer-wick});
+for $X=\mathrm d\Gamma(\ell)$ with $\ell=\ell^*$ of finite rank on $\hh_I$ both relations are equalities, with $EX\Omega=\iota(\Pm\ell\Pp)$. By
+continuity the supremum is therefore $\sup_\ell[-2\operatorname{Im}\ip\xi{\iota(\Pm\ell\Pp)}-\norm{\Pm\ell\Pp}_2^2]$. Now
+\[
+ -2\operatorname{Im}\ip\xi{\iota(\Pm\ell\Pp)}=-2\operatorname{Re}\Tr(\Pp\mathfrak G\Pm\ell)=-\Tr(\mathfrak G\ell)=-\Tr(\Dd^{(1)}\ell),
+\]
+since, by \cref{lem:fer-Gamma}, $\mathfrak G=\mathfrak G^*$ has vanishing diagonal blocks and $E_I\mathfrak GE_I=\Dd^{(1)}$, and
+$\norm{\Pm\ell\Pp}_2^2=\Tr(\ell\Pp\ell)-\Tr(\Pp\ell\Pp\ell)=\Tr(\QK I\ell(\one-\QK I)\ell)$. Substituting $\ell=-\ell'/2$, the supremum is $\frac14\sup_\ell\mathsf L(\ell)$, and
+\cref{prop:gB-fermion} gives the value.
+
+(2) is proved after \cref{thm:A}.
+\end{proof}
+
+\begin{theorem}\label{thm:A}
+For the $r$-component free fermion, $c=r$,
+\begin{equation}\label{eq:f2}
+ \lim_{\zeta\downarrow0}\frac{\Phi(\zeta)}{\zeta^2}=\frac{c}{12\pi^2}=:\ftwo .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The lower bound is \cref{thm:lower-A}. For the upper bound use the half-line chart with $\lBC=1$. Let $h=h^*$ be of finite rank on
+$\hh_{I'}$ and $U_s:=\widetilde W_se^{ish}$, $s\ge0$. As $h$ vanishes on $\hh_I$ and maps into $\hh_{I'}$, $U_sf=\widetilde W_sf$ for $f\in\hh_I$. With
+$\mathfrak G_s$ of \cref{lem:fer-Gamma},
+\[
+ \widetilde W_s^*\Pm U_s\Pp=(\Pm+\mathfrak G_s)e^{ish}\Pp=\Pm e^{ish}\Pp+\mathfrak G_s\Pp+\mathfrak G_s(e^{ish}-\one)\Pp ,
+\]
+and $\norm{e^{ish}-\one-ish}_1\le\frac12s^2\norm h_1\norm h$, $\norm{\mathfrak G_s}_2\le Cs$, $\norm{e^{ish}-\one}\le s\norm h$. Hence
+$V_s:=\Pm U_s\Pp$ satisfies $\norm{V_s-s\widetilde W_s\Pm(\mathfrak G+ih)\Pp}_2=o(s)$, so $\norm{V_s}_2=s\norm{\Pm(\Lie{\fc}-ih)\Pp}_2+o(s)$ by the
+definition of $\Pm\Lie{\fc}\Pp$. In the same way
+$\Pp U_s\Pm=-\widetilde W_s\mathfrak G_se^{ish}\Pm+\widetilde W_s\Pp(e^{ish}-\one)\Pm$ is Hilbert--Schmidt of norm $O(s)$, so by \cref{thm:overlap} (index zero) and
+\cref{prop:uhlmann-ff}, for small $s$, $\Phi(s)\le-\frac12\log(1-\norm{V_s}_2^2)$. Thus
+$\limsup_{s\downarrow0}\Phi(s)/s^2\le\frac12\norm{\Pm(\Lie{\fc}-ih)\Pp}_2^2$ for every $h$, and \cref{prop:ff-infimum}(1) gives
+$\le r/(12\pi^2)$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:ff-infimum}\textup{(2)}]
+Since $\Omega\in D(T)$, the vectors $\xi_s:=e^{-isT}\Omega$ are norm-differentiable at $s=0$ with derivative $-iT\Omega$. By
+\cref{thm:second-variation} with $\eta=T\Omega$,
+\[
+-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)=\frac{s^2}8\gB(T\Omega)+o(s^2)\qquad(s\downarrow0);
+\]
+the left side is
+$\Phi(s)$ (\cref{def:Phi}, $\zeta=s$ in the half-line chart). \Cref{thm:A} and \cref{def:bures} give
+$\gB(T\Omega)/8=r/(12\pi^2)$, i.e.\ $\gB(T\Omega)=4\dist(T\Omega,\mathcal R_{\cF_r(I)'})^2=2r/(3\pi^2)$.
+\end{proof}
+\subsection{Global bounds}\label{ss:fer-global}
+
+\begin{lemma}\label{lem:Phi-additive}
+For every $r\ge1$ and $\zeta\ge0$, the function $\Phi$ of \cref{def:Phi} for the $r$-component free fermion takes at
+$\zeta$ the value $r$ times its value for the one-component free fermion.
+\end{lemma}
+
+\begin{proof}
+Both values vanish at $\zeta=0$. Let $\zeta>0$ and fix one configuration with recovery variable $\zeta$, used for every
+$r$. Write $\hh^1_K:=L^2(K)$, so that $\hh_K=\hh^1_K\otimes\CC^r$, and mark with a superscript $1$ the operators for
+$r=1$. The kernel \eqref{eq:pre-Pplus-kernel} of $\Pp$ acts componentwise, and so do $E_I$ and the half-density
+push-forwards; hence $\Pp=\Pp^1\otimes\one$, $\widetilde W_s=\widetilde W^1_s\otimes\one$, and the symbols are
+$\QK I=\QK I^1\otimes\one$ and $\widetilde Q_s=\widetilde Q^1_s\otimes\one$. As in the proof of \cref{thm:linear-bound},
+$\omega|_{\cF_r(I)}$ and $\omega\circ\alpha_s$ are faithful normal states on $\cF_r(I)$ whose restrictions to
+$\mathrm{CAR}(\hh_I)$ are gauge-invariant quasi-free with symbols $\QK I$ and $\widetilde Q_s$, for every $r$.
+
+Choose finite-dimensional subspaces $\hh^1_1\subset\hh^1_2\subset\cdots$ with dense union in $\hh^1_I$ and put
+$\hh_n:=\hh^1_n\otimes\CC^r$; these increase, their union is dense in $\hh_I$, and $E_n=E^1_n\otimes\one$. Then
+$Q_1:=E_n\QK IE_n=Q^1_1\otimes\one$ and $Q_2:=E_n\widetilde Q_sE_n=Q^1_2\otimes\one$ on $\hh_n$, with
+$Q^1_1:=E^1_n\QK I^1E^1_n$ and $Q^1_2:=E^1_n\widetilde Q^1_sE^1_n$. By the functional calculus, $G_i=G^1_i\otimes\one$ and
+$G_1^{1/2}G_2G_1^{1/2}=\bigl((G^1_1)^{1/2}G^1_2(G^1_1)^{1/2}\bigr)\otimes\one$, in the notation of
+\cref{thm:qf-fidelity}(1). The eigenvalues of an operator $Y\otimes\one$ on $\hh^1_n\otimes\CC^r$ are those of $Y$, each with
+$r$ times its multiplicity. Hence the expression in \cref{thm:qf-fidelity}(1) for $(Q_1,Q_2)$ is $r$ times the
+expression for $(Q^1_1,Q^1_2)$. By \cref{thm:qf-fidelity}(2), applied with the subspaces $\hh_n$ for $r$ components and
+with $\hh^1_n$ for one component, the two values of $\Phi$ at $\zeta$ are the limits of these expressions as
+$n\to\infty$, so the first is $r$ times the second.
+\end{proof}
+
+\begin{theorem}\label{thm:index-zero}
+Let $(U_s)_{s\in\RR}$ be a strongly continuous one-parameter unitary group on $\hh$ such that
+$\mathfrak G_s:=\Pp-U_s^*\Pp U_s$ satisfies $s^{-1}\mathfrak G_s\to C$ in Hilbert--Schmidt norm as $s\to0$. Then for every $s\in\RR$,
+$\mathfrak G_s=\int_0^sU_\sigma^*CU_\sigma\,d\sigma$ (a Bochner integral in $\Stwo$), $\norm{\mathfrak G_s}_2\le\abs s\norm C_2$, the operator
+$X_s:=\Pp U_s\Pp$ on $\Pp\hh$ is Fredholm of index zero, and $\Pm U_s\Pp$ and $\Pp U_s\Pm$ have the same singular values with
+multiplicities.
+\end{theorem}
+
+\begin{proof}
+The group law gives $\mathfrak G_{s+t}=\mathfrak G_s+U_s^*\mathfrak G_tU_s$, so $t^{-1}(\mathfrak G_{s+t}-\mathfrak G_s)\to U_s^*CU_s$ in $\Stwo$. The map
+$\sigma\mapsto U_\sigma^*CU_\sigma$ is $\Stwo$-continuous (approximate $C$ in $\Stwo$ by finite-rank operators, for which it follows from
+strong continuity), so $s\mapsto\mathfrak G_s$ is continuously differentiable in $\Stwo$, which gives the integral formula and the
+bound. As in the proof of \cref{lem:fer-Gamma}, $V_s:=\Pm U_s\Pp=U_s\mathfrak G_s\Pp$ and $A_s:=\Pp U_s\Pm=-U_s\mathfrak G_s\Pm$; they are
+compact, and $X_s^*X_s=\one-V_s^*V_s$, $X_sX_s^*=\one-A_sA_s^*$ on $\Pp\hh$, so $X_s$ is Fredholm. For $\abs s\norm C_2<1$ both blocks
+have norm less than $1$ and $X_s$ is invertible. Moreover $X_{s+t}=X_sX_t+\Pp U_s\Pm U_t\Pp$, where the last term is compact;
+since the index is additive under products and invariant under compact perturbations \cite{Kato},
+$\ind X_{s+t}=\ind X_s+\ind X_t$. Writing $s=n\cdot(s/n)$ with $\abs{s/n}\norm C_2<1$ gives $\ind X_s=n\ind X_{s/n}=0$. The equality of the
+singular values follows from $\ind X_s=0$ as in the proof of \cref{prop:uhlmann-ff}.
+\end{proof}
+
+\begin{lemma}\label{lem:group-bound}
+Under the hypotheses of \cref{thm:index-zero}, for all $s\in\RR$,
+\[
+\norm{\Pm U_s\Pp}_2^2\le s^2\norm{\Pm C\Pp}_2^2.
+\]
+\end{lemma}
+
+\begin{proof}
+$\Pp\mathfrak G_s\Pp=V_s^*V_s$ and $\Pm\mathfrak G_s\Pm=-A_s^*A_s$ have trace norms
+$\norm{V_s}_2^2$ and $\norm{A_s}_2^2$, both $\le\norm{\mathfrak G_s}_2^2=O(s^2)$, so $C$
+has vanishing diagonal blocks, and $C=C^*$; hence $\norm C_2^2=2\norm{\Pm C\Pp}_2^2$. Since $U_s\mathfrak G_s=V_s-A_s$ with $V_s=\Pm(\cdot)\Pp$
+and $A_s=\Pp(\cdot)\Pm$, $\norm{\mathfrak G_s}_2^2=\norm{V_s}_2^2+\norm{A_s}_2^2=2\norm{V_s}_2^2$ by \cref{thm:index-zero}. So
+$2\norm{V_s}_2^2\le s^2\norm C_2^2=2s^2\norm{\Pm C\Pp}_2^2$.
+\end{proof}
+
+For a finite-rank self-adjoint $h$ on $\hh_{I'}$ let $U^h_s:=e^{s(-\Lie{\fc}+ih)}$, the unitary group whose generator is the bounded
+perturbation $ih$ of the generator of $\widetilde W_s$. For every $s\in\RR$ and every $f$ in the one-particle space,
+\begin{equation}\label{eq:fer-voc}
+U^h_sf-\widetilde W_sf=\int_0^sU^h_{s-t}\,ih\,\widetilde W_tf\,dt .
+\end{equation}
+Indeed, $\widetilde W$ and $U^h$ are strongly continuous unitary groups and $h$ is bounded, so the domain $D$ of the
+generator $-\Lie{\fc}$ of $\widetilde W$ is that of $-\Lie{\fc}+ih$. For $f\in D$ and $t$ between $0$ and $s$, $\widetilde W_tf\in D$, and
+splitting the difference quotient of $t\mapsto U^h_{s-t}\widetilde W_tf$ as
+$U^h_{s-t-\delta}\delta^{-1}(\widetilde W_{t+\delta}f-\widetilde W_tf)+\delta^{-1}(U^h_{s-t-\delta}-U^h_{s-t})\widetilde W_tf$, the
+first term tends to $-U^h_{s-t}\Lie{\fc}\widetilde W_tf$ (the $U^h_{s-t-\delta}$ are unitary and strongly continuous in
+$\delta$) and the second to $-U^h_{s-t}(-\Lie{\fc}+ih)\widetilde W_tf$; so the derivative is the continuous function
+$-U^h_{s-t}\,ih\,\widetilde W_tf$, and integrating it from $0$ to $s$ gives \eqref{eq:fer-voc}. Both sides of
+\eqref{eq:fer-voc} are bounded operators applied to $f$ (the integrand has norm at most $\norm h\norm f$), and $D$ is
+dense, so \eqref{eq:fer-voc} holds for every $f$. For $f\in\hh_I$ and $s\ge0$, \eqref{eq:fer-voc} and $\widetilde W_tf\in\hh_{I_t}\subset\hh_I$,
+$h\hh_I=0$, give $U^h_sf=\widetilde W_sf$. The same
+formula shows $\norm{U^h_s-\widetilde W_s}_1\le\abs s\norm h_1$ and $s^{-1}(U^h_s-\widetilde W_s)\to ih$ in trace norm; inserting this into
+$\Pp-U^{h*}_s\Pp U^h_s$ and using \cref{lem:fer-Gamma}, the hypothesis of \cref{thm:index-zero} holds with
+$C=\mathfrak G+i[h,\Pp]$, and $\Pm C\Pp=-\Pm(\Lie{\fc}-ih)\Pp$.
+\begin{theorem}\label{thm:global-bound}
+Let $r\ge1$. For $0\le\zeta<\pi\sqrt6$,
+\[
+ \Phi(\zeta)\le-\frac r2\log\Bigl(1-\frac{\zeta^2}{6\pi^2}\Bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:Phi-additive} it suffices to prove the bound for $r=1$, where $\ftwo=1/(12\pi^2)$ by \eqref{eq:f2} and
+$(2\ftwo)^{-1/2}=\pi\sqrt6$. Let $r=1$ and work in the half-line chart with $\lBC=1$, so $s=\zeta$. Let $h$ be a finite-rank self-adjoint operator on $\hh_{I'}$ with
+$\zeta^2\norm{\Pm(\Lie{\fc}-ih)\Pp}_2^2<1$. By the paragraph above, $U^h_\zeta$ extends $\widetilde W_\zeta|_{\hh_I}$, and \cref{thm:index-zero} and
+\cref{lem:group-bound} apply to $(U^h_s)$: both off-diagonal blocks of $U^h_\zeta$ are Hilbert--Schmidt, $\Pp U^h_\zeta\Pp$ has index zero,
+and $\norm{\Pm U^h_\zeta\Pp}_2^2\le\zeta^2\norm{\Pm(\Lie{\fc}-ih)\Pp}_2^2$. \Cref{prop:uhlmann-ff} gives
+$\Phi(\zeta)\le-\frac12\log(1-\zeta^2\norm{\Pm(\Lie{\fc}-ih)\Pp}_2^2)$. By \cref{prop:ff-infimum}(1), the infimum over $h$ of
+$\norm{\Pm(\Lie{\fc}-ih)\Pp}_2^2$ is $1/(6\pi^2)=2\ftwo$; for $\zeta<\pi\sqrt6$ the admissible $h$ therefore include a sequence along which
+the norm tends to $1/(6\pi^2)$, and the right-hand side tends to $-\frac12\log(1-\zeta^2/(6\pi^2))$.
+\end{proof}
+
+\begin{corollary}\label{cor:cubic}
+Let $r\ge1$ and $\ftwo=r/(12\pi^2)$ as in \eqref{eq:f2}. For $0\le\zeta<\pi\sqrt6$,
+\[
+ \Phi(\zeta)-\ftwo\zeta^2\le\frac{\ftwo^2\zeta^4}{r\bigl(1-\zeta^2/(6\pi^2)\bigr)},\qquad\text{hence}\qquad
+ \limsup_{\zeta\downarrow0}\frac{\Phi(\zeta)-\ftwo\zeta^2}{\zeta^3}\le0 .
+\]
+\end{corollary}
+
+\begin{proof}
+For $0\le x<1$, $-\frac12\log(1-x)=\frac12\sum_{n\ge1}x^n/n\le\frac x2+\frac14\sum_{n\ge2}x^n=\frac x2+\frac{x^2}{4(1-x)}$. With
+$x=\zeta^2/(6\pi^2)$, \cref{thm:global-bound} gives $\Phi(\zeta)\le\frac{rx}2+\frac{rx^2}{4(1-x)}$, and $\frac{rx}2=\ftwo\zeta^2$,
+$\frac{rx^2}4=\frac{r\zeta^4}{144\pi^4}=\frac{\ftwo^2\zeta^4}r$. This is the first claim, and its right-hand side is $O(\zeta^4)$.
+\end{proof}
+
+The corollary bounds the remainder from above only; \cref{thm:lower-A} gives no rate from below.

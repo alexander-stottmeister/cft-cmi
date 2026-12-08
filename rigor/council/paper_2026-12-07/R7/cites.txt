@@ -1,0 +1,163 @@
+   1 sec_fermion: \cite[Def.~1.1, pp.~3--4]{PS}
+   3 sec_fermion: \cite[Def.~1.2, p.~4]{PS}
+   1 sec_fermion: \cite[eq.~(16), p.~5]{FHSW}
+   1 sec_fermion: \cite[eq.~(21), p.~5]{FHSW}
+   1 sec_fermion: \cite[eq.~(8), p.~4, and eq.~(25), p.~6]{FHSW}
+   1 sec_fermion: \cite[Lemma~3.1, p.~5]{NF}
+   2 sec_fermion: \cite[Lemma~4.1, p.~21]{PS}
+   1 sec_fermion: \cite[Thm.~5.1, p.~25]{PS}
+   1 sec_fermion: \cite[Thm.~II.9, pp.~322--323]{Borchers}
+   1 sec_fermion: \cite[Thm.~II.9]{Borchers}
+   1 sec_fermion: \cite{Ahlfors}
+   1 sec_fermion: \cite{Kato}
+   1 sec_intro: \cite[Abstract and p.~6]{VWZ}
+   1 sec_intro: \cite[Cor.~4.1, p.~16]{JRSWW}
+   1 sec_intro: \cite[eq.~(2.13) and Fig.~5, p.~12]{VWZ}
+   1 sec_intro: \cite[eq.~(25), p.~6]{FHSW}
+   1 sec_intro: \cite[p.~1]{FR}
+   1 sec_intro: \cite[p.~83]{Wies93a}
+   1 sec_intro: \cite[Rem.~4.3, p.~25]{LX}
+   1 sec_intro: \cite[Sec.~4]{CDIT}
+   1 sec_intro: \cite[Sec.~5, pp.~43--44]{VWZ}
+   1 sec_intro: \cite[Sec.~5]{VWZ}
+   1 sec_intro: \cite[Sec.~IV, p.~6]{SW}
+   1 sec_intro: \cite[Thm.~1, p.~6]{FHSW}
+   1 sec_intro: \cite[Thm.~1, p.~7, and Sec.~6, p.~24]{JP}
+   1 sec_intro: \cite[Thm.~3.18, p.~21]{LX}
+   1 sec_intro: \cite[Thm.~4.2, p.~25]{LX}
+   1 sec_intro: \cite[Thm.~4.4, p.~13, and Prop.~4.5, p.~14]{CW}
+   1 sec_intro: \cite[Thm.~5.1, p.~15]{FR}
+   1 sec_intro: \cite[Thm.~II.9, p.~322]{Borchers}
+   1 sec_intro: \cite[Thm.~II.9]{Borchers}
+   1 sec_intro: \cite{Araki76}
+   2 sec_intro: \cite{FHSW}
+   1 sec_intro: \cite{FR}
+   1 sec_intro: \cite{JP}
+   1 sec_intro: \cite{JRSWW}
+   2 sec_intro: \cite{LX}
+   1 sec_intro: \cite{Uhl76,AU}
+   2 sec_intro: \cite{VWZ}
+   1 sec_networks: \cite[eq.~(5.9), p.~47]{VWZ}
+   1 sec_networks: \cite[Sec.~5, pp.~43--44, Fig.~24]{VWZ}
+   1 sec_networks: \cite[Thm.~5.1, pp.~123--124]{Teschl}
+   1 sec_networks: \cite[Thm.~5.1\,(ii),(iii)]{Teschl}
+   1 sec_optimality: \cite[Cor.~3.3, p.~174]{Sion}
+   1 sec_optimality: \cite[eq.~(1.3), p.~3]{VWZ}
+   1 sec_optimality: \cite[eq.~(16), p.~5]{FHSW}
+   1 sec_optimality: \cite[eq.~(25), p.~6]{FHSW}
+   1 sec_optimality: \cite[Lemma~3.3 and Prop.~3.4, p.~10]{BJL}
+   1 sec_optimality: \cite[Lemma~4.10, p.~16; Prop.~5.3, p.~22; Cor.~5.4, pp.~22--23]{BJL}
+   1 sec_optimality: \cite[p.~5]{BJL}
+   1 sec_optimality: \cite[Prop.~2.4, p.~6, and Cor.~2.5, p.~7]{BJL}
+   1 sec_optimality: \cite[Prop.~5.3]{BJL}
+   1 sec_optimality: \cite[Sec.~2]{BJL}
+   1 sec_optimality: \cite[Thm.~2(1), p.~6]{AU}
+   1 sec_optimality: \cite[Thm.~2(1)]{AU}
+   3 sec_optimality: \cite[Thm.~2(3), p.~6]{AU}
+   1 sec_optimality: \cite{BJL}
+   1 sec_outlook: \cite[eq.~(1.3), p.~3]{VWZ}
+   1 sec_outlook: \cite[Fig.~5, p.~12]{VWZ}
+   1 sec_outlook: \cite{VWZ}
+   1 sec_prelim: \cite[(2), p.~4]{BJL}
+   1 sec_prelim: \cite[(7), p.~11]{LX}
+   1 sec_prelim: \cite[(7), p.~7]{BJL}
+   1 sec_prelim: \cite[(8), p.~7]{BJL}
+   1 sec_prelim: \cite[Def.~1.2, p.~4]{PS}
+   1 sec_prelim: \cite[Def.~1.2]{PS}
+   1 sec_prelim: \cite[Def.~2, p.~4]{AU}
+   1 sec_prelim: \cite[Def.~2.1, p.~6]{CW}
+   2 sec_prelim: \cite[Def.~3.17 and Thm.~3.18, p.~21]{LX}
+   1 sec_prelim: \cite[Def.~3.3 and Lemma~3.1\,(1), p.~10]{LX}
+   1 sec_prelim: \cite[eq.~(1.1), p.~809]{Araki76}
+   1 sec_prelim: \cite[eq.~(1.2), p.~809]{Araki76}
+   1 sec_prelim: \cite[eq.~(1.3), p.~810, proved in Sec.~2]{Araki76}
+   1 sec_prelim: \cite[eq.~(1.6), Case $\gamma$, p.~810; proof in Sec.~8, pp.~832--833]{Araki76}
+   1 sec_prelim: \cite[eq.~(1), p.~273]{Uhl76}
+   1 sec_prelim: \cite[eq.~(25), p.~18]{CKLW}
+   1 sec_prelim: \cite[eq.~(4), p.~274]{Uhl76}
+   1 sec_prelim: \cite[Lemma~2.1, p.~15]{BGL}
+   1 sec_prelim: \cite[Lemma~4.1, p.~21]{PS}
+   1 sec_prelim: \cite[Lemma~4.6, p.~14]{CW}
+   1 sec_prelim: \cite[p.~22]{CDIT}
+   1 sec_prelim: \cite[p.~25, after Thm.~4.2]{LX}
+   1 sec_prelim: \cite[p.~3]{PS}
+   1 sec_prelim: \cite[p.~4]{BJL}
+   1 sec_prelim: \cite[p.~5 and eq.~(8), p.~7]{CW}
+   1 sec_prelim: \cite[p.~6, axiom~3]{LX}
+   1 sec_prelim: \cite[p.~7]{CKL07}
+   1 sec_prelim: \cite[p.~809 and Sec.~2, pp.~810--811]{Araki76}
+   1 sec_prelim: \cite[p.~9]{BGL}
+   1 sec_prelim: \cite[p.~9]{LX}
+   1 sec_prelim: \cite[pp.~10--11]{LX}
+   2 sec_prelim: \cite[pp.~5--6]{CKL07}
+   1 sec_prelim: \cite[pp.~6--7 and pp.~10--11]{CW}
+   1 sec_prelim: \cite[Prop.~1 and Thm.~31\,(1),(2), p.~32]{Derez}
+   1 sec_prelim: \cite[Prop.~2.3, p.~6]{CDIT}
+   1 sec_prelim: \cite[Prop.~3.4, p.~12]{LX}
+   3 sec_prelim: \cite[Prop.~4.5, p.~14]{CW}
+   1 sec_prelim: \cite[Rem.~4.3, p.~25]{LX}
+   1 sec_prelim: \cite[Sec.~10.1, p.~46]{Derez}
+   1 sec_prelim: \cite[Sec.~3.1, p.~13]{CKLW}
+   2 sec_prelim: \cite[Sec.~4, p.~22]{CDIT}
+   1 sec_prelim: \cite[Sec.~7.3, pp.~31--32]{Derez}
+   1 sec_prelim: \cite[Thm.~1, p.~7]{CKL07}
+   1 sec_prelim: \cite[Thm.~2, p.~7]{CKL07}
+   1 sec_prelim: \cite[Thm.~2.1, p.~4]{BJL}
+   1 sec_prelim: \cite[Thm.~2.3\,(ii), p.~15]{BGL}
+   1 sec_prelim: \cite[Thm.~2\,(1), (3), p.~6]{AU}
+   1 sec_prelim: \cite[Thm.~2\,(i), p.~7]{CKL07}
+   1 sec_prelim: \cite[Thm.~28, p.~29, and (54), p.~30]{Derez}
+   4 sec_prelim: \cite[Thm.~28, p.~29]{Derez}
+   1 sec_prelim: \cite[Thm.~28]{Derez}
+   1 sec_prelim: \cite[Thm.~3.4, p.~19, and eq.~(25), p.~18]{CKLW}
+   2 sec_prelim: \cite[Thm.~3.4, p.~19]{CKLW}
+   1 sec_prelim: \cite[Thm.~30, p.~31]{Derez}
+   1 sec_prelim: \cite[Thm.~31\,(3), (57)--(58), p.~32]{Derez}
+   1 sec_prelim: \cite[Thm.~4.1\,(4) and Thm.~4.2\,(1)]{LX}
+   1 sec_prelim: \cite[Thm.~4.1\,(4)]{LX}
+   1 sec_prelim: \cite[Thm.~4.1\,(5), p.~22, and pp.~23--24]{LX}
+   1 sec_prelim: \cite[Thm.~4.2]{LX}
+   2 sec_prelim: \cite[Thm.~4.4, p.~13]{CW}
+   1 sec_prelim: \cite[Thm.~43\,(1),(4), pp.~47--48]{Derez}
+   1 sec_prelim: \cite[Thm.~5.1, p.~25]{PS}
+   3 sec_prelim: \cite[Thm.~5.1\,(ii), p.~124]{Teschl}
+   1 sec_prelim: \cite[Thm.~7.1, p.~27]{BJL}
+   1 sec_prelim: \cite[Thm.~II.9\,(A), p.~322]{Borchers}
+   1 sec_prelim: \cite[Thm.~II.9\,(A)(a), pp.~322--323]{Borchers}
+   1 sec_prelim: \cite{Araki76}
+   1 sec_prelim: \cite{Derez}
+   2 sec_prelim: \cite{LX}
+   1 sec_universality: \cite[Cor.~4.6, p.~116]{Teschl}
+   1 sec_universality: \cite[eq.~(2.94), p.~79, and Lemma~2.24, p.~80]{Teschl}
+   1 sec_universality: \cite[eq.~(20), p.~17]{CKLW}
+   1 sec_universality: \cite[eq.~(25), p.~18]{CKLW}
+   1 sec_universality: \cite[eq.~(30), p.~19]{CKLW}
+   1 sec_universality: \cite[eq.~(31), p.~19]{CKLW}
+   2 sec_universality: \cite[Lemma~4.1, p.~11]{CW}
+   1 sec_universality: \cite[Lemma~4.5, p.~116]{Teschl}
+   1 sec_universality: \cite[Lemma~4.6 and its proof, p.~14]{CW}
+   1 sec_universality: \cite[Lemma~4.9, p.~117]{Teschl}
+   1 sec_universality: \cite[Lemma~6.36, p.~155]{Teschl}
+   1 sec_universality: \cite[p.~10]{CW}
+   1 sec_universality: \cite[p.~15]{CKLW}
+   1 sec_universality: \cite[p.~5 and Sec.~3.3, item~(6), p.~20]{CKLW}
+   1 sec_universality: \cite[p.~5]{CKLW}
+   2 sec_universality: \cite[p.~97, after eq.~(3.52)]{Teschl}
+   1 sec_universality: \cite[pp.~4--5]{CKLW}
+   1 sec_universality: \cite[Prop.~2.3, p.~6]{CDIT}
+   1 sec_universality: \cite[Prop.~3.2, eq.~(17), p.~17]{CKLW}
+   1 sec_universality: \cite[Prop.~4.5, p.~14]{CW}
+   1 sec_universality: \cite[Sec.~3.1, p.~13]{CKLW}
+   1 sec_universality: \cite[Sec.~3.2, p.~16]{CKLW}
+   1 sec_universality: \cite[Sec.~3.4, EP7, pp.~20--21]{Jones}
+   2 sec_universality: \cite[Sec.~4, property (8), p.~22]{CDIT}
+   1 sec_universality: \cite[Sec.~4, property (9), p.~22]{CDIT}
+   1 sec_universality: \cite[Sec.~4, Thm.~4.4, Prop.~4.5, pp.~10--14]{CW}
+   1 sec_universality: \cite[Sec.~4]{CW}
+   1 sec_universality: \cite[Thm.~3.4, p.~19]{CKLW}
+   1 sec_universality: \cite[Thm.~3.7, p.~96]{Teschl}
+   1 sec_universality: \cite[Thm.~4.4, p.~13]{CW}
+   1 sec_universality: \cite[Thm.~5.1\,(i), p.~123]{Teschl}
+   2 sec_universality: \cite[Thm.~5.1\,(ii), p.~124]{Teschl}
+   3 sec_universality: \cite[Thm.~5.1\,(ii), pp.~123--124]{Teschl}
+   1 sec_universality: \cite[Thm.~6.10, p.~54]{CKLW}

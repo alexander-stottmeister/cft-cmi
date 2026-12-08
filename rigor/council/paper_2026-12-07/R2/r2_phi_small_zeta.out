@@ -1,0 +1,14 @@
+VALIDATION (3 modes, explicit 8x8 density matrices): max deviation 5.75e-15 tol 1e-10 PASS
+claimed Phi_2 = 1/(12 pi^2) = 0.008443431970
+T=6.0 h=0.5 N=24 zeta=0.05: spec Q in [2.08e-02,0.979232], spec Qt in [2.11e-02,0.978940]; Phi_n/zeta^2 = 0.00636101 (ratio to Phi_2: 0.75337)
+T=6.0 h=0.5 N=24 zeta=0.1: spec Q in [2.08e-02,0.979232], spec Qt in [2.13e-02,0.978661]; Phi_n/zeta^2 = 0.00605994 (ratio to Phi_2: 0.71771)
+T=6.0 h=0.5 N=24 zeta=0.2: spec Q in [2.08e-02,0.979232], spec Qt in [2.19e-02,0.978140]; Phi_n/zeta^2 = 0.00552760 (ratio to Phi_2: 0.65466)
+T=8.0 h=0.25 N=64 zeta=0.05: spec Q in [5.93e-03,0.994072], spec Qt in [6.01e-03,0.993990]; Phi_n/zeta^2 = 0.00721023 (ratio to Phi_2: 0.85395)
+T=8.0 h=0.25 N=64 zeta=0.1: spec Q in [5.93e-03,0.994072], spec Qt in [6.09e-03,0.993913]; Phi_n/zeta^2 = 0.00687115 (ratio to Phi_2: 0.81379)
+T=8.0 h=0.25 N=64 zeta=0.2: spec Q in [5.93e-03,0.994072], spec Qt in [6.23e-03,0.993772]; Phi_n/zeta^2 = 0.00627143 (ratio to Phi_2: 0.74276)
+T=10.0 h=0.125 N=160 zeta=0.05: spec Q in [1.76e-03,0.998240], spec Qt in [1.78e-03,0.998217]; Phi_n/zeta^2 = 0.00765050 (ratio to Phi_2: 0.90609)
+T=10.0 h=0.125 N=160 zeta=0.1: spec Q in [1.76e-03,0.998240], spec Qt in [1.80e-03,0.998197]; Phi_n/zeta^2 = 0.00729318 (ratio to Phi_2: 0.86377)
+T=10.0 h=0.125 N=160 zeta=0.2: spec Q in [1.76e-03,0.998240], spec Qt in [1.84e-03,0.998159]; Phi_n/zeta^2 = 0.00666244 (ratio to Phi_2: 0.78907)
+zeta=1.0: Phi_n=3.551916e-03 <= global bound 8.515536e-03: True; <= linear bound 1.239969e-01: True
+zeta=3.0: Phi_n=1.354755e-02 <= global bound 8.242658e-02: True; <= linear bound 2.830968e-01: True
+zeta=7.0: Phi_n=2.843532e-02 <= global bound 8.785525e-01: True; <= linear bound 4.946642e-01: True

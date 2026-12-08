@@ -1,0 +1,12 @@
+Lambda(0) series 0.00844343197019481428698995526747730324203  1/(12pi^2) 0.00844343197019481428698995526747730324203
+y=0.1: series-closed |diff|=0.0
+y=0.5: series-closed |diff|=8.97e-44
+y=1: series-closed |diff|=8.97e-44
+y=2: series-closed |diff|=1.79e-43
+y=5: series-closed |diff|=5.04e-43
+y=0: Fourier-series |diff|=0.0
+y=0.7: Fourier-series |diff|=8.97e-44
+y=3: Fourier-series |diff|=4.48e-44
+kernel bounds (c) violations on grid y in (0,10): 0
+2/(3pi^2) = 0.06754745576  1/(12pi^2) = 0.00844343197  pi*sqrt6 = 7.695298981
+ALL PASS

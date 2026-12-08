@@ -1,0 +1,17 @@
+thm:trace-norm ||R_s||_1, (lA,lBC,s)=(2.0,1.0,1.5), zeta=1.0000: computed=np.float64(0.3465735902786009) claimed=np.float64(0.34657359027997264) |diff|=1.372e-12 tol=1e-04 PASS
+thm:trace-norm ||R_s||_1, (lA,lBC,s)=(0.7,1.3,0.4), zeta=0.1400: computed=np.float64(0.06551413120304224) claimed=np.float64(0.06551413120320204) |diff|=1.598e-13 tol=1e-04 PASS
+thm:trace-norm ||R_s||_1, (lA,lBC,s)=(5.0,2.0,6.0), zeta=4.2857: computed=np.float64(0.8325038817856265) claimed=np.float64(0.8325038817944556) |diff|=8.829e-12 tol=1e-04 PASS
+eq:fer-kernel Re D1(1.0,-0.5): computed=-0.002823958110544162 claimed=np.float64(-0.002823958109185077) |diff|=1.359e-12 tol=1e-07 PASS
+eq:fer-kernel Im D1(1.0,-0.5) (claimed real): computed=-1.7365422251211515e-14 claimed=0.0 |diff|=1.737e-14 tol=1e-07 PASS
+eq:fer-kernel Re D1(3.0,0.7): computed=-0.010219058793819237 claimed=np.float64(-0.010219058808667365) |diff|=1.485e-11 tol=1e-07 PASS
+eq:fer-kernel Im D1(3.0,0.7) (claimed real): computed=-1.8721276699024125e-13 claimed=0.0 |diff|=1.872e-13 tol=1e-07 PASS
+eq:fer-kernel Re D1(-2.0,4.0): computed=-0.0038104087257178954 claimed=np.float64(-0.0038104087472989982) |diff|=2.158e-11 tol=1e-07 PASS
+eq:fer-kernel Im D1(-2.0,4.0) (claimed real): computed=-1.390849080793851e-16 claimed=0.0 |diff|=1.391e-16 tol=1e-07 PASS
+eq:fer-kernel Re D1(0.3,0.2): computed=-0.003115916051428502 claimed=np.float64(-0.003115916133401312) |diff|=8.197e-11 tol=1e-07 PASS
+eq:fer-kernel Im D1(0.3,0.2) (claimed real): computed=-1.2146368607364889e-14 claimed=0.0 |diff|=1.215e-14 tol=1e-07 PASS
+2D integral on [-L,L]^2, L=120,240,480: 0.033755764315566296, 0.033769241445584366, 0.03377260654964884
+increments 1.3477e-05, 3.3651e-06, ratio 4.0050 (1/L^2 tail predicts 4)
+prop:gB-fermion iint |D1|^2/nu (2D, raw, L=480): computed=0.03377260654964884 claimed=0.03377372788077926 |diff|=1.121e-06 tol=1e-06 FAIL
+prop:gB-fermion iint |D1|^2/nu (2D, 1/L^2-extrapolated): computed=0.03377372825100366 claimed=0.03377372788077926 |diff|=3.702e-10 tol=1e-06 PASS
+SOME FAIL (12/13)
+$P r2_kernels.py  2,87s user 0,15s system 91% cpu 3,294 total

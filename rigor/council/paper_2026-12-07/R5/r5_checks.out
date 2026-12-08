@@ -1,0 +1,20 @@
+== (A) closed forms (30 digits)
+f2 = 1/(12 pi^2)          = 0.00844343197019481428698995526748  quoted 0.0084434 -> 0.0084434
+(2 f2)^(-1/2)             = 7.69529898097118457326421815803
+pi sqrt 6                 = 7.69529898097118457326421815803  equal: True
+g_B = 8 f2 = 2/(3 pi^2)   = 0.0675474557615585142959196421398  equal: True
+g_B/4 = 2 f2 = 1/(6pi^2)  : True
+pi^2 f2 = 1/12            = 0.0833333333333333333333333333333  quoted 0.08333
+ratio Phi(2z)/Phi(z) -> 4 : (2z)^2/z^2 = 4
+lambda=0: limit -logF/z^2 = f2*((1+e^(2pi t))^2+(1+e^(-2pi t))^2) = 0.0675474557616  1+e^(2pi|t|) = 2.0
+lambda=0.5: limit -logF/z^2 = f2*((1+e^(2pi t))^2+(1+e^(-2pi t))^2) = 0.29738291285  1+e^(2pi|t|) = 5.8104774
+lambda=1: limit -logF/z^2 = f2*((1+e^(2pi t))^2+(1+e^(-2pi t))^2) = 4.92979347113  1+e^(2pi|t|) = 24.140693
+lambda=1.5: limit -logF/z^2 = f2*((1+e^(2pi t))^2+(1+e^(-2pi t))^2) = 106.524882689  1+e^(2pi|t|) = 112.31778
+rem:numerics(3): x<=0.1 means z<=1/9; largest recovery variable at lambda=1.5: z(1+e^{2pi*0.75}) = 12.479753
+== (B) lem:single-observable (1),(2) on random M_n states, d'=d
+(1): tested 4000, violations 0;  (2): tested 4000, violations 0
+== (C) thm:all-channel Step 1: Var_omega(T(tau)) = Tr(tau Q tau (1-Q)), spec(T) in interval of length ||tau||_1
+two-point convention max dev 6.11e-16; variance identity max dev 1.78e-15 (tol 1e-09); spectrum violations 0/60
+== (D) prop:qf-channels (2),(3): (X,Z) in C_qf(R) => 0 <= Q_rec <= 1; convexity of C_qf
+Q_rec bounds: violations 0/3000, worst margin 0.00e+00
+convexity of C_qf(R): violations 0/2000

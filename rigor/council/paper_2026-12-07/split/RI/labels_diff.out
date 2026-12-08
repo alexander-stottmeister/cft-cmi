@@ -1,0 +1,33 @@
+labels in paper_I: 140
+MISSING from paper_I (paper_main label in sec_intro/prelim/fermion/universality/outlook):
+   conj:2d sec_outlook.tex conjecture
+   conj:vwz sec_outlook.tex conjecture
+   eq:fer-wick4 sec_fermion.tex equation
+NEW in paper_I: ['prop:pre-implementability', 'lem:uni-intertwiner']
+CHANGED statement text:
+   def:fermion                      definition ratio 0.993
+   def:field                        definition ratio 0.973
+   eq:f2                            theorem    ratio 0.970
+   eq:fer-What                      equation   ratio 0.962
+   eq:fer-kernel                    lemma      ratio 0.982
+   eq:gB-value                      theorem    ratio 0.959
+   eq:pre-Pplus-kernel              definition ratio 0.993
+   eq:pre-overlap                   proposition ratio 0.179
+   eq:pre-wick4                     definition ratio 0.993
+   lem:fer-D1                       lemma      ratio 0.982
+   lem:fer-J                        lemma      ratio 0.963
+   lem:moebius-vacuum               lemma      ratio 0.731
+   lem:pre-Theta                    lemma      ratio 0.979
+   prop:fermion-BW                  proposition ratio 0.984
+   prop:fermion-net                 proposition ratio 0.992
+   prop:ff-infimum                  proposition ratio 0.981
+   prop:gB-fermion                  proposition ratio 0.914
+   prop:lower-B                     proposition ratio 0.954
+   prop:upper-B                     proposition ratio 0.944
+   rem:additivity                   remark     ratio 0.996
+   rem:numerics                     remark     ratio 0.762
+   thm:A                            theorem    ratio 0.970
+   thm:B                            theorem    ratio 0.959
+   thm:c-linear                     theorem    ratio 0.563
+   thm:lower-A                      theorem    ratio 0.921
+   thm:moebius-general              theorem    ratio 0.813

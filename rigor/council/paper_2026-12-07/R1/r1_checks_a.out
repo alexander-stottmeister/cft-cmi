@@ -1,0 +1,30 @@
+PASS cross-ratio (a): |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (a) product form: |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (b): |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (c) zeta=z s/s*: |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (c) s_t: |diff|=0.0 tol=1.0e-25
+PASS I_s=AB at s*: |diff|=1.97e-31 tol=1.0e-25
+PASS thm:LX eps-difference: |diff|=7.4e-32 tol=1.0e-25
+PASS thm:LX limit: |diff|=0.0 tol=1.0e-25
+PASS thm:LX chord ratio X=1+z: |diff|=0.0 tol=1.0e-25
+PASS V(x)-V(y) identity: |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (a): |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (a) product form: |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (b): |diff|=0.0 tol=1.0e-25
+PASS cross-ratio (c) zeta=z s/s*: |diff|=3.94e-31 tol=1.0e-25
+PASS cross-ratio (c) s_t: |diff|=0.0 tol=1.0e-25
+PASS I_s=AB at s*: |diff|=0.0 tol=1.0e-25
+PASS thm:LX eps-difference: |diff|=8.63e-32 tol=1.0e-25
+PASS thm:LX limit: |diff|=0.0 tol=1.0e-25
+PASS thm:LX chord ratio X=1+z: |diff|=0.0 tol=1.0e-25
+PASS V(x)-V(y) identity: |diff|=0.0 tol=1.0e-25
+PASS sum (n^3-n) w^n = 6w^2/(1-w)^4: |diff|=1.23e-30 tol=1.0e-25
+PASS 2c/(16pi^2)=c/(8pi^2): |diff|=0.0 tol=1.0e-25
+PASS c/(8pi^2)/6=c/(48pi^2): |diff|=0.0 tol=1.0e-25
+FAIL int p^3 e^{-p(eps+iu)} = 6(u-i eps)^-4: |diff|=6.5e-5 tol=1.0e-12
+PASS w^2/(1-w)^4 = r^2(1+x^2)^2(1+y^2)^2/((1+r)^4 h^4): |diff|=3.75e-32 tol=1.0e-25
+PASS lem:TT-norm (b)=(c),(d) for exp(-x^2), c=1: |diff|=2.65e-22 tol=1.0e-10
+PASS int_0^k (2p-k)^2 dp = k^3/3: |diff|=0.0 tol=1.0e-12
+PASS r/(4pi^2)*1/12 = r/(48pi^2): |diff|=0.0 tol=1.0e-25
+SOME FAIL 28 checks
+diagnostic (subdivided [0,400], tail<1e-40): 1.1e-31

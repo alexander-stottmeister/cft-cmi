@@ -1,0 +1,14 @@
+y=  0.0  closed=0.00844343197019481  series=0.00844343197019481  fourier=0.00844343197019481  maxrel=0.0
+y= 0.01  closed=0.00844227278925261  series=0.00844227278925261  fourier=0.00844227278925261  maxrel=6.34e-21
+y=  0.3  closed=0.00804244686912205  series=0.00804244686912205  fourier=0.00804244686912205  maxrel=0.0
+y=  1.0  closed=0.00629555072000369  series=0.00629555072000369  fourier=0.00629555072000369  maxrel=2.45e-31
+y=  2.5  closed=0.00317185429261543  series=0.00317185429261543  fourier=0.00317185429261543  maxrel=3.64e-31
+y=  6.0  closed=0.000560220333926996  series=0.000560220333926996  fourier=0.000560220333926996  maxrel=2.17e-29
+y= 15.0  closed=6.22657328988369e-6  series=6.22657328988369e-6  fourier=6.22657328988369e-6  maxrel=2.59e-23
+closed=series=fourier within TOL_EQ: True
+Lambda(0)*12pi^2 = 1.0  limit y->0+ closed: 1.0
+min margin of lower/upper bound (c): -3.9164019730974046e-17  min margin of |L - w/9pi^2| <= w^3/36pi^2: -3.9164019730974046e-17  min decrement (d): 0.0
+sampled min eigenvalue of [Lambda(y_j-y_k)] over 200 random configurations (M<=6): 4.87825565926623e-08
+2/(3 pi^2) = 0.06754745576   1/(12 pi^2) = 0.00844343197
+z/(1+z) - lA lC/((lA+lB)(lB+lC)) = 1.2326e-32
+mu_ch(lB) - 1/(1+z) = -1.9722e-31   mu_ch(lBC) = 1.0   mu_ch(0) = 0.0

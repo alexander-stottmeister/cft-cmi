@@ -1,0 +1,4 @@
+T=10.0 h=0.125 N=160 zeta=0.02: Phi_n/zeta^2 = 0.00787674 (ratio to Phi_2: 0.93288)
+T=12.0 h=0.0625 N=384 zeta=0.02: Phi_n/zeta^2 = 0.00819554 (ratio to Phi_2: 0.97064)
+T=12.0 h=0.0625 N=384 zeta=0.05: Phi_n/zeta^2 = 0.00784931 (ratio to Phi_2: 0.92963)
+T=12.0 h=0.0625 N=384 zeta=0.1: Phi_n/zeta^2 = 0.00750243 (ratio to Phi_2: 0.88855)

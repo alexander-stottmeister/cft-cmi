@@ -1,0 +1,12 @@
+PASS  b1: |F_n| 2 pi n^3 -> 1 (jump of F'' = -1): [1.00012174 1.00022777 0.99974357]
+PASS  b1: ||F_c||_3/2 finite: partial(N=3000) = 19.656728, tail estimate = 1.142e-02
+PASS  b1: ||F_c||_H2^2 finite: partial = 50.639687, tail ~ 1/(2 pi^2 N) = 1.69e-05
+PASS  b1: (c/12) sum (n^3-n)|F_n|^2 = (c/48pi^2) int p^3 |f^|^2: 0.1947699503 vs 0.1947699503, rel diff 4.40e-11
+PASS  b1: 4||eta_c||^2/c >= gB/c = 2/(3 pi^2): 4||eta_c||^2/c = 0.77907980 >= 0.06754746
+PASS  b2: |F_n| 2 pi n^3 -> 1 (jump of F'' = -1): [1.00016278 1.00008655 0.99980136]
+PASS  b2: ||F_c||_3/2 finite: partial(N=3000) = 29.471868, tail estimate = 1.142e-02
+PASS  b2: ||F_c||_H2^2 finite: partial = 127.252036, tail ~ 1/(2 pi^2 N) = 1.69e-05
+PASS  b2: (c/12) sum (n^3-n)|F_n|^2 = (c/48pi^2) int p^3 |f^|^2: 0.3558893948 vs 0.3558893957, rel diff 2.65e-09
+PASS  b2: 4||eta_c||^2/c >= gB/c = 2/(3 pi^2): 4||eta_c||^2/c = 1.42355758 >= 0.06754746
+PASS  hat f = f_mu on [0,lBC]: [-0.01 -0.25 -0.81]
+PASS  ||kappa^-1 mu_* f||_3/2 finite: |G_n| 2 pi n^3 -> 1: partial = 58.141279, ratio [0.99997224 1.00024829 0.99987281]

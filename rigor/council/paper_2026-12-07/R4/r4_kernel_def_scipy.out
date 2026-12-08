@@ -1,0 +1,5 @@
+y=0.0: definition=8.443431961425465e-03 closed=8.443431970194815e-03 |diff|/Lambda(0)=1.04e-09 tol=1e-08 OK
+y=0.5: definition=7.585465993730230e-03 closed=7.585465972010097e-03 |diff|/Lambda(0)=2.57e-09 tol=1e-08 OK
+y=1.0: definition=6.295550704150328e-03 closed=6.295550720003693e-03 |diff|/Lambda(0)=1.88e-09 tol=1e-08 OK
+y=4.0: definition=1.517996530436175e-03 closed=1.517996536468585e-03 |diff|/Lambda(0)=7.14e-10 tol=1e-08 OK
+FAILURES: 0

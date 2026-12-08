@@ -1,0 +1,396 @@
+17c17
+< Throughout, $\cF_r$ is the net of \cref{def:fermion}, $\omega$ its vacuum, and for an interval $K$ we
+---
+> Throughout, $\cF_r$ is the net of \cite[Definition~\ref{I-def:fermion}]{PartI}, $\omega$ its vacuum, and for an interval $K$ we
+34c34
+< $(x-1/\sigma,\infty)$. In the chart of \cref{def:geometry},
+---
+> $(x-1/\sigma,\infty)$. In the chart of \cite[Definition~\ref{I-def:geometry}]{PartI},
+45c45
+< so that $\beta_K=\mathrm dx/\mathrm dy_K$; for the interval $I$ of \cref{def:geometry} we write $y:=y_I$ and $\betaI$.
+---
+> so that $\beta_K=\mathrm dx/\mathrm dy_K$; for the interval $I$ of \cite[Definition~\ref{I-def:geometry}]{PartI} we write $y:=y_I$ and $\betaI$.
+84c84
+< those of \cref{def:geometry} after a translation and possibly a reflection. The parameter range
+---
+> those of \cite[Definition~\ref{I-def:geometry}]{PartI} after a translation and possibly a reflection. The parameter range
+86c86
+< $s=2\ell_C/\ell_B$ and the rotated Petz maps of \cref{prop:petz-borchers}.
+---
+> $s=2\ell_C/\ell_B$ and the rotated Petz maps of \cite[Proposition~\ref{I-prop:petz-borchers}]{PartI}.
+217c217
+< $\widetilde W_{\mathsf M}$ be the unitary of \cref{lem:moebius-vacuum}, which commutes with $\Pp$, and let $K$ be an
+---
+> $\breve W_{\mathsf M}$ be the unitary of \cite[Lemma~\ref{I-lem:moebius-vacuum}]{PartI}, which commutes with $\Pp$, and let $K$ be an
+220,221c220,221
+< $(\mu^{-1})'(y)=(\mathsf a-\mathsf cy)^{-2}$, $\widetilde W_{\mathsf M}f=\epsilon_K\Wpush{\mu}f$ for $f\in\hh_K$. We put
+< $\Wpush{\mu}^K:=\epsilon_K\widetilde W_{\mathsf M}$, a unitary of $\hh$ commuting with $\Pp$ that agrees with $\Wpush\mu$
+---
+> $(\mu^{-1})'(y)=(\mathsf a-\mathsf cy)^{-2}$, $\breve W_{\mathsf M}f=\epsilon_K\Wpush{\mu}f$ for $f\in\hh_K$. We put
+> $\Wpush{\mu}^K:=\epsilon_K\breve W_{\mathsf M}$, a unitary of $\hh$ commuting with $\Pp$ that agrees with $\Wpush\mu$
+224c224
+< with $\Pp$ has an implementer $\Gamma(V)$ with $\Gamma(V)a(f)\Gamma(V)^*=a(Vf)$, by item~(i) of the implementability paragraph in \cref{ss:pre-fermion}, since $\Pm V\Pp=\Pp V\Pm=0$; and
+---
+> with $\Pp$ has an implementer $\Gamma(V)$ with $\Gamma(V)a(f)\Gamma(V)^*=a(Vf)$, by \cite[Proposition~\ref{I-prop:pre-implementability}(i)]{PartI}, since $\Pm V\Pp=\Pp V\Pm=0$; and
+240c240
+< With the translation $\mu_0(u)=u-x$, the configuration $\mu_0(K)$ is that of \cref{def:geometry} with
+---
+> With the translation $\mu_0(u)=u-x$, the configuration $\mu_0(K)$ is that of \cite[Definition~\ref{I-def:geometry}]{PartI} with
+242c242
+< $\lB=\lBC/(1+s)$ and $\lC=s\lBC/(1+s)$ gives $\sstar=\lC/\lB=s$, so \cref{thm:normal} provides the
+---
+> $\lB=\lBC/(1+s)$ and $\lC=s\lBC/(1+s)$ gives $\sstar=\lC/\lB=s$, so \cite[Theorem~\ref{I-thm:normal}]{PartI} provides the
+258c258
+< $B\ne K$) $\alpha_n$ is the zero-collar compression of \cref{thm:normal}, and for the rotated parameters
+---
+> $B\ne K$) $\alpha_n$ is the zero-collar compression of \cite[Theorem~\ref{I-thm:normal}]{PartI}, and for the rotated parameters
+274c274
+<  $\omega\circ\alpha_k$ on $\cF_r(K)$ is the same for both signs, and, with $\Phi$ of \cref{def:Phi},
+---
+>  $\omega\circ\alpha_k$ on $\cF_r(K)$ is the same for both signs, and, with $\Phi$ of \cite[Definition~\ref{I-def:Phi}]{PartI},
+303c303
+< pair $(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ of \cref{def:Phi}, with $\lA=x-e_-$, $\lBC=e_+-x$ and
+---
+> pair $(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ of \cite[Definition~\ref{I-def:Phi}]{PartI}, with $\lA=x-e_-$, $\lBC=e_+-x$ and
+305c305
+< fidelity is invariant under a $*$-isomorphism applied to both states, and by \eqref{eq:zeta} the
+---
+> fidelity is invariant under a $*$-isomorphism applied to both states, and by \cite[(\ref{I-eq:zeta})]{PartI} the
+349c349
+< \mathrm dv$. Indeed, $\Pp$ is the Fourier multiplier $\one_{(-\infty,0)}(p)$ (\cref{def:fermion}), so
+---
+> \mathrm dv$. Indeed, $\Pp$ is the Fourier multiplier $\one_{(-\infty,0)}(p)$ (\cite[Definition~\ref{I-def:fermion}]{PartI}), so
+374c374
+< (\cref{lem:pre-fid-props}(c)), $-\log\Fid>0$.
+---
+> (\cite[Lemma~\ref{I-lem:pre-fid-props}(c)]{PartI}), $-\log\Fid>0$.
+385c385
+< In this subsection and the next, $I=(-\infty,\lBC)$ is the half-line chart of \cref{def:geometry}, with
+---
+> In this subsection and the next, $I=(-\infty,\lBC)$ is the half-line chart of \cite[Definition~\ref{I-def:geometry}]{PartI}, with
+388,389c388,389
+< (\cref{ss:pre-nets}) are, in this chart, the affine maps $\delta_I(t)(x)=\lBC-e^{-t}(\lBC-x)$, $t\in\RR$; they map $I$ and $I'=(\lBC,\infty)$ onto themselves and
+< satisfy $y(\delta_I(t)x)=y(x)+t$. The modular frame of \cref{prop:gB-fermion} is the unitary
+---
+> (\cite[Section~\ref{I-ss:pre-nets}]{PartI}) are, in this chart, the affine maps $\delta_I(t)(x)=\lBC-e^{-t}(\lBC-x)$, $t\in\RR$; they map $I$ and $I'=(\lBC,\infty)$ onto themselves and
+> satisfy $y(\delta_I(t)x)=y(x)+t$. The modular frame of \cite[Proposition~\ref{I-prop:gB-fermion}]{PartI} is the unitary
+419c419
+< operator of \cref{lem:fer-D1}, whose modular kernel is
+---
+> operator of \cite[Lemma~\ref{I-lem:fer-D1}]{PartI}, whose modular kernel is
+424c424
+< by \eqref{eq:fer-kernel} of \cref{lem:fer-D1}(2). There $\lBC=1$ and the frame is $\mathsf FV$, which is
+---
+> by \cite[(\ref{I-eq:fer-kernel})]{PartI} of \cite[Lemma~\ref{I-lem:fer-D1}(2)]{PartI}. There $\lBC=1$ and the frame is $\mathsf FV$, which is
+433c433
+< \cref{prop:gB-fermion},
+---
+> \cite[Proposition~\ref{I-prop:gB-fermion}]{PartI},
+435c435
+< \gB=2r\iint\abs{D^{(1)}}^2/\nu=2r/(3\pi^2),\qquad\text{so}\qquad\iint\abs{D^{(1)}}^2/\nu=1/(3\pi^2).
+---
+> 2r\iint\abs{D^{(1)}}^2/\nu=2r/(3\pi^2),\qquad\text{so}\qquad\iint\abs{D^{(1)}}^2/\nu=1/(3\pi^2).
+479c479
+< central charge of $\cF_r^\rho$ (\cref{prop:fermion-net}(d)). By \eqref{eq:net-translate}, $\abs{D^{(1)}_y}=\abs{D^{(1)}}$ pointwise, so
+---
+> central charge of $\cF_r^\rho$ (\cite[Proposition~\ref{I-prop:fermion-net}(d)]{PartI}). By \eqref{eq:net-translate}, $\abs{D^{(1)}_y}=\abs{D^{(1)}}$ pointwise, so
+573c573
+< mean value theorem $\Ker'(y)/y=\Ker''(\theta_y)$ for some $\theta_y\in(0,y)$, which tends to $-\infty$, a
+---
+> mean value theorem $\Ker'(y)/y=\Ker''(y')$ for some $y'\in(0,y)$, which tends to $-\infty$, a
+594c594
+< For $\sigma\ge0$ we write $k_\sigma:=k^{+}_{0,\sigma/\lBC}$, the compression of \cref{def:geometry} in this
+---
+> For $\sigma\ge0$ we write $k_\sigma:=k^{+}_{0,\sigma/\lBC}$, the compression of \cite[Definition~\ref{I-def:geometry}]{PartI} in this
+657,658c657,660
+< Let $\widetilde W_\sigma$ be the group of \cref{lem:implementer} and
+< $\mathfrak G_\sigma=\Pp-\widetilde W_\sigma^*\Pp\widetilde W_\sigma$. For $r=1$ and $\lBC=1$, \cref{lem:fer-Gamma} gives
+---
+> Under the hypothesis of \cite[Theorem~\ref{I-thm:index-zero}]{PartI} the formula in (a) is part of that theorem.
+> 
+> Let $\widetilde W_\sigma$ be the group of \cite[Lemma~\ref{I-lem:implementer}]{PartI} and
+> $\mathfrak G_\sigma=\Pp-\widetilde W_\sigma^*\Pp\widetilde W_\sigma$. For $r=1$ and $\lBC=1$, \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI} gives
+660c662
+< by \eqref{eq:fer-fc}, $\fc(x)=\lBC f(x/\lBC)$ with $f$ the field for $\lBC=1$, so the flow of $\fc$ is
+---
+> by \cite[(\ref{I-eq:fer-fc})]{PartI}, $\fc(x)=\lBC f(x/\lBC)$ with $f$ the field for $\lBC=1$, so the flow of $\fc$ is
+672c674
+< \cref{lem:net-duhamel}(a) the first-order symbol defect of \cref{lem:fer-D1} is $D^{(1)}=E_ICE_I$.
+---
+> \cref{lem:net-duhamel}(a) the first-order symbol defect of \cite[Lemma~\ref{I-lem:fer-D1}]{PartI} is $D^{(1)}=E_ICE_I$.
+697c699
+< $\widetilde W_\sigma f=\Wpush{k_\sigma}f$ (\cref{lem:implementer}), so \eqref{eq:net-functorial} and
+---
+> $\widetilde W_\sigma f=\Wpush{k_\sigma}f$ (\cite[Lemmas~\ref{I-lem:fer-flow} and~\ref{I-lem:implementer}]{PartI}), so \eqref{eq:net-functorial} and
+709c711
+< (c) By (b) and the implementability criterion of \cref{ss:pre-fermion}, item (i), the implementer exists, and
+---
+> (c) By (b) and \cite[Proposition~\ref{I-prop:pre-implementability}(i)]{PartI} the implementer exists, and
+809c811
+< commutant generators of \cref{prop:ff-infimum}. We regard $\Stwo$ as a real Hilbert space with
+---
+> commutant generators of \cite[Proposition~\ref{I-prop:ff-infimum}]{PartI}. We regard $\Stwo$ as a real Hilbert space with
+845c847
+< $-\Lie{\fc}$, so $b=-\Pm\Lie{\fc}\Pp$ in the sense of \cref{lem:fer-Gamma}; by \cref{prop:ff-infimum},
+---
+> $-\Lie{\fc}$, so $b=-\Pm\Lie{\fc}\Pp$ in the sense of \cite[Lemma~\ref{I-lem:fer-Gamma}]{PartI}; by \cite[Proposition~\ref{I-prop:ff-infimum}]{PartI},
+847,848c849,850
+< $\inf_{h'}\norm{b+i\Pm h'\Pp}_2^2\le r\cdot2\cdot\frac{\gB}8\big|_{r=1}=\frac r{6\pi^2}$. This uses
+< \cref{prop:ff-infimum}(1), stated for $\lBC=1$, for every $\lBC>0$: the unitary dilation
+---
+> $\inf_{h'}\norm{b+i\Pm h'\Pp}_2^2\le r\cdot2\cdot\frac1{12\pi^2}=\frac r{6\pi^2}$. This uses
+> \cite[Proposition~\ref{I-prop:ff-infimum}(1)]{PartI}, stated for $\lBC=1$, for every $\lBC>0$: the unitary dilation
+881c883
+< quasi-free state with symbol $Q$ on $\hh_I$, \cref{def:fermion} and the anticommutation relations
+---
+> quasi-free state with symbol $Q$ on $\hh_I$, \cite[Definition~\ref{I-def:fermion}]{PartI} and the anticommutation relations
+889c891
+< \eqref{eq:pre-AU-inf} gives $\Fid(\omega,\omega_s)^2\le\omega(x_s)\,\omega_s(x_s^{-1})$. By
+---
+> \eqref{eq:AU-inf} gives $\Fid(\omega,\omega_s)^2\le\omega(x_s)\,\omega_s(x_s^{-1})$. By
+907c909
+< $\omega_s$, and $\Gamma(U):=\Gamma(W_{\rm tot}(s))\Gamma(e^{ish'})$ implements $U$. By \cref{def:fidelity},
+---
+> $\omega_s$, and $\Gamma(U):=\Gamma(W_{\rm tot}(s))\Gamma(e^{ish'})$ implements $U$. By \cite[Definition~\ref{I-def:fidelity}]{PartI},
+919c921
+< $\Pp\hh$, so $\Pp U\Pp$ is invertible there and has index zero. \Cref{thm:overlap} gives
+---
+> $\Pp\hh$, so $\Pp U\Pp$ is invertible there and has index zero. \cite[Theorem~\ref{I-thm:overlap}]{PartI} gives
+932c934
+< \cref{thm:A}, and coincident positions add their strengths, since $\Ker(0)(\zeta_j+\zeta_k)^2$ is the value
+---
+> \cite[Theorem~\ref{I-thm:A}]{PartI}, and coincident positions add their strengths, since $\Ker(0)(\zeta_j+\zeta_k)^2$ is the value
+954c956
+< the hypothesis of \cref{thm:index-zero}. Hence \cref{lem:group-bound} gives
+---
+> the hypothesis of \cite[Theorem~\ref{I-thm:index-zero}]{PartI}. Hence \cite[Lemma~\ref{I-lem:group-bound}]{PartI} gives
+959c961
+< $\widetilde W_\tau\hh_I\subseteq\hh_I$ for $\tau\ge0$ (\cref{lem:implementer}), the vectors
+---
+> $\widetilde W_\tau\hh_I\subseteq\hh_I$ for $\tau\ge0$ (\cite[Lemmas~\ref{I-lem:fer-flow} and~\ref{I-lem:implementer}]{PartI}), the vectors
+971c973
+< $\widehat U(s):=W_{\rm tot}(s)^*U(s)$ is a unitary fixing $\hh_I$ pointwise; it maps $\hh_{I'}=\hh_I^\perp$ onto
+---
+> $U^\circ(s):=W_{\rm tot}(s)^*U(s)$ is a unitary fixing $\hh_I$ pointwise; it maps $\hh_{I'}=\hh_I^\perp$ onto
+978,979c980,981
+< as conjugation by $\Wpush{\delta_k}$ preserves these norms; so are those of $\widehat U(s)$, by
+< \cref{lem:net-product}(b). Thus $\widehat U(s)$ has an implementer commuting with $\cF_r(I)$, and as in the proof of
+---
+> as conjugation by $\Wpush{\delta_k}$ preserves these norms; so are those of $U^\circ(s)$, by
+> \cref{lem:net-product}(b). Thus $U^\circ(s)$ has an implementer commuting with $\cF_r(I)$, and as in the proof of
+981c983
+< $\Gamma(U(s)):=\Gamma(W_{\rm tot}(s))\Gamma(\widehat U(s))$.
+---
+> $\Gamma(U(s)):=\Gamma(W_{\rm tot}(s))\Gamma(U^\circ(s))$.
+985c987
+< \cref{thm:overlap} with $V=\Pm U(s)\Pp=V_1\otimes\one$ gives
+---
+> \cite[Theorem~\ref{I-thm:overlap}]{PartI} with $V=\Pm U(s)\Pp=V_1\otimes\one$ gives
+996,997c998,999
+< \cref{lem:net-product}(c) and \cref{rem:fer-halfline}, $\Phinet(s)=\Phi(s)$; in this case \cref{prop:network-global} is
+< \cref{thm:global-bound}.
+---
+> \cref{lem:net-product}(c) and \cite[Remark~\ref{I-rem:fer-halfline}]{PartI}, $\Phinet(s)=\Phi(s)$; in this case \cref{prop:network-global} is
+> \cite[Theorem~\ref{I-thm:global-bound}]{PartI}.
+1014c1016
+< $h'\in\mathcal A'_I$. Let $\hat b:=b_X=b+i\Pm h'\Pp$ and $\hat b_j:=\Wpush{\delta_j}\hat b\Wpush{\delta_j}^*$.
+---
+> $h'\in\mathcal A'_I$. Let $b_X=b+i\Pm h'\Pp$ be as in the proof of \cref{prop:network-global}, and $b_{X,j}:=\Wpush{\delta_j}b_X\Wpush{\delta_j}^*$.
+1017c1019
+< so for $\varsigma\in(0,1]$ there is $h'$ with $\norm{\hat b-\Pi_{\mathcal L}b}_2\le\varsigma$. Since conjugation by
+---
+> so for $\epsilon_{\rm b}\in(0,1]$ there is $h'$ with $\norm{b_X-\Pi_{\mathcal L}b}_2\le\epsilon_{\rm b}$. Since conjugation by
+1019c1021
+< $\zeta_1\hat b_1+\zeta_2\hat b_2=\Pi_{\mathcal L}b_{\rm tot}+\sum_j\zeta_j\Wpush{\delta_j}(\hat b-\Pi_{\mathcal L}b)
+---
+> $\zeta_1b_{X,1}+\zeta_2b_{X,2}=\Pi_{\mathcal L}b_{\rm tot}+\sum_j\zeta_j\Wpush{\delta_j}(b_X-\Pi_{\mathcal L}b)
+1021c1023
+< \cref{lem:net-infimum}(c) gives $\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2\le(2g)^{1/2}+\bar\zeta\varsigma$.
+---
+> \cref{lem:net-infimum}(c) gives $\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2\le(2g)^{1/2}+\bar\zeta\epsilon_{\rm b}$.
+1024,1025c1026,1027
+< $\norm{\Pm U_\sigma\Pp-\sigma\hat b}_2\le\sigma\epsilon_1(\sigma)$ with $\epsilon_1(\sigma)\to0$ as $\sigma\downarrow0$; and
+< $\epsilon_2(\sigma):=\norm{(U_\sigma-\one)\hat b^*}_2+\norm{(U_\sigma^*-\one)\hat b}_2\to0$, by strong continuity and
+---
+> $\norm{\Pm U_\sigma\Pp-\sigma b_X}_2\le\sigma\epsilon_1(\sigma)$ with $\epsilon_1(\sigma)\to0$ as $\sigma\downarrow0$; and
+> $\epsilon_2(\sigma):=\norm{(U_\sigma-\one)b_X^*}_2+\norm{(U_\sigma^*-\one)b_X}_2\to0$, by strong continuity and
+1027,1029c1029,1031
+< These bounds hold verbatim for $\Wpush{\delta_j}U_\sigma\Wpush{\delta_j}^*$ and $\hat b_j$, because
+< $\Wpush{\delta_j}$ commutes with $\Pp,\Pm$. Also $\norm{\Pm U_\sigma\Pp}_2\le\sigma\norm{\hat b}_2$ by
+< \cref{lem:group-bound}, whose hypothesis, that of \cref{thm:index-zero}, holds for $(U_\sigma)_{\sigma\in\RR}$ by
+---
+> These bounds hold verbatim for $\Wpush{\delta_j}U_\sigma\Wpush{\delta_j}^*$ and $b_{X,j}$, because
+> $\Wpush{\delta_j}$ commutes with $\Pp,\Pm$. Also $\norm{\Pm U_\sigma\Pp}_2\le\sigma\norm{b_X}_2$ by
+> \cite[Lemma~\ref{I-lem:group-bound}]{PartI}, whose hypothesis, that of \cite[Theorem~\ref{I-thm:index-zero}]{PartI}, holds for $(U_\sigma)_{\sigma\in\RR}$ by
+1035c1037
+< $\norm{R_j}_2\le s\zeta_j\norm{\hat b}_2$. Write $R_j=s\zeta_j\hat b_j+R'_j$ with
+---
+> $\norm{R_j}_2\le s\zeta_j\norm{b_X}_2$. Write $R_j=s\zeta_jb_{X,j}+R'_j$ with
+1038,1046c1040,1048
+< $\abs{\Tr(A_2^*R_1^*B_1R_2)-s^2\zeta_1\zeta_2\Tr(A_2^*\hat b_1^*B_1\hat b_2)}\le s^2\zeta_1\zeta_2
+< \bigl(\norm{\hat b}_2[\epsilon_1(s\zeta_1)+\epsilon_1(s\zeta_2)]+\epsilon_1(s\zeta_1)\epsilon_1(s\zeta_2)\bigr)$. Since
+< $\hat b_1^*=\Pp\hat b_1^*\Pm$ and $\hat b_2=\Pm\hat b_2\Pp$,
+< \[
+<  \Tr(A_2^*\hat b_1^*B_1\hat b_2)-\Tr(\hat b_1^*\hat b_2)
+<  =\Tr\bigl(\hat b_2(U^{(2)*}-\one)\Pp\,\hat b_1^*B_1\bigr)+\Tr\bigl(\hat b_1^*(U^{(1)}-\one)\Pm\hat b_2\bigr),
+< \]
+< and $\norm{\hat b_2(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)\hat b_2^*}_2$ and
+< $\norm{\hat b_1^*(U^{(1)}-\one)}_2=\norm{(U^{(1)*}-\one)\hat b_1}_2$ are bounded by $\epsilon_2(s\zeta_2)$ and
+---
+> $\abs{\Tr(A_2^*R_1^*B_1R_2)-s^2\zeta_1\zeta_2\Tr(A_2^*b_{X,1}^*B_1b_{X,2})}\le s^2\zeta_1\zeta_2
+> \bigl(\norm{b_X}_2[\epsilon_1(s\zeta_1)+\epsilon_1(s\zeta_2)]+\epsilon_1(s\zeta_1)\epsilon_1(s\zeta_2)\bigr)$. Since
+> $b_{X,1}^*=\Pp b_{X,1}^*\Pm$ and $b_{X,2}=\Pm b_{X,2}\Pp$,
+> \begin{multline*}
+>  \Tr(A_2^*b_{X,1}^*B_1b_{X,2})-\Tr(b_{X,1}^*b_{X,2})\\
+>  =\Tr\bigl(b_{X,2}(U^{(2)*}-\one)\Pp\,b_{X,1}^*B_1\bigr)+\Tr\bigl(b_{X,1}^*(U^{(1)}-\one)\Pm b_{X,2}\bigr),
+> \end{multline*}
+> and $\norm{b_{X,2}(U^{(2)*}-\one)}_2=\norm{(U^{(2)}-\one)b_{X,2}^*}_2$ and
+> $\norm{b_{X,1}^*(U^{(1)}-\one)}_2=\norm{(U^{(1)*}-\one)b_{X,1}}_2$ are bounded by $\epsilon_2(s\zeta_2)$ and
+1048,1049c1050,1051
+< $\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2^2=(\zeta_1^2+\zeta_2^2)\norm{\hat b}_2^2+2\zeta_1\zeta_2\operatorname{Re}
+< \Tr(\hat b_1^*\hat b_2)$,
+---
+> $\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2^2=(\zeta_1^2+\zeta_2^2)\norm{b_X}_2^2+2\zeta_1\zeta_2\operatorname{Re}
+> \Tr(b_{X,1}^*b_{X,2})$,
+1051,1052c1053,1054
+<  \norm R_2^2\le s^2\norm{\zeta_1\hat b_1+\zeta_2\hat b_2}_2^2+s^2E(s),\\
+<  E(s):=2\bar\zeta^2\bigl(\norm{\hat b}_2[2\epsilon_1(s\bar\zeta)+2\epsilon_2(s\bar\zeta)]+\epsilon_1(s\bar\zeta)^2\bigr),
+---
+>  \norm R_2^2\le s^2\norm{\zeta_1b_{X,1}+\zeta_2b_{X,2}}_2^2+s^2E(s),\\
+>  E(s):=2\bar\zeta^2\bigl(\norm{b_X}_2[2\epsilon_1(s\bar\zeta)+2\epsilon_2(s\bar\zeta)]+\epsilon_1(s\bar\zeta)^2\bigr),
+1057c1059
+< $\norm\cdot_2\le s\bar\zeta\norm{\hat b}_2$. For $s\bar\zeta\norm{\hat b}_2\le\frac12$, the inequalities
+---
+> $\norm\cdot_2\le s\bar\zeta\norm{b_X}_2$. For $s\bar\zeta\norm{b_X}_2\le\frac12$, the inequalities
+1059c1061
+< $\Phinet(s)\le\frac r2\norm R_2^2(1+2s^2\bar\zeta^2\norm{\hat b}_2^2)$. With Steps~1 and~3 and
+---
+> $\Phinet(s)\le\frac r2\norm R_2^2(1+2s^2\bar\zeta^2\norm{b_X}_2^2)$. With Steps~1 and~3 and
+1062,1063c1064,1065
+<  \frac{\Phinet(s)}{s^2}\le r\,g+\frac r2\Bigl[\bar\zeta^2\bigl(2(2\Ker(0))^{1/2}\varsigma+\varsigma^2\bigr)+E(s)\Bigr]\\
+<  +r\,s^2\bar\zeta^2\norm{\hat b}_2^2\bigl[\bar\zeta^2\bigl((2\Ker(0))^{1/2}+1\bigr)^2+E(s)\bigr].
+---
+>  \frac{\Phinet(s)}{s^2}\le r\,g+\frac r2\Bigl[\bar\zeta^2\bigl(2(2\Ker(0))^{1/2}\epsilon_{\rm b}+\epsilon_{\rm b}^2\bigr)+E(s)\Bigr]\\
+>  +r\,s^2\bar\zeta^2\norm{b_X}_2^2\bigl[\bar\zeta^2\bigl((2\Ker(0))^{1/2}+1\bigr)^2+E(s)\bigr].
+1065c1067
+< Choose $\varsigma$ so that the $\varsigma$-terms are at most $\epsilon/2$; this fixes $h'$ and $\hat b$. Then choose
+---
+> Choose $\epsilon_{\rm b}$ so that the $\epsilon_{\rm b}$-terms are at most $\epsilon/2$; this fixes $h'$ and $b_X$. Then choose
+1077c1079
+< write $\Phi^{(i)}:=-\log\Fid(\omega|_{\cF_r(ABCD)},\omega\circ\alpha_{\mathsf P_i})$, where $ABCD$ stands
+---
+> write $\Phinet^{[i]}:=-\log\Fid(\omega|_{\cF_r(ABCD)},\omega\circ\alpha_{\mathsf P_i})$, where $ABCD$ stands
+1082c1084
+< $1\le\liminf\Phi^{(2)}/\Phi^{(1)}\le\limsup\Phi^{(2)}/\Phi^{(1)}\le2$ as $a/b\to0$.
+---
+> $1\le\liminf\Phinet^{[2]}/\Phinet^{[1]}\le\limsup\Phinet^{[2]}/\Phinet^{[1]}\le2$ as $a/b\to0$.
+1088c1090
+< $\Phi^{(1)}=\Phi(t)$. Protocol~2 has $\sigma_1=1/b$ with corner $a$ and $\sigma_2=2a/(b(a+b))$ with corner
+---
+> $\Phinet^{[1]}=\Phi(t)$. Protocol~2 has $\sigma_1=1/b$ with corner $a$ and $\sigma_2=2a/(b(a+b))$ with corner
+1091,1092c1093,1094
+< $y_K(a)=\log(t/(t+2))$ and $y_K(a+b)=0$. By \cref{lem:net-frame}, $\Phi^{(2)}=\Phinet(t)$ for corner data with
+< strengths $\hat\zeta_1:=(t+2)/(2(t+1))$, $\hat\zeta_2:=1$ and these positions, since multiplying all masses by
+---
+> $y_K(a)=\log(t/(t+2))$ and $y_K(a+b)=0$. By \cref{lem:net-frame}, $\Phinet^{[2]}=\Phinet(t)$ for corner data with
+> strengths $\check\zeta_1:=(t+2)/(2(t+1))$, $\check\zeta_2:=1$ and these positions, since multiplying all masses by
+1095c1097
+< \emph{Upper bound.} For $t\le1$, $(\hat\zeta_1,\hat\zeta_2)\in\mathcal Z:=[\frac34,1]\times\{1\}$. Given
+---
+> \emph{Upper bound.} For $t\le1$, $(\check\zeta_1,\check\zeta_2)\in\mathcal Z:=[\frac34,1]\times\{1\}$. Given
+1097,1098c1099,1100
+< $\Phi^{(2)}\le t^2c[\Ker(0)(\hat\zeta_1^2+1)+2\hat\zeta_1\Ker(\log\frac{t+2}t)+\epsilon]$, although the separation
+< $\log\frac{t+2}t$ varies with $t$. As $t\to0$, $\hat\zeta_1\to1$ and
+---
+> $\Phinet^{[2]}\le t^2c[\Ker(0)(\check\zeta_1^2+1)+2\check\zeta_1\Ker(\log\frac{t+2}t)+\epsilon]$, although the separation
+> $\log\frac{t+2}t$ varies with $t$. As $t\to0$, $\check\zeta_1\to1$ and
+1100c1102
+< $\Phi^{(1)}=\Phi(t)=t^2c\Ker(0)(1+o(1))$ by \cref{thm:A}. Hence $\limsup\Phi^{(2)}/\Phi^{(1)}\le
+---
+> $\Phinet^{[1]}=\Phi(t)=t^2c\Ker(0)(1+o(1))$ by \cite[Theorem~\ref{I-thm:A}]{PartI}. Hence $\limsup\Phinet^{[2]}/\Phinet^{[1]}\le
+1103c1105
+< \emph{Lower bound.} Let $K_0:=(a,2a+2b)=BCD$. By \cref{lem:pre-fid-props}(a), $\Phi^{(2)}$ is at least $-\log\Fid$
+---
+> \emph{Lower bound.} Let $K_0:=(a,2a+2b)=BCD$. By \cite[Lemma~\ref{I-lem:pre-fid-props}(a)]{PartI}, $\Phinet^{[2]}$ is at least $-\log\Fid$
+1110c1112
+< $\beta_{K_0}(a+b)=b(a+b)/(a+2b)$, i.e.\ $\Phi(2t/(t+2))$. By \cref{thm:A},
+---
+> $\beta_{K_0}(a+b)=b(a+b)/(a+2b)$, i.e.\ $\Phi(2t/(t+2))$. By \cite[Theorem~\ref{I-thm:A}]{PartI},
+1114c1116
+< The constant $2$ is the limit of $(\hat\zeta_1^2+\hat\zeta_2^2)\Ker(0)/\Ker(0)$, the cross term vanishing as the
+---
+> The constant $2$ is the limit of $(\check\zeta_1^2+\check\zeta_2^2)\Ker(0)/\Ker(0)$, the cross term vanishing as the
+1117,1118c1119,1120
+< We turn to an arbitrary conformal net $(\cA,U,\Omega)$ of \cref{def:net} with central charge $c$, in the
+< half-line chart, with $U_\sigma=e^{i\sigma T(\fc)}$ and $\eta_{\mathrm c}=T(\fc)\Omega$ as in \cref{thm:implementation}. For
+---
+> We turn to an arbitrary conformal net $(\cA,U,\Omega)$ of \cite[Definition~\ref{I-def:net}]{PartI} with central charge $c$, in the
+> half-line chart, with $U_\sigma=e^{i\sigma T(\fc)}$ and $\eta_{\mathrm c}=T(\fc)\Omega$ as in \cite[Theorem~\ref{I-thm:implementation}]{PartI}. For
+1124c1126
+< By \cref{thm:implementation}(H1) and by covariance, the automorphism $\Ad U^{(k)}(s)$ maps $\cA(K)$ onto
+---
+> By \cite[Theorem~\ref{I-thm:implementation}]{PartI}(H1) and by covariance, the automorphism $\Ad U^{(k)}(s)$ maps $\cA(K)$ onto
+1130c1132
+< For every conformal net of \cref{def:net} with central charge $c$ and fixed corner data,
+---
+> For every conformal net of \cite[Definition~\ref{I-def:net}]{PartI} with central charge $c$ and fixed corner data,
+1138c1140
+< Since $\Delta_I^{-it_k}\Omega=\Omega$, \cref{thm:implementation}(H2) gives
+---
+> Since $\Delta_I^{-it_k}\Omega=\Omega$, \cite[Theorem~\ref{I-thm:implementation}]{PartI}(H2) gives
+1147c1149
+< the hypotheses of \cref{thm:second-variation} for every $s_0>0$, which gives
+---
+> the hypotheses of \cite[Theorem~\ref{I-thm:second-variation}]{PartI} for every $s_0>0$, which gives
+1149c1151
+< $(\cA(I),\Omega)$ (\cref{def:bures}).
+---
+> $(\cA(I),\Omega)$ (\cite[Definition~\ref{I-def:bures}]{PartI}).
+1153c1155
+< $c_k=0$, then $\eta^{(k)}_{\mathrm c}=0$ (proof of \cref{thm:c-linear}), so $\eta^{(k)}_{\rm tot}=0$, $\gB^{(k)}(\eta^{(k)}_{\rm tot})=0$,
+---
+> $c_k=0$, then $\eta^{(k)}_{\mathrm c}=0$ by \cite[Lemma~\ref{I-lem:uni-intertwiner}(b)]{PartI}, so $\eta^{(k)}_{\rm tot}=0$, $\gB^{(k)}(\eta^{(k)}_{\rm tot})=0$,
+1155,1159c1157,1165
+< Steps~1--4 of the proof of \cref{thm:c-linear}. It satisfies $\mathcal U\eta_{\mathrm c}^{(1)}=(c_1/c_2)^{1/2}\eta_{\mathrm c}^{(2)}$,
+< intertwines $\Delta_I^{it}$, $J_I$ and $(\one+\Delta_I)^{-1/2}$ on $\HT$, and $\HT$ is invariant under these
+< operators (\cref{lem:HT-reduces}). Hence $\eta^{(1)}_{\rm tot}\in\HT^{(1)}$ and
+< $\mathcal U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm tot}$, and as in Step~5 of that proof,
+< \cref{thm:three-faces} gives $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$.
+---
+> \cite[Lemma~\ref{I-lem:uni-intertwiner}(c)]{PartI}. It satisfies $\mathcal U\eta_{\mathrm c}^{(1)}=(c_1/c_2)^{1/2}\eta_{\mathrm c}^{(2)}$ and
+> intertwines $\Delta_I^{it}$, $J_I$ and $(\one+\Delta_I)^{-1/2}$ on $\HT$, and $\HT$ contains $\eta_{\mathrm c}$ and is invariant under these
+> operators (\cite[Lemma~\ref{I-lem:uni-intertwiner}(a)]{PartI}). Hence $\eta^{(1)}_{\rm tot}\in\HT^{(1)}$ and
+> $\mathcal U\eta^{(1)}_{\rm tot}=(c_1/c_2)^{1/2}\eta^{(2)}_{\rm tot}$. By \cref{thm:three-faces},
+> $\gB^{(k)}(\eta^{(k)}_{\rm tot})=2\norm{(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(k)}_{\rm tot}}^2$, with $J_I,\Delta_I$ those of the $k$-th net; the vector
+> $(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(1)}_{\rm tot}$ lies in $\HT^{(1)}$, and $\mathcal U$ maps it to
+> $(c_1/c_2)^{1/2}(\one-J_I)(\one+\Delta_I)^{-1/2}\eta^{(2)}_{\rm tot}$; as $\mathcal U$ is isometric, so
+> $c_2\,\gB^{(1)}(\eta^{(1)}_{\rm tot})=c_1\,\gB^{(2)}(\eta^{(2)}_{\rm tot})$, as in the proof of
+> \cite[Theorem~\ref{I-thm:c-linear}]{PartI}.
+1162,1163c1168,1169
+< conformal net with $c=1$ (\cref{prop:fermion-net}), transported by the antiunitary $\Theta$ to $\cF_1$. As $\Theta$
+< fixes $\Omega$, maps $\cF_1(I)'_\sa$ onto $\cF_1^\rho(I)'_\sa$ (\cref{prop:fermion-net}(e)) and preserves
+---
+> conformal net with $c=1$ (\cite[Proposition~\ref{I-prop:fermion-net}]{PartI}), transported by the antiunitary $\Theta$ to $\cF_1$. As $\Theta$
+> fixes $\Omega$, maps $\cF_1(I)'_\sa$ onto $\cF_1^\rho(I)'_\sa$ (\cite[Proposition~\ref{I-prop:fermion-net}(e)]{PartI}) and preserves
+1166,1169c1172,1175
+< $\Theta^*(\Delta_I^\rho)^{it}\Theta=\Gamma(\widetilde W_{D_I(-2\pi t)})$, the second quantisation fixing $\Omega$ of the
+< M\"obius unitary of $\delta_I(-2\pi t)$ (\cref{prop:fermion-BW}(a),(b)), which in the half-line chart is the
+< affine map of \cref{ss:net-kernel}, so that $\widetilde W_{D_I(-2\pi t_k)}=\Wpush{\delta_k}$; and the implementers
+< $\Gamma(\widetilde W_\sigma)$ of \cref{lem:fermion-first-order} satisfy
+---
+> $\Theta^*(\Delta_I^\rho)^{it}\Theta=\Gamma(\breve W_{D_I(-2\pi t)})$, the second quantisation fixing $\Omega$ of the
+> M\"obius unitary of $\delta_I(-2\pi t)$ (\cite[Proposition~\ref{I-prop:fermion-BW}(a),(b)]{PartI}), which in the half-line chart is the
+> affine map of \cref{ss:net-kernel}, so that $\breve W_{D_I(-2\pi t_k)}=\Wpush{\delta_k}$; and the implementers
+> $\Gamma(\widetilde W_\sigma)$ of \cite[Lemma~\ref{I-lem:fermion-first-order}]{PartI} satisfy
+1171c1177
+< \cref{prop:ff-infimum}(2). By \cref{prop:fermion-stress}(d), $\Theta^*\eta^\rho_{\rm tot}=-\sum_k\zeta_k
+---
+> \cite[Proposition~\ref{I-prop:ff-infimum}(2)]{PartI}. By \cite[Proposition~\ref{I-prop:fermion-stress}(d)]{PartI}, $\Theta^*\eta^\rho_{\rm tot}=-\sum_k\zeta_k
+1175c1181
+< \cref{lem:fermion-first-order} valid as $\sigma\to0$ from both sides, gives
+---
+> \cite[Lemma~\ref{I-lem:fermion-first-order}]{PartI} valid as $\sigma\to0$ from both sides, gives
+1177c1183
+< \cref{thm:second-variation} applies to the unit vectors $\Gamma(W_{\rm tot}(s))^*\Omega$, $s\in\RR$; for $s\ge0$ these
+---
+> \cite[Theorem~\ref{I-thm:second-variation}]{PartI} applies to the unit vectors $\Gamma(W_{\rm tot}(s))^*\Omega$, $s\in\RR$; for $s\ge0$ these

@@ -146,3 +146,17 @@ rigor/universality_theorem_B.out
 strategy_open_problems.out
 universality_normalization.out
 
+
+# council working files: builds, virtual environments, extractions of third-party papers
+paper_main/build_*/
+paper_I/build*/
+paper_II/build*/
+rigor/council/**/venv/
+rigor/council/**/__pycache__/
+rigor/council/**/tmp/
+rigor/council/**/txt/
+rigor/council/**/png/
+rigor/council/**/build/
+rigor/council/**/bI/
+rigor/council/**/bII/
+!paper_II/PartI.aux

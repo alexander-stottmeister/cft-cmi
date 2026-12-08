@@ -1,0 +1,214 @@
+==================== def:geometry Paper II line 9
+Paper I sec_prelim.tex line 237
+ratio 0.975
+  insert | I:  | II: {PartI}}]
+  replace | I: \begin{equation} | II: \[
+  replace | I: \end{equation} | II: \]
+==================== lem:cross-ratio Paper II line 36
+Paper I sec_prelim.tex line 265
+ratio 0.793
+  insert | I:  | II: {PartI}}]
+  delete | I: four points | II: 
+  replace | I: of | II: in
+  replace | I: let the \emph{four-point ratio} be $\operatorname{cr}(x_1,x_2,x_3,x_4):=\frac{(x_3-x_1)(x_4-x_2)}{(x_3-x_2)(x_4-x_1)}$. | II: put \[ \operatorname{cr}(x_1,x_2,x_3,x_4):=\frac{(x_3-x_1)(x_4-x_2)}{(x_3-x_2)(x_4-x_1)}. \]
+  replace | I: \begin{enumerate} \item[(a)] $1+\zcr=\operatorname{cr}(-\lA,0,\lB,\lBC)=\dfrac{(\lA+\lB)(\lB+\lC)}{\lB(\lA+\lB+\lC)}$; \item[(b)] | II: \textup{(a)} $1+\zcr=\operatorname{cr}(-\lA,0,\lB,\lBC)=(\lA+\lB)(\lB+\lC)/(\lB(\lA+\lB+\lC))$; \textup{(b)}
+  replace | I: \item[(c)] | II: \textup{(c)}
+  delete | I: \end{enumerate} | II: 
+==================== def:net Paper II line 56
+Paper I sec_prelim.tex line 10
+ratio 0.993
+  replace | I: {CDIT}}] | II: {PartI}}]
+==================== def:uni-graded Paper II line 100
+Paper I sec_universality.tex line 338
+ratio 0.997
+  insert | I:  | II: {PartI}}]
+==================== thm:implementation Paper II line 133
+Paper I sec_universality.tex line 162
+ratio 0.752
+  insert | I:  | II: {PartI}}]
+  insert | I:  | II: $(\cA,U,\Omega)$ be a conformal net in the half-line chart and
+  delete | I: \item[(H3)] For $X\in\cA(I)$, $\omega_s(X)=\omega(X)+s\,\dot\omega(X)+o(s)$ with $\dot\omega(X):=i\bigl(\ip{\eta_{\mathrm c}}{X\Omega}-\ip{\Omega}{X\eta_{\mathrm c}}\bigr)$, and the remainder is bounded by $\norm X\,o(s)$ uniformly in $X$; for self-adjoint $X$, $\dot\omega(X)=-2\operatorname{Im}\ip{\eta_{\mathrm c}}{X\Omega}$. | II: 
+==================== def:fidelity Paper II line 151
+Paper I sec_prelim.tex line 296
+ratio 0.985
+  insert | I:  | II: {PartI}}]
+==================== lem:pre-fid-props Paper II line 170
+Paper I sec_prelim.tex line 319
+ratio 0.613
+  insert | I:  | II: {PartI}}]
+  replace | I: \begin{enumerate} \item[(a)] | II: \textup{(a)}
+  replace | I: \[ \Fid_\cN(\varphi|_\cN,\psi|_\cN)\ge\Fid_\cM(\varphi,\psi). \] \item[(b)] If $\alpha\colon\cN\to\cM$ is a normal unital completely positive map from a von Neumann algebra $\cN$, then $\Fid_\cN(\varphi\circ\alpha,\psi\circ\alpha)\ge\Fid_\cM(\varphi,\psi)$. \item[(c)] | II: $\Fid_\cN(\varphi|_\cN,\psi|_\cN)\ge\Fid_\cM(\varphi,\psi)$. \textup{(c)}
+  delete | I: \end{enumerate} | II: 
+==================== def:bures Paper II line 183
+Paper I sec_prelim.tex line 415
+ratio 0.960
+  insert | I:  | II: {PartI}}]
+==================== thm:three-faces Paper II line 188
+Paper I sec_prelim.tex line 435
+ratio 0.348
+  insert | I:  | II: {PartI}}]
+  replace | I: \begin{equation} | II: \[
+  replace | I: R_{\cM'})^2=\tfrac12\bigl\|(\one-J)(\one+\Delta)^{-1/2}\xi\bigr\|^2 . \end{equation} If moreover $\operatorname{Im}\ip\Omega\xi=0$, then \begin{equation} \tfrac14\gB(\xi)=\sup_{X\in\cM_\sa}\bigl[-2\operatorname{Im}\ip{\xi}{X\Omega}-\Var_\omega(X)\bigr]. \end{equation} | II: R_{\cM'})^2=\tfrac12\bigl\|(\one-J)(\one+\Delta)^{-1/2}\xi\bigr\|^2. \]
+==================== thm:second-variation Paper II line 195
+Paper I sec_prelim.tex line 516
+ratio 0.986
+  insert | I:  | II: {PartI}}]
+==================== thm:B Paper II line 207
+Paper I sec_universality.tex line 489
+ratio 0.844
+  insert | I:  | II: {PartI}}]
+  replace | I: $U_s=e^{isT(\fc)}$, $s\in\RR$, be the implementation of \cref{thm:implementation}. | II: $U_s=e^{isT(\fc)}$.
+  replace | I: \begin{equation} \gB(\eta_{\mathrm c})=4\dist\bigl(T(\fc)\Omega,\overline{\cA(I)'_\sa\Omega}\bigr)^2=\frac{2c}{3\pi^2}, \end{equation} | II: $\gB(\eta_{\mathrm c})=4\dist\bigl(T(\fc)\Omega,\overline{\cA(I)'_\sa\Omega}\bigr)^2=2c/(3\pi^2)$,
+  replace | I: $\ftwo=\gB(\eta_{\mathrm | II: $\gB(\eta_{\mathrm
+==================== def:fermion Paper II line 220
+Paper I sec_prelim.tex line 603
+ratio 0.438
+  insert | I:  | II: {PartI}}]
+  replace | I: With the | II: The
+  replace | I: of \cref{ss:pre-nets}, | II: is $\hat f(p)=\int_\RR e^{-ipx}f(x)\,dx$, and
+  delete | I: Its kernel is \begin{equation} (\Pp f)(x)=\frac1{2\pi i}\lim_{\epsilon\downarrow0}\int_\RR\frac{f(y)}{x-y-i\epsilon}\,dy , \end{equation} since $\int_{-\infty}^0e^{ip(x-y)+\epsilon p}\,dp=(\epsilon+i(x-y))^{-1}$. | II: 
+  delete | I: an operator | II: 
+  replace | I: a(g_n)\bigr)=\delta_{mn}\det[\ip{g_i}{Qf_j}]_{i,j}$; these are the gauge invariant generalized free states of \cite[Def.~1.2, p.~4]{PS}. \emph{Existence and four-point function.} Let $0\le Q\le\one$ on a separable Hilbert space $\mathfrak k$ ($\mathfrak k=\hh$ or $\hh_K$). By \cite[Thm.~43\,(1),(4), pp.~47--48]{Derez}, applied with $Z=\mathfrak k$ and one-particle density $\chi=Q$, there are | II: a(g_n)\bigr)=\delta_{mn}\det[\ip{g_i}{Qf_j}]_{i,j}$. The vacuum representation is
+  replace | I: $z\mapsto a_Q(z)$ | II: $\pi$
+  replace | I: over $\mathfrak k$ on $\Fock(\mathfrak k\oplus\overline{\mathfrak k})$ and a quasi-free vector $\Omega_Q$ in the sense of \cite[Sec.~10.1, p.~46]{Derez} with $\ip{\Omega_Q}{a_Q^*(f)a_Q(g)\Omega_Q}=\ip g{Qf}$ and $\ip{\Omega_Q}{a_Q(f)a_Q(g)\Omega_Q}=\ip{\Omega_Q}{a_Q^*(f)a_Q^*(g)\Omega_Q}=0$; the scalar product of \cite{Derez} is conjugate linear in the first argument, as ours. Quasi-freeness means | II: algebra
+  replace | I: $\cH:=\Fock(Z)$ | II: $\cH$
+  replace | I: $\Omega$. Set $\pi(a(f)):=b(\Pm f)+b^*(\Pp f)$. Then $\pi$ is antilinear in $f$, satisfies the CAR, and \[ \ip\Omega{\pi(a^*(f)a(g))\Omega}=\ip{\Pp f}{\Pp g}_Z=\ip g{\Pp f}; \] the | II: vector $\Omega$ such that $\ip\Omega{\pi(x)\Omega}=\omega_{\Pp}(x)$ for every $x$; we write $a(f)$ for $\pi(a(f))$. The
+  replace | I: $\omega_{\Pp}$. For | II: thus $\omega_{\Pp}$, and for
+  replace | I: $K\subset\RR$, \[ \cF_r(K):=\{\pi(a(f)):f\in\hh_K\}''\subset B(\cH), \] and | II: $K$, $\cF_r(K):=\{a(f):f\in\hh_K\}''$;
+  replace | I: K$, because $\ip g{\Pp f}=\ip g{\QK Kf}$ for $f,g\in\hh_K$. | II: K$.
+  replace | I: fermion}; we write $c:=r$ for it, which is its central charge by \cref{prop:fermion-net}. We drop $\pi$ from the notation. \emph{Parity | II: fermion},
+  replace | I: twist.} | II: $c:=r$.
+  delete | I: operator | II: 
+  replace | I: $\Gamma(-\one)a(f)\Gamma(-\one)=-a(f)$; $\Klein:=(\one+i\Gamma(-\one))/(1+i)$. \emph{Push-forward and second quantisation.} | II: $\Gamma(-\one)a(f)\Gamma(-\one)=-a(f)$.
+  replace | I: $\gamma:K\to | II: $\gamma\colon K\to
+  replace | I: $L^2(K';\CC^r)$ (substitution $y=\gamma(x)$). | II: $L^2(K';\CC^r)$.
+==================== prop:pre-implementability Paper II line 245
+Paper I sec_prelim.tex line 674
+ratio 0.621
+  replace | I: {Derez}}] | II: {PartI}}]
+  replace | I: \begin{enumerate} \item[(i)] | II: \textup{(i)}
+  delete | I: $\Gamma(U)$ in the sense of \cref{def:fermion} | II: 
+  replace | I: \item[(ii)] | II: \textup{(ii)}
+  replace | I: $\omega\circ\mathrm{Ad}\,\Gamma(U)$ | II: $\omega\circ\Ad\Gamma(U)$
+  delete | I: \item[(iii)] Let $\Pm U\Pp$ and $\Pp U\Pm$ be Hilbert--Schmidt, and put $p:=\Pm U\Pm+\Pp U\Pp$ and $q:=\Pm U\Pp+\Pp U\Pm$. Then $q$ is Hilbert--Schmidt, $pp^*=\one-qq^*$, $p^*p=\one-q^*q$, and $p$ is Fredholm. If $\ker p=\{0\}$, then $p$ is invertible, and every second quantisation $\Gamma(U)$ satisfies \begin{equation} \abs{\ip\Omega{\Gamma(U)\Omega}}=\abs{\det pp^*}^{1/4}. \end{equation} \end{en | II: 
+==================== lem:moebius-vacuum Paper II line 252
+Paper I sec_prelim.tex line 771
+ratio 0.916
+  insert | I:  | II: {PartI}}]
+  replace | I: W_{-\one}=-\one$, so $M\mapsto\breve W_M$ is a unitary representation of $\mathrm{SL}(2,\RR)$, not of $\PSL(2,\RR)$; | II: W_{-\one}=-\one$;
+  replace | I: $\omega\circ\mathrm{Ad}\,\Gamma(\breve | II: $\omega\circ\Ad\Gamma(\breve
+  replace | I: $\mathrm{Ad}\,\Gamma(\breve | II: $\Ad\Gamma(\breve
+==================== prop:petz-borchers Paper II line 285
+Paper I sec_fermion.tex line 101
+ratio 0.885
+  insert | I:  | II: {PartI}}]
+  replace | I: $t\in\RR$ \begin{equation} \alpha^{\mathrm P}_t=\Ad\Bor{s_t}|_\cM,\qquad s_t:=\sstar\bigl(1+e^{2\pi t}\bigr), \end{equation} | II: $t\in\RR$, $\alpha^{\mathrm P}_t=\Ad\Bor{s_t}|_\cM$ with $s_t:=\sstar(1+e^{2\pi t})$,
+==================== thm:normal Paper II line 303
+Paper I sec_fermion.tex line 243
+ratio 0.942
+  insert | I:  | II: {PartI}}]
+  replace | I: \[ \alpha_s:\cF_r(I)\longrightarrow\cF_r(I_s) \] | II: $\alpha_s$ of $\cF_r(I)$
+==================== lem:fer-flow Paper II line 315
+Paper I sec_fermion.tex line 313
+ratio 0.989
+  insert | I:  | II: {PartI}}]
+==================== lem:implementer Paper II line 322
+Paper I sec_fermion.tex line 373
+ratio 0.966
+  insert | I:  | II: {PartI}}]
+  replace | I: $\cF_r(I)$: $\ip{\xi_s}{x\,\xi_s}=\omega(\alpha_s(x))$ for $x\in\cF_r(I)$. | II: $\cF_r(I)$.
+==================== lem:moebius-ff Paper II line 337
+Paper I sec_fermion.tex line 466
+ratio 0.923
+  insert | I:  | II: {PartI}}]
+  replace | I: $\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)=\Fid(\omega|_{\cF_r(I')},\omega\circ\alpha'_{s'})$ and $\relent{\omega|_{\cF_r(I)}}{\omega\circ\alpha_s}=\relent{\omega|_{\cF_r(I')}}{\omega\circ\alpha'_{s'}}$. | II: $\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)=\Fid(\omega|_{\cF_r(I')},\omega\circ\alpha'_{s'})$.
+==================== def:Phi Paper II line 344
+Paper I sec_fermion.tex line 486
+ratio 0.958
+  insert | I:  | II: {PartI}}]
+  replace | I: $\Phi(\zeta):=-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s)$ | II: \[ \Phi(\zeta):=-\log\Fid(\omega|_{\cF_r(I)},\omega\circ\alpha_s) \]
+==================== prop:monotone Paper II line 356
+Paper I sec_fermion.tex line 495
+ratio 0.615
+  insert | I:  | II: {PartI}}]
+  replace | I: and $\zeta\mapsto\relent{\omega|_{\cF_r(I)}}{\omega\circ\alpha_s}$ are | II: is
+==================== thm:index-zero Paper II line 360
+Paper I sec_fermion.tex line 1058
+ratio 0.717
+  insert | I:  | II: {PartI}}]
+  replace | I: $\Stwo$), | II: $\Stwo$) and
+  replace | I: C_2$, the operator $X_s:=\Pp U_s\Pp$ on $\Pp\hh$ is Fredholm of index zero, and $\Pm U_s\Pp$ and $\Pp U_s\Pm$ have the same singular values with multiplicities. | II: C_2$.
+==================== lem:group-bound Paper II line 367
+Paper I sec_fermion.tex line 1078
+ratio 0.519
+  insert | I:  | II: {PartI}}]
+  insert | I:  | II: $\norm{\Pm U_s\Pp}_2^2\le s^2\norm{\Pm C\Pp}_2^2$
+  replace | I: $s\in\RR$, \[ \norm{\Pm U_s\Pp}_2^2\le s^2\norm{\Pm C\Pp}_2^2. \] | II: $s\in\RR$.
+==================== thm:global-bound Paper II line 372
+Paper I sec_fermion.tex line 1111
+ratio 0.533
+  insert | I:  | II: {PartI}}]
+  replace | I: \[ \Phi(\zeta)\le-\frac r2\log\Bigl(1-\frac{\zeta^2}{6\pi^2}\Bigr). \] | II: $\Phi(\zeta)\le-\frac r2\log\bigl(1-\zeta^2/(6\pi^2)\bigr)$.
+==================== cor:cubic Paper II line 377
+Paper I sec_fermion.tex line 1129
+ratio 0.769
+  insert | I:  | II: {PartI}}]
+  replace | I: $\ftwo=r/(12\pi^2)$ as in \eqref{eq:f2}. | II: $\ftwo=r/(12\pi^2)$.
+==================== prop:fermion-BW Paper II line 407
+Paper I sec_prelim.tex line 1262
+ratio 0.463
+  insert | I:  | II: {PartI}}]
+  replace | I: \begin{enumerate} \item[(a)] | II: \textup{(a)}
+  replace | I: t)^\rho}\bigr)$; \item[(b)] | II: t)^\rho}\bigr)$, with $\tilde\delta_K$ the one-parameter subgroup of $\widetilde G$ with $\operatorname{pr}(\tilde\delta_K(u))=D_K(u)$; \textup{(b)}
+  delete | I: \end{enumerate} In particular $\Delta_{(0,\infty)}^{it}$ is the second quantisation fixing $\Omega$ of $f\mapsto e^{-\pi t}f(e^{-2\pi t}\,\cdot)$; in the chart of \cref{def:fermion} the modular group of $\cF_r(K)$ is $\delta_K(+2\pi t)$, the opposite sign to \textup{(BW)} in \cref{ss:pre-nets}, because the orientation is reversed. | II: 
+==================== lem:fermion-first-order Paper II line 415
+Paper I sec_prelim.tex line 1307
+ratio 0.722
+  replace | I: Let $\fc$ be as in \eqref{eq:fer-fc}, and for | II: {PartI}}] For
+  replace | I: \cref{prop:fermion-stress}(b). | II: \cite[Proposition~\ref{I-prop:fermion-stress}(b)]{PartI}.
+  replace | I: \[ \bigl\|\Gamma(\widetilde W_\sigma)^*\Omega-\Omega+i\sigma\,T_\cF(\fc)\Omega\bigr\|=o(\sigma)\qquad(\sigma\to0). \] | II: $\bigl\|\Gamma(\widetilde W_\sigma)^*\Omega-\Omega+i\sigma\,T_\cF(\fc)\Omega\bigr\|=o(\sigma)$ as $\sigma\to0$.
+==================== prop:one-particle Paper II line 424
+Paper I sec_fermion.tex line 659
+ratio 0.991
+  insert | I:  | II: {PartI}}]
+==================== lem:fer-D1 Paper II line 442
+Paper I sec_fermion.tex line 733
+ratio 0.760
+  insert | I:  | II: {PartI}}]
+  delete | I: On each component, $V\Dd^{(1)}V^*$ has the kernel $K(\tau,\tau')=\frac i{2\pi}\mathsf w(-\tau,\tau')$ for $\tau<0<\tau'$, $K(\tau,\tau')=-\frac i{2\pi}\mathsf w(-\tau',\tau)$ for $\tau'<0<\tau$, and $0$ otherwise.\\ | II: 
+  delete | I: $K\in L^1\cap L^2(\RR^2)$; | II: 
+==================== lem:fer-Gamma Paper II line 455
+Paper I sec_fermion.tex line 866
+ratio 0.826
+  replace | I: Let | II: {PartI}}] In the half-line chart with $\lBC=1$ let
+  replace | I: GE_I=\Dd^{(1)}$. We write | II: GE_I=\Dd^{(1)}$, the operator of \cref{lem:fer-D1}. One writes
+==================== prop:gB-fermion Paper II line 464
+Paper I sec_fermion.tex line 788
+ratio 0.600
+  insert | I:  | II: {PartI}}]
+  replace | I: \[ \mathsf | II: $\mathsf
+  replace | I: I)\ell), \] and let $\nu(\kappa,\kappa'):=q_\kappa(1-q_{\kappa'})+q_{\kappa'}(1-q_\kappa)$. Then | II: I)\ell)$. With $\nu(\kappa,\kappa'):=q_\kappa(1-q_{\kappa'})+q_{\kappa'}(1-q_\kappa)$,
+  replace | I: L(\ell)=2r\iint_{\RR^2}\frac{\abs{\Dd^{(1)}(\kappa,\kappa')}^2}{\nu(\kappa,\kappa')}\,d\kappa\,d\kappa'=\frac{2r}{3\pi^2}. | II: L(\ell)=2r\iint_{\RR^2}\frac{\abs{\Dd^{(1)}(\kappa,\kappa')}^2}{\nu(\kappa,\kappa')}\,d\kappa\,d\kappa' =\frac{2r}{3\pi^2}.
+==================== thm:overlap Paper II line 473
+Paper I sec_fermion.tex line 889
+ratio 0.889
+  insert | I:  | II: {PartI}}]
+  replace | I: $V:=\Pm | II: $V_U:=\Pm
+  replace | I: $\norm V<1$ | II: $\norm{V_U}<1$
+  replace | I: $\abs{\ip\Omega{\Gamma(U)\Omega}}=\det(\one-V^*V)^{1/2}$. | II: $\abs{\ip\Omega{\Gamma(U)\Omega}}=\det(\one-V_U^*V_U)^{1/2}$.
+==================== prop:ff-infimum Paper II line 479
+Paper I sec_fermion.tex line 960
+ratio 0.738
+  insert | I:  | II: {PartI}}]
+  replace | I: \[ \inf_h\tfrac12\bigl\|\Pm(\Lie{\fc}+ih)\Pp\bigr\|_2^2=\frac r{12\pi^2}, \] | II: $\inf_h\tfrac12\bigl\|\Pm(\Lie{\fc}+ih)\Pp\bigr\|_2^2=r/(12\pi^2)$,
+  replace | I: $I'=(1,\infty)$.\\ | II: $I'=(1,\infty)$.
+  replace | I: $\lBC>0$, $\fc$ as in \eqref{eq:fer-fc}, | II: $\lBC>0$
+  delete | I: (\cref{ss:pre-fermion}) | II: 
+  replace | I: $T=T_\cF(\fc)$ | II: $T=T_\cF(\fc)$. Then $\gB(T\Omega)=4\dist\bigl(T\Omega,\overline{\cF_r(I)'_\sa\Omega}\bigr)^2=2r/(3\pi^2)$, with $\gB$ the Bures form
+  replace | I: \cref{prop:fermion-stress}, by \cref{prop:fermion-stress}(b) and \cref{lem:fermion-first-order}. Then \[ \gB(T\Omega)=4\dist\bigl(T\Omega,\overline{\cF_r(I)'_\sa\Omega}\bigr)^2=\frac{2r}{3\pi^2}. \] | II: $(\cF_r(I),\Omega)$.
+==================== thm:A Paper II line 489
+Paper I sec_fermion.tex line 997
+ratio 0.762
+  insert | I:  | II: {PartI}}]
+  replace | I: \begin{equation} | II: \[
+  replace | I: \end{equation} | II: \]

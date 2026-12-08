@@ -1,0 +1,31 @@
+d=2: two-point check of Fock state: max err 4.0e-17
+(a) d=2 formula vs Fock                               0.051249275861192 ref  0.051249275861192 dev 3.33e-16 OK
+(b) d=2 r=2 Fock(Q(x)1_r) vs r*one-block              0.102498551722384 ref  0.102498551722383 dev 6.94e-16 OK
+(b) d=2 r=2 formula(Q(x)1_r) vs r*one-block           0.102498551722385 ref  0.102498551722383 dev 1.78e-15 OK
+(b) d=2 r=3 Fock(Q(x)1_r) vs r*one-block              0.153747827583571 ref  0.153747827583575 dev 3.41e-15 OK
+(b) d=2 r=3 formula(Q(x)1_r) vs r*one-block           0.153747827583577 ref  0.153747827583575 dev 2.22e-15 OK
+d=3: two-point check of Fock state: max err 2.3e-16
+(a) d=3 formula vs Fock                               0.090936371082353 ref  0.090936371082351 dev 1.67e-15 OK
+(b) d=3 r=2 Fock(Q(x)1_r) vs r*one-block              0.181872742164702 ref  0.181872742164706 dev 3.16e-15 OK
+(b) d=3 r=2 formula(Q(x)1_r) vs r*one-block           0.181872742164708 ref  0.181872742164706 dev 2.22e-15 OK
+(b) d=3 r=3 Fock(Q(x)1_r) vs r*one-block              0.272809113247049 ref  0.272809113247058 dev 9.05e-15 OK
+(b) d=3 r=3 formula(Q(x)1_r) vs r*one-block           0.272809113247056 ref  0.272809113247058 dev 2.44e-15 OK
+(c) n=1 r=2 compression vs r*(r=1)                    0.016233800584709 ref  0.016233800584709 dev 0.00e+00 OK
+(c) n=1 r=3 compression vs r*(r=1)                    0.024350700877064 ref  0.024350700877064 dev 1.11e-16 OK
+    n=1 one-block -log F = 0.008116900292 monotone non-decreasing: True
+(c) n=2 r=2 compression vs r*(r=1)                    0.193081467247388 ref  0.193081467247388 dev 4.44e-16 OK
+(c) n=2 r=3 compression vs r*(r=1)                    0.289622200871080 ref  0.289622200871082 dev 1.33e-15 OK
+    n=2 one-block -log F = 0.096540733624 monotone non-decreasing: True
+(c) n=3 r=2 compression vs r*(r=1)                    0.288061050265855 ref  0.288061050265858 dev 2.66e-15 OK
+(c) n=3 r=3 compression vs r*(r=1)                    0.432091575398787 ref  0.432091575398787 dev 0.00e+00 OK
+    n=3 one-block -log F = 0.144030525133 monotone non-decreasing: True
+(c) n=4 r=2 compression vs r*(r=1)                    0.530632802650059 ref  0.530632802650058 dev 8.88e-16 OK
+(c) n=4 r=3 compression vs r*(r=1)                    0.795949203975088 ref  0.795949203975087 dev 4.44e-16 OK
+    n=4 one-block -log F = 0.265316401325 monotone non-decreasing: True
+(c) n=5 r=2 compression vs r*(r=1)                    0.988154450152752 ref  0.988154450152763 dev 1.07e-14 OK
+(c) n=5 r=3 compression vs r*(r=1)                    1.482231675229146 ref  1.482231675229144 dev 1.78e-15 OK
+    n=5 one-block -log F = 0.494077225076 monotone non-decreasing: True
+(c) n=6 r=2 compression vs r*(r=1)                    1.540520519051128 ref  1.540520519051121 dev 7.11e-15 OK
+(c) n=6 r=3 compression vs r*(r=1)                    2.310780778576692 ref  2.310780778576682 dev 1.07e-14 OK
+    n=6 one-block -log F = 0.770260259526 monotone non-decreasing: True
+ALL PASS

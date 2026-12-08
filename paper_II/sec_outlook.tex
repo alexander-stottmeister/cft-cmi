@@ -1,0 +1,72 @@
+\section{Conjectures and numerical evidence}\label{sec:outlook}
+
+This section states two conjectures suggested by \cref{thm:two-chirality,cor:vwz} and records numerical
+evidence on the rotated Petz maps of a lattice fermion.
+
+\subsection{Conjectures}\label{ss:out-conjectures}
+
+For a chiral conformal net $\cA$ in the half-line chart and $U_\zeta$ as in \cite[Theorem~\ref{I-thm:B}]{PartI} let
+\[
+\Phi_\cA(\zeta):=-\log\Fid(\omega,\omega\circ\Ad U_\zeta|_{\cA(I)});
+\]
+by \cite[Theorem~\ref{I-thm:B}]{PartI}, $\Phi_\cA(\zeta)=\frac c{12\pi^2}\zeta^2+o(\zeta^2)$ as $\zeta\to0$. For the
+$r$-component free fermion we put $\Phi_{\cF_r}:=\Phi$ of \cite[Definition~\ref{I-def:Phi}]{PartI}; by \cite[Theorem~\ref{I-thm:A}]{PartI} it has the
+same asymptotics with $c=r$.
+
+\begin{conjecture}\label{conj:2d}
+Let $(\cA,U,\Omega)$ and $(\bar\cA,\bar U,\bar\Omega)$ be conformal nets (\cite[Definition~\ref{I-def:net}]{PartI}) on $\cH$ and
+$\bar\cH$, with central charges $c$ and $\bar c$. On $\cH\otimes\bar\cH$ let $\omega_2$ be the vector
+state of $\Omega\otimes\bar\Omega$, and for an open interval $X\subset\RR$ of the time-zero line put
+$\mathcal B(X):=\cA(X)\mathbin{\bar\otimes}\bar\cA(-X)$, the algebra of the double cone of $X$ in the
+tensor product theory whose second chirality moves to the left. Then there is a sign
+$\sigma\in\{1,-1\}$ such that the following holds for all such pairs of nets, every $\zcr>0$, every
+configuration of adjacent bounded intervals $A,B,C$ with cross ratio $\zcr$, and every $t\in\RR$. Let
+$\alpha^{\rm P}_t$ be the rotated Petz map \eqref{eq:opt-rotated} of $\mathcal B(B)\subset\mathcal B(BC)$ with
+respect to $\Omega\otimes\bar\Omega$. There is a normal state $\omega_2^{\alpha^{\rm P}_t}$ of
+$\mathcal B(A)\vee\mathcal B(BC)$ with $\omega_2^{\alpha^{\rm P}_t}(xy)=\omega_2(x\,\alpha^{\rm P}_t(y))$ for
+$x\in\mathcal B(A)$, $y\in\mathcal B(BC)$, and
+\[
+-\log\Fid(\omega_2,\omega_2^{\alpha^{\rm P}_t})=\Phi_\cA\bigl(\zcr(1+e^{2\pi\sigma t})\bigr)+\Phi_{\bar\cA}
+\bigl(\zcr(1+e^{-2\pi\sigma t})\bigr).
+\]
+\end{conjecture}
+
+The vector $\Omega\otimes\bar\Omega$ is cyclic and separating for $\mathcal B(X)$, since by (RS) of
+\cite[Definition~\ref{I-def:net}]{PartI} each factor is cyclic and separating for its tensor factor; so \eqref{eq:opt-rotated}
+defines $\alpha^{\rm P}_t$. The sign $\sigma$ depends only on the orientation conventions; for $\cA=\bar\cA$ the
+right side is even in $t$ and $\sigma$ drops out. The graded analogue for the massless Dirac
+fermion, with $\Phi$ in place of $\Phi_\cA$ and $\Phi_{\bar\cA}$ and the graded tensor product of two
+copies of $\cF_1$, is \cref{thm:two-chirality}(2). Its proof uses two facts that are not established
+here for a general pair of nets: the factorisation of the modular objects of $\mathcal B(X)$ into the
+two chiral halves, with the modular group acting with opposite parameters on the two light rays;
+and, on each half, the identification of the recovered state of the rotated Petz map with
+$\omega\circ\Ad U_{\zeta}|_{\cA(I)}$ at the recovery variable $\zeta=\zcr(1+e^{\pm2\pi t})$, together with
+the independence of its fidelity from the configuration at fixed $\zeta$ (for the free fermion:
+\cref{prop:petz-not-optimal}(1) and \cite[Lemma~\ref{I-lem:moebius-ff}]{PartI}).
+
+\begin{conjecture}\label{conj:vwz}
+In the setting and notation of \cref{cor:vwz}, $\Phinet^{[2]}/\Phinet^{[1]}\to2$ as $\ell_a/\ell_b\to0$.
+\end{conjecture}
+
+\Cref{cor:vwz} gives $1\le\liminf\le\limsup\le2$; its upper half rests on the uniform upper bound of
+\cref{thm:two-corner-uniform}. What is missing for the limit is the matching lower bound: for every
+$\epsilon>0$ an $s_\epsilon>0$ with $\Phinet(s)\ge s^2c[\Ker(0)(\zeta_1^2+\zeta_2^2)+2\zeta_1\zeta_2
+\Ker(y_2-y_1)-\epsilon]$ for $s\in(0,s_\epsilon]$, uniformly in $(\zeta_1,\zeta_2)$ in compact sets and in
+the positions $y_1<y_2$.
+
+\subsection{Numerical evidence}\label{ss:out-numerics}
+
+\begin{remark}[numerical]\label{rem:numerics}
+The following values are numerical, each obtained by a single method; none of them is used in a
+proof. For the half-filled hopping chain (a lattice
+discretisation of the massless Dirac fermion), Gaussian rotated Petz maps were computed in ball
+arithmetic on up to $72$ sites. Least-squares fits of $-\log\Fid$ against $\mathsf x^p$ in log--log scale
+over $\mathsf x\le0.1$, where $\mathsf x=\zcr/(1+\zcr)$ is the variable used in \cite{VWZ}, give the apparent
+exponents $p=1.986$, $1.912$, $1.635$, $1.151$ at the rotation parameters $\lambda=0$, $0.5$, $1$, $1.5$
+of \cite[eq.~(1.3), p.~3]{VWZ}; the values reported for the Ising model ($c=1/2$) in
+\cite[Fig.~5, p.~12]{VWZ} are $2.0$, $1.9$, $1.7$, $1.2$. For the continuum Dirac fermion,
+\cref{thm:two-chirality}(2) and \cite[Theorem~\ref{I-thm:A}]{PartI} give, for every fixed $t$,
+$-\log\Fid/\zcr^2\to\ftwo\bigl((1+e^{2\pi t})^2+(1+e^{-2\pi t})^2\bigr)$ as $\zcr\to0$; so the exponent
+in the limit is $2$ for every $t$. The fitted values are apparent exponents of the window
+$\mathsf x\le0.1$ on chains of at most $72$ sites and are not estimates of this limit.
+\end{remark}
