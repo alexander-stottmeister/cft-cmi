@@ -1,48 +1,216 @@
-\section{Conjectures and numerical evidence}\label{sec:outlook}
+\section{Two chiralities, a conjecture and numerical evidence}\label{sec:outlook}
 
-This section states two conjectures suggested by \cref{thm:two-chirality,cor:vwz} and records numerical
-evidence on the rotated Petz maps of a lattice fermion.
+\subsection{Rotated Petz recovery for product nets}\label{ss:out-two-chiralities}
 
-\subsection{Conjectures}\label{ss:out-conjectures}
-
-For a chiral conformal net $\cA$ in the half-line chart and $U_\zeta$ as in \cite[Theorem~\ref{I-thm:B}]{PartI} let
+Let $(\cA,U,\Omega)$ and $(\bar\cA,\bar U,\bar\Omega)$ be conformal nets in the sense of
+\cite[Definition~\ref{I-def:net}]{PartI}. Write $D=BC$, $I=ABC$ and
 \[
-\Phi_\cA(\zeta):=-\log\Fid(\omega,\omega\circ\Ad U_\zeta|_{\cA(I)});
+ \mathcal B(X)=\cA(X)\mathbin{\bar\otimes}\bar\cA(-X),\qquad
+ \mathcal P=\mathcal B(A)\vee\mathcal B(D)\subseteq\mathcal B(I).
 \]
-by \cite[Theorem~\ref{I-thm:B}]{PartI}, $\Phi_\cA(\zeta)=\frac c{12\pi^2}\zeta^2+o(\zeta^2)$ as $\zeta\to0$. For the
-$r$-component free fermion we put $\Phi_{\cF_r}:=\Phi$ of \cite[Definition~\ref{I-def:Phi}]{PartI}; by \cite[Theorem~\ref{I-thm:A}]{PartI} it has the
-same asymptotics with $c=r$.
+The product vacuum state is $\omega_2$. The full chiral profile $\Phi_\cA(\zeta)$ is the error on $\cA(I)$
+in the half-line chart of \cite[Theorem~\ref{I-thm:B}]{PartI}, with compression parameter $\zeta$.
+Define $\Phi_\cA^{\rm join}(\zeta)$ using the same two states restricted to $\cA(A)\vee\cA(D)$ in that
+chart. Define the two profiles of $\bar\cA$ in the same way, in its own oriented light-ray coordinate.
 
-\begin{conjecture}\label{conj:2d}
-Let $(\cA,U,\Omega)$ and $(\bar\cA,\bar U,\bar\Omega)$ be conformal nets (\cite[Definition~\ref{I-def:net}]{PartI}) on $\cH$ and
-$\bar\cH$, with central charges $c$ and $\bar c$. On $\cH\otimes\bar\cH$ let $\omega_2$ be the vector
-state of $\Omega\otimes\bar\Omega$, and for an open interval $X\subset\RR$ of the time-zero line put
-$\mathcal B(X):=\cA(X)\mathbin{\bar\otimes}\bar\cA(-X)$, the algebra of the double cone of $X$ in the
-tensor product theory whose second chirality moves to the left. Then there is a sign
-$\sigma\in\{1,-1\}$ such that the following holds for all such pairs of nets, every $\zcr>0$, every
-configuration of adjacent bounded intervals $A,B,C$ with cross ratio $\zcr$, and every $t\in\RR$. Let
-$\alpha^{\rm P}_t$ be the rotated Petz map \eqref{eq:opt-rotated} of $\mathcal B(B)\subset\mathcal B(BC)$ with
-respect to $\Omega\otimes\bar\Omega$. There is a normal state $\omega_2^{\alpha^{\rm P}_t}$ of
-$\mathcal B(A)\vee\mathcal B(BC)$ with $\omega_2^{\alpha^{\rm P}_t}(xy)=\omega_2(x\,\alpha^{\rm P}_t(y))$ for
-$x\in\mathcal B(A)$, $y\in\mathcal B(BC)$, and
+\begin{theorem}\label{thm:2d-product}
+For every finite adjacent configuration $A,B,C$ of cross ratio $\zcr$ and every $t\in\RR$, the rotated Petz
+map $\alpha_t^{\rm P}$ of $\mathcal B(B)\subset\mathcal B(D)$ admits a geometric extension
+$\gamma_t\colon\mathcal B(I)\to\mathcal B(AB)$. It is a normal unital $*$-homomorphism that fixes
+$\mathcal B(A)$ and restricts to $\alpha_t^{\rm P}$ on $\mathcal B(D)$. Put
 \[
--\log\Fid(\omega_2,\omega_2^{\alpha^{\rm P}_t})=\Phi_\cA\bigl(\zcr(1+e^{2\pi\sigma t})\bigr)+\Phi_{\bar\cA}
-\bigl(\zcr(1+e^{-2\pi\sigma t})\bigr).
+ \zeta_1=\zcr(1+e^{-2\pi t}),\qquad \zeta_2=\zcr(1+e^{2\pi t}),
+ \qquad \omega_{2,t}=\omega_2\circ\gamma_t .
 \]
-\end{conjecture}
+Then
+\begin{align}
+ -\log\Fid_{\mathcal B(I)}(\omega_2,\omega_{2,t})
+ &=\Phi_\cA(\zeta_1)+\Phi_{\bar\cA}(\zeta_2),\label{eq:out-full-law}\\
+ -\log\Fid_{\mathcal P}(\omega_2,\omega_{2,t})
+ &=\Phi_\cA^{\rm join}(\zeta_1)+\Phi_{\bar\cA}^{\rm join}(\zeta_2) .
+ \label{eq:out-join-law}
+\end{align}
+Both states are restricted to the indicated algebra in each fidelity. The restriction
+$\omega_{2,t}|_{\mathcal P}$ is the unique normal state with
+$\omega_{2,t}(xy)=\omega_2(x\alpha_t^{\rm P}(y))$ for $x\in\mathcal B(A)$ and $y\in\mathcal B(D)$.
+The error on $\mathcal P$ is bounded above by \eqref{eq:out-full-law}, with equality when both nets are
+strongly additive.
+\end{theorem}
 
-The vector $\Omega\otimes\bar\Omega$ is cyclic and separating for $\mathcal B(X)$, since by (RS) of
-\cite[Definition~\ref{I-def:net}]{PartI} each factor is cyclic and separating for its tensor factor; so \eqref{eq:opt-rotated}
-defines $\alpha^{\rm P}_t$. The sign $\sigma$ depends only on the orientation conventions; for $\cA=\bar\cA$ the
-right side is even in $t$ and $\sigma$ drops out. The graded analogue for the massless Dirac
-fermion, with $\Phi$ in place of $\Phi_\cA$ and $\Phi_{\bar\cA}$ and the graded tensor product of two
-copies of $\cF_1$, is \cref{thm:two-chirality}(2). Its proof uses two facts that are not established
-here for a general pair of nets: the factorisation of the modular objects of $\mathcal B(X)$ into the
-two chiral halves, with the modular group acting with opposite parameters on the two light rays;
-and, on each half, the identification of the recovered state of the rotated Petz map with
-$\omega\circ\Ad U_{\zeta}|_{\cA(I)}$ at the recovery variable $\zeta=\zcr(1+e^{\pm2\pi t})$, together with
-the independence of its fidelity from the configuration at fixed $\zeta$ (for the free fermion:
-\cref{prop:petz-not-optimal}(1) and \cite[Lemma~\ref{I-lem:moebius-ff}]{PartI}).
+\begin{proof}
+Translate to the geometry $A=(-\lA,0)$, $B=(0,\lB)$, $D=(0,\lBC)$ and put $s_*:=\lC/\lB$ for this
+proof. For the first chirality let $M=\cA(D)$, $N=\cA(B)$,
+$\mu_s(x)=\lBC x/(\lBC+sx)$ and $V_s=U(\mu_s)$, $s\in\RR$. The unitaries $V_s$ fix $\Omega$ and form
+a one-parameter group. M\"obius covariance gives $N=V_{s_*}MV_{s_*}^*$. In the coordinate
+$u=x/(\lBC-x)$, the interval $D$ becomes $(0,\infty)$, $\mu_s$ becomes $u\mapsto u/(1+su)$,
+the dilation $\delta_D(v)$ becomes $u\mapsto e^v u$ and the modular reflection of $D$ becomes
+$u\mapsto-u$. By Bisognano--Wichmann in the conventions of \cite[Sec.~\ref{I-ss:pre-nets}]{PartI}
+and geometric modular conjugation \cite[eqs.~(30)--(31), p.~19]{CKLW},
+\[
+ \Delta_M^{it}V_s\Delta_M^{-it}=V_{e^{2\pi t}s},\qquad J_MV_sJ_M=V_{-s}.
+\]
+In particular, $J_N=V_{s_*}J_MV_{s_*}^*$ and $\Delta_N^{it}=V_{s_*}\Delta_M^{it}V_{s_*}^*$, by
+transport of the Tomita operator. The unitary in \eqref{eq:opt-rotated} is
+\[
+ \Delta_N^{-it}J_NJ_M\Delta_M^{it}
+   =V_{s_*}\Delta_M^{-it}V_{s_*}\Delta_M^{it}=V_{s_*(1+e^{-2\pi t})}.
+\]
+Write $s_t=s_*(1+e^{-2\pi t})$. By \cite[Corollary~\ref{I-cor:H1-finite}]{PartI},
+the compression with parameter $s_t$ is implemented on $\cA(I)$ by a unitary that fixes
+$\cA(A)$ pointwise and acts by $\Ad V_{s_t}$ on $M$. Its image is contained in $\cA(AB)$
+since $s_t\ge s_*$. By \cite[Theorem~\ref{I-thm:moebius-general}]{PartI}, the recovery error
+on $\cA(I)$ is $\Phi_\cA(\ell_A s_t/(\ell_A+\ell_{BC}))=\Phi_\cA(\zeta_1)$. The same
+M\"obius change of chart maps $A,D$ onto their half-line chart intervals individually, so the error
+on $\cA(A)\vee\cA(D)$ is $\Phi_\cA^{\rm join}(\zeta_1)$. A dilation normalises $\ell_{BC}$ if
+desired and preserves both the recovery parameter in the half-line chart and the vacuum.
+
+For the second chirality let $\Theta=J_{(0,\infty)}$ of $\bar\cA$, the vacuum-preserving
+antiunitary implementing $x\mapsto-x$ by \cite[eqs.~(30)--(31), p.~19]{CKLW}. The identity
+$S_{-X}=\Theta S_X\Theta^*$ for the Tomita operators gives $J_{-X}=\Theta J_X\Theta^*$
+and $\Delta_{-X}=\Theta\Delta_X\Theta^*$. Since $\Theta$ is antiunitary,
+$\Delta_{-X}^{it}=\Theta\Delta_X^{-it}\Theta^*$. Hence conjugation by $\Theta$ carries the
+$(-t)$-rotated map for $\bar\cA(B)\subset\bar\cA(D)$ to the $t$-rotated map for
+$\bar\cA(-B)\subset\bar\cA(-D)$. It also transports its geometric compression extension and
+preserves the fidelity, since conjugation preserves the absolute overlaps of vector representatives.
+This gives parameter $\ell_A s_{-t}/(\ell_A+\ell_{BC})=\zeta_2$ in the second chirality.
+
+For a spatial tensor product with the product vacuum, the Tomita operator on the tensor product of its
+factor cores is the tensor product of the two antilinear Tomita operators. This is a core for the closed
+operator $(J_1\otimes J_2)(\Delta_1\otimes\Delta_2)^{1/2}$ by spectral cutoffs on the two positive
+operators and approximation in the two graph norms. Kaplansky density in the strong-$*$ topology
+shows that its closure is the Tomita operator of the product. Thus $J=J_1\otimes J_2$ and
+$\Delta^{it}=\Delta_1^{it}\otimes\Delta_2^{it}$. By \eqref{eq:opt-rotated} the product rotated
+Petz map is the tensor product of the two chiral maps. The product of their geometric extensions defines
+$\gamma_t$. Hence $\omega_{2,t}$ is normal and has the prescribed values on products $xy$. Locality
+makes the linear span of these products a weakly dense $*$-algebra in $\mathcal P$, which proves
+uniqueness there.
+
+The join $\mathcal P$ is the spatial tensor product of the two chiral joins because each factor
+contains the identity. Both pairs of states, on $\mathcal B(I)$ and on $\mathcal P$, are product pairs.
+The root fidelity is multiplicative for spatial product states. Indeed the vector-overlap formula
+\cite[Thm.~2(3), p.~6]{AU} gives the lower bound on the product fidelity. Positive invertible
+simple tensors as tests in \cite[Thm.~2(1), p.~5]{AU} give the matching upper bound. This proves
+\eqref{eq:out-full-law} and \eqref{eq:out-join-law}. Restriction increases fidelity by
+\cite[Lemma~\ref{I-lem:pre-fid-props}(b)]{PartI}. Strong additivity identifies each chiral join
+across the common endpoint with its full interval algebra, giving equality in this case.
+\end{proof}
+
+The signs in \cref{thm:2d-product} use the positively oriented convention of
+\cite[Sec.~\ref{I-ss:pre-nets}]{PartI}. The free fermion convention of
+\cite[Proposition~\ref{I-prop:fermion-BW}]{PartI} reverses the sign on the first light ray.
+The massless Dirac field of \cref{thm:two-chirality} is a graded product with the same profile
+for both chiralities, so this interchange leaves its two-term formula unchanged.
+
+\begin{corollary}\label{cor:out-full-charge}
+Let $\mathcal U$ be the $\mathrm{U}(1)$-current net. For every local conformal net
+$\cA$ with central charge $c$ and every $\zeta\ge0$,
+\[
+ \Phi_\cA(\zeta)=c\,\Phi_{\mathcal U}(\zeta).
+\]
+The function $\Phi_{\mathcal U}$ is nondecreasing and strictly positive on $(0,\infty)$.
+\end{corollary}
+
+\begin{proof}
+Let $\mathcal V$ be the canonical Virasoro subnet of $\cA$ generated by the local
+diffeomorphism implementers. Its restriction to the vacuum cyclic subspace
+$\cH_{\mathcal V}=\overline{\mathcal V(K)\Omega}$, independent of the interval $K$,
+is the vacuum $\mathrm{Vir}_c$ \cite[Sec.~3.4 and Example~3.5, p.~23]{CKLW}.
+Choose the compression field $\fc$ of \cite[Theorem~\ref{I-thm:B}]{PartI}, whose support
+is contained in a proper interval. Smooth mollifications $f_n$ are supported in a common
+proper interval for all sufficiently large $n$. The unitaries $e^{i\zeta T(f_n)}$ are
+local diffeomorphism implementers up to phases and lie in the subnet. Their strong limit
+is $e^{i\zeta T(\fc)}$ by the stress-tensor continuity used in
+\cite[Theorem~\ref{I-thm:implementation}]{PartI}. The restricted implementers are those
+of the vacuum Virasoro compression up to phases, by the construction of the subnet
+and the same strong approximation. Thus both $\Omega$ and $e^{-i\zeta T(\fc)}\Omega$ belong
+to $\cH_{\mathcal V}$, and their restricted states are the Virasoro pair.
+
+Bisognano--Wichmann and covariance of the subnet show that the vacuum modular group
+of $\cA(I)$ preserves $\mathcal V(I)$. Takesaki's conditional expectation theorem gives
+a normal vacuum-preserving expectation $E\colon\cA(I)\to\mathcal V(I)$. If $P$ projects onto
+$\cH_{\mathcal V}$, then $PE(X)P=PXP$. In fact, for $b_1,b_2\in\mathcal V(I)$, the
+matrix elements of $E(X)$ and $X$ between $b_1\Omega$ and $b_2\Omega$ agree by bimodularity
+and vacuum preservation. It follows that both states factor through $E$. Applying fidelity
+monotonicity to the inclusion and to $E$ gives $\Phi_\cA(\zeta)=\Phi_{\mathrm{Vir}_c}(\zeta)$.
+
+For two conformal nets on the same oriented light ray, the local tensor product with
+product vacuum is a conformal net of charge $c_1+c_2$
+\cite[Remark~\ref{I-rem:additivity}]{PartI}. For projective continuity, the tensor product of
+unitaries is strongly continuous, and each projective unitary locally has a continuous
+choice of phase by requiring a fixed nonzero matrix element to be positive.
+The smooth compression implementers tensor up to phase by the definition of the product
+diffeomorphism representation. Strong approximation by the same smooth fields and
+multiplicativity of fidelity therefore show that the full profiles add.
+
+Fix $\zeta$ and let $h(c)=\Phi_{\mathrm{Vir}_c}(\zeta)$. Its values are nonnegative and finite.
+Indeed, the span of $u'\Omega$ for unitaries $u'\in\cA(I)'$ is dense by vacuum separation,
+so some $u'\Omega$ has a nonzero overlap with the vector of the compressed state.
+The vector formula for fidelity then gives strict positivity of the fidelity.
+By the subnet reduction and the tensor product, $h$ is additive on the allowed charges,
+which include $[1,\infty)$ by \cite[Sec.~3.3, p.~22]{CKLW}. In particular
+$g(x):=h(1+x)-h(1)$ is additive for $x\ge0$, by comparing two decompositions of $h(2+x+y)$.
+For $x\ge1$, $g(x)=h(x)\ge0$ by additivity of $h$. Taking positive integer multiples shows
+that $g$ is nonnegative also for $0\le x<1$. Hence $g$ is monotone and
+$g(x)=xg(1)=xh(1)$, by the rational values and approximation by rationals. For every allowed
+$c$, $h(c)=h(c+1)-h(1)=g(c)$, and $h(1)=\Phi_{\mathcal U}(\zeta)$.
+
+To prove monotonicity in $\zeta$, take $\ell_{BC}=1$, fix $s>\zeta_2>\zeta_1\ge0$ and use the same
+compactly supported field $\fc$ on the nested intervals $(-a_i,1)$, where $a_i=\zeta_i/(s-\zeta_i)$.
+For $\zeta_i>0$ the two restricted pairs have errors $\Phi_{\mathcal U}(\zeta_i)$ by
+\cite[Theorem~\ref{I-thm:moebius-general}]{PartI}. Fidelity monotonicity gives the claimed order,
+and the case $\zeta_1=0$ follows from $\Phi_{\mathcal U}(0)=0$. Since
+$\Phi_{\mathcal U}(\zeta)=\zeta^2/(12\pi^2)+o(\zeta^2)$ by
+\cite[Theorem~\ref{I-thm:B}]{PartI}, monotonicity gives strict positivity for every $\zeta>0$.
+\end{proof}
+
+\begin{proposition}\label{prop:out-join-counterexample}
+Let $\mathrm{Vir}_c$ be the vacuum Virasoro net with $c>1$ and let $\mathcal U$ be the
+$\mathrm{U}(1)$-current net. For every $\zeta\ge0$,
+\[
+ \Phi_{\mathrm{Vir}_c}^{\rm join}(\zeta)\le\Phi_{\mathcal U}(\zeta).
+\]
+In particular, $\Phi_{\mathrm{Vir}_c}^{\rm join}(\zeta)<\Phi_{\mathrm{Vir}_c}(\zeta)$
+for every $\zeta>0$. Thus for two copies of $\mathrm{Vir}_c$ the full-algebra
+formula in \eqref{eq:out-full-law} fails on $\mathcal P$ for every $t\in\RR$ and $\zcr>0$.
+\end{proposition}
+
+\begin{proof}
+The real-line realization of Buchholz and Schulz-Mirbach \cite[Sec.~4, eqs.~(4.5)--(4.11)]{BSM}
+uses an improved stress tensor on the vacuum Hilbert space of $\mathcal U$. For each bounded
+interval $K$ it generates an algebra $\mathcal V(K)\subset\mathcal U(K)$. These algebras
+are covariant under the ambient translations and reduce the common vacuum cyclic subspace, where
+they give the vacuum $\mathrm{Vir}_c(K)$. The ambient and Virasoro translations implement the
+same action on the improved stress tensor and fix the common vacuum, so they agree
+on the cyclic subspace.
+The inclusion and this covariance can also be read from the real-line formula
+$T^{\kappa}(f)=T(f)+\kappa J(f')$, $c=1+\kappa^2$, in \cite[Sec.~3.2]{TanimotoGS}.
+
+Apply the M\"obius map $r(x)=-1/x$ to a finite configuration with the common endpoint of $A$ and $D$
+at $0$. The puncture goes to infinity, and $rA=(1/\ell_A,\infty)$ and
+$rD=(-\infty,-1/\ell_{BC})$. On $rD$ the compression becomes the ambient translation
+$r\mu_s r^{-1}(u)=u-s/\ell_{BC}$, and it is the identity on $rA$. Define $\mathcal V(rA)$
+and $\mathcal V(rD)$ by taking the joins over bounded subintervals. Ordinary additivity gives the
+corresponding vacuum Virasoro half-line algebras upon restriction to the cyclic subspace.
+The join $Q=\mathcal V(rA)\vee\mathcal V(rD)$ lies in $\mathcal U(rI)$, where $rI$ is the
+circular interval containing infinity. Its restriction to the cyclic subspace is a normal
+$*$-isomorphism onto the Virasoro join. The subspace reduces $Q$, and the restriction is faithful
+because the common vacuum is separating for $\mathcal U(rI)$ and hence for $Q$.
+
+The $\mathcal U$ vacuum and compressed state restricted to $Q$ are the Virasoro vacuum and
+compressed state under this isomorphism. To see the second assertion, on products of an operator
+in $\mathcal V(rA)$ and one in $\mathcal V(rD)$, the compression fixes the first operator and applies
+the translation by $-s/\ell_{BC}$ to the second. The image of each such product restricts to its
+Virasoro compression on the cyclic subspace. The linear span of the products is weakly dense in $Q$,
+and both states are normal.
+The comparison of full current fidelity with its restriction to $Q$ proves the inequality, using
+M\"obius covariance and the equality of the recovery parameters. Each $\zeta\ge0$ is obtained by
+$s=(\ell_A+\ell_{BC})\zeta/\ell_A$.
+By \cref{cor:out-full-charge}, $\Phi_{\mathrm{Vir}_c}(\zeta)=c\Phi_{\mathcal U}(\zeta)>
+\Phi_{\mathcal U}(\zeta)$ for $\zeta>0$. Taking both factors to be $\mathrm{Vir}_c$ in
+\eqref{eq:out-join-law} proves the last assertion, since both chiral parameters are positive.
+\end{proof}
+
+\subsection{A conjecture on sequential recovery}\label{ss:out-conjectures}
 
 \begin{conjecture}\label{conj:vwz}
 In the setting and notation of \cref{cor:vwz}, $\Phinet^{[2]}/\Phinet^{[1]}\to2$ as $\ell_a/\ell_b\to0$.
